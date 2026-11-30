@@ -165,6 +165,31 @@
     </div>
   </form>
 </dialog>
+<dialog id="photo-gallery" aria-labelledby="gallery-title">
+  <header class="gallery-header">
+    <div><h2 id="gallery-title"></h2><p id="gallery-room-name" class="secondary"></p></div>
+    <button type="button" data-gallery-close>Cerrar</button>
+  </header>
+  <div class="gallery-body">
+    <p id="gallery-notice" class="secondary" role="status"></p>
+    <div id="gallery-slide" hidden>
+      <div class="gallery-groups" role="group" aria-label="Grupos de fotos">
+        <button type="button" data-gallery-room>Modalidad</button>
+        <button type="button" data-gallery-general>Residencia</button>
+      </div>
+      <p id="gallery-position" aria-live="polite"></p>
+      <figure>
+        <div class="gallery-image-box"><img id="gallery-image" decoding="async" hidden alt=""><p id="gallery-image-status" class="secondary" role="status"></p></div>
+        <figcaption id="gallery-caption"></figcaption>
+      </figure>
+      <div class="gallery-controls" role="group" aria-label="Recorrer fotos">
+        <button type="button" data-gallery-prev>Anterior</button>
+        <button type="button" data-gallery-next>Siguiente</button>
+      </div>
+    </div>
+    <a id="gallery-source" target="_blank" rel="noopener">Consultar ficha oficial ↗</a>
+  </div>
+</dialog>
 <footer><div class="shell">Guía independiente para estudiantes de intercambio en Graz</div></footer>
 </body>
 </html>

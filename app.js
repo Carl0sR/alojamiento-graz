@@ -1,8 +1,10 @@
+import { createPhotoGallery } from './gallery.js';
 import { createPreferences, includesService } from './preferences.js';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#filters');
 const table = $('#table');
+const openGallery = createPhotoGallery($('#photo-gallery'));
 const collator = new Intl.Collator('es', { sensitivity: 'base' });
 const euros = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 const date = new Intl.DateTimeFormat('es-ES', { dateStyle: 'long', timeZone: 'UTC' });
@@ -137,7 +139,11 @@ function renderTable() {
           <div class="walk-group">${link(r.centerRoute.url, 'Centro ↗')}<p class="walk-value">${safe(centerWalk || 'Pendiente')}</p></div>
         </td>
         <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>
-        <td class="actions"><div class="action-buttons"><button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}">${savedHere ? 'Guardada' : 'Guardar'}</button><button type="button" data-map="${safe(r.id)}">Ver mapa</button></div></td>
+        <td class="actions"><div class="action-buttons">
+          <button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}"><span class="action-icon bookmark" aria-hidden="true"></span><span class="action-label">${savedHere ? 'Guardada' : 'Guardar'}</span></button>
+          <button type="button" data-map="${safe(r.id)}"><span class="action-icon map-icon" aria-hidden="true"></span>Ver mapa</button>
+          <button type="button" data-photos="${safe(o.id)}" aria-haspopup="dialog"><span class="action-icon photo" aria-hidden="true"></span>Ver fotos</button>
+        </div></td>
       </tr>
       <tr><td class="detail-cell" colspan="5"><details class="details" ${opened.has(group.id + ':details') ? 'open' : ''}>
         <summary>Costes y condiciones <span class="sr-only">de ${safe(r.name)}</span></summary>
@@ -360,6 +366,11 @@ async function start() {
         showMap();
         $('#map-select').focus();
       }
+      if (button?.dataset.photos) {
+        const {residence, offer} = items.find(item => item.offer.id === button.dataset.photos);
+        openGallery(residence, offer, button);
+        return;
+      }
       const id = button?.dataset.save;
       if (!id) return;
       if (saved.has(id)) saved.delete(id);
@@ -367,7 +378,7 @@ async function start() {
       try { localStorage.setItem('graz-selection', JSON.stringify([...saved])); } catch {}
       const row = table.querySelector('[data-save="' + id + '"]');
       if (row) {
-        row.textContent = saved.has(id) ? 'Guardada' : 'Guardar';
+        row.querySelector('.action-label').textContent = saved.has(id) ? 'Guardada' : 'Guardar';
         row.setAttribute('aria-pressed', String(saved.has(id)));
       }
       renderSaved();

@@ -50,3 +50,9 @@ Al aplicar preferencias, el resumen común muestra sus pesos y permite volver a 
 En el listado, cada opción y sus condiciones forman un bloque. Abre la insignia de afinidad para ver el desglose. La puntuación y los avisos conservan su significado en la leyenda común.
 
 Los iconos de afinidad y de su leyenda proceden del catálogo local Tabler Icons 3.51.0 de DIKAIO. Se sirven los cuatro SVG originales junto con [su licencia MIT](vendor/tabler/LICENSE).
+
+## Fotos de las residencias
+
+«Ver fotos» abre el visor lateral. Cuando una foto se puede asociar a la modalidad elegida, se muestra antes de la galería general. Cada grupo enlaza a su ficha oficial. Si solo se han verificado fotos generales, se indica en el visor. Si faltan imágenes verificadas, se ofrece el enlace oficial. Las flechas del teclado y los botones Anterior y Siguiente recorren la galería. Escape o Cerrar devuelven el foco al resultado y conservan la posición del listado.
+
+El archivo `photos.json` registra las URLs originales, sus fuentes y la fecha de consulta. Los grupos de modalidad se asignan por el identificador de la opción. Las imágenes se cargan desde el operador al abrir el visor. Los botones del listado usan cuatro SVG de Tabler servidos localmente, incluido el marcador relleno para las opciones guardadas.

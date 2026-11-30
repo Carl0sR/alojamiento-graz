@@ -22,3 +22,5 @@ En escritorio ancho, el listado, el mapa y el resumen de preferencias comparten 
 Cada opción conserva las columnas comparables, con un borde suave, separación corta y fondos alternos que agrupan la fila con sus condiciones. La afinidad usa una insignia con forma, nivel y puntuación, un aviso separado para datos pendientes y un desglose que se abre desde la propia insignia.
 
 La afinidad usa iconos Tabler de contorno para los tres niveles y para datos pendientes. La leyenda y cada insignia incluyen texto visible, y las formas conservan contraste en el modo de colores forzados.
+
+Guardar, Ver mapa y Ver fotos combinan texto con iconos Tabler. El marcador cambia a relleno en el estado Guardada. El visor lateral conserva contexto de residencia y modalidad, agrupa las fotos por procedencia y ocupa el ancho disponible en móvil. El foco vuelve a Ver fotos al cerrar.

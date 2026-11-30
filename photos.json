@@ -1,0 +1,927 @@
+{
+  "checked": "2026-11-30",
+  "residences": {
+    "r0": {
+      "source": "https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-leechgasse/",
+      "rooms": {
+        "0-0": [
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/01/home4students_Leechgasse_Einzelzimmer_WG-1.jpg",
+            "label": "Habitación individual en piso compartido"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/01/home4students_Leechgasse_Einzelzimmer_WG-2.jpg",
+            "label": "Habitación individual en piso compartido"
+          }
+        ],
+        "0-1": [
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2026/11/Einzelzimmer-mit-Minikueche-2.png",
+            "label": "Habitación individual con cocina propia"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/03/Leechgasse_Graz_home4students_Einzelzimmer_mit_Kueche-scaled.jpg",
+            "label": "Habitación individual con cocina propia"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://www.home4students.at/wp-content/uploads/2019/02/home4students_Leechgasse_Gemeinschaftskueche.jpg",
+          "label": "Cocina comunitaria"
+        },
+        {
+          "url": "https://www.home4students.at/wp-content/uploads/2019/02/home4students_Leechgasse_Fitnessraum.jpg",
+          "label": "Gimnasio"
+        },
+        {
+          "url": "https://www.home4students.at/wp-content/uploads/2026/11/Leechgasse-Musikraum.png",
+          "label": "Sala común"
+        },
+        {
+          "url": "https://www.home4students.at/wp-content/uploads/2026/11/Leechgasse-Partyraum.png",
+          "label": "Sala común"
+        }
+      ]
+    },
+    "r1": {
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-zinzendorfgasse/",
+      "rooms": {
+        "1-0": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatA_3.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatA.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatA_2.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          }
+        ],
+        "1-1": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatA_3_1.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A+3"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatA_3_2.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A+3"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatA_3_3.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A+3"
+          }
+        ],
+        "1-2": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatD.max-1860x969.jpg",
+            "label": "Apartamento · categoría D"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatD_3.max-1860x969.jpg",
+            "label": "Apartamento · categoría D"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_KatD_2.max-1860x969.jpg",
+            "label": "Apartamento · categoría D"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Zinzendorfer_Gallery_Gemeinschaftsraum.max-1920x1080.jpg",
+          "label": "Sala de uso común"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/zinzendorfgasse_gallery1.max-1920x1080.jpg",
+          "label": "Galería general de Zinzendorfgasse"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/zinzendorfgasse_gallery13.max-1920x1080.jpg",
+          "label": "Galería general de Zinzendorfgasse"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/zinzendorfgasse_gallery9.max-1920x1080.jpg",
+          "label": "Galería general de Zinzendorfgasse"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/zinzendorfgasse_gallery8.max-1920x1080.jpg",
+          "label": "Galería general de Zinzendorfgasse"
+        }
+      ]
+    },
+    "r4": {
+      "source": "https://www.greenbox.co.at/uni/",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_7-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_2-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_3-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_4-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_5-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        }
+      ]
+    },
+    "r5": {
+      "source": "https://www.greenbox.co.at/uni/",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_7-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_2-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_3-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_4-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_uni_5-scaled.jpeg",
+          "label": "Galería conjunta del operador para Greenbox UNI"
+        }
+      ]
+    },
+    "r7": {
+      "source": "https://fssh.at/",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://fssh.at/wp-content/uploads/2022/06/Gebaeudekomplex-von-Rembrandtgasse_opt.jpg",
+          "label": "Exterior de la residencia"
+        },
+        {
+          "url": "https://fssh.at/wp-content/uploads/2022/06/20180411_Heim-Ansicht-Elisabethstrasse_opt.jpg",
+          "label": "Exterior de la residencia"
+        },
+        {
+          "url": "https://fssh.at/wp-content/uploads/2022/06/Dachterrasse_opt.jpg",
+          "label": "Terraza o jardín"
+        },
+        {
+          "url": "https://fssh.at/wp-content/uploads/2022/06/garten_opt.jpg",
+          "label": "Terraza o jardín"
+        }
+      ]
+    },
+    "r8": {
+      "source": "https://www.akademikerhilfe.at/en/haus-elisabethstrasse-93",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2017-10/1_Graz1_Fassade1.jpg",
+          "label": "Fachada de Elisabethheim"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2017-10/2_Graz1_Turnsaal02hoch.jpg",
+          "label": "Pabellón deportivo"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2023-07/AH%20Graz%20110_Snapseed.jpg",
+          "label": "Galería general de Elisabethheim"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/styles/large_crop_850x850_/public/2023-07/AH%20Graz%20110_Snapseed.jpg?itok=CbAiwZVz",
+          "label": "Galería general de Elisabethheim"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2023-07/AH%20Graz%20194_Snapseed.jpg",
+          "label": "Galería general de Elisabethheim"
+        }
+      ]
+    },
+    "r9": {
+      "source": "https://www.akademikerhilfe.at/en/haus-munzgrabenstrasse-59-und-61",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2023-07/Blick%20auf%20M%C3%BCnze_0.jpg",
+          "label": "Exterior de Die Münze"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2018-12/Graz3_Lernraum.jpg",
+          "label": "Sala de estudio, gimnasio o vestíbulo"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/styles/large_crop_850x850_/public/2018-12/Graz3_Lernraum.jpg?itok=MZtFUVxb",
+          "label": "Sala de estudio, gimnasio o vestíbulo"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2017-10/3_Graz3_Fitness1.jpg",
+          "label": "Sala de estudio, gimnasio o vestíbulo"
+        }
+      ]
+    },
+    "r10": {
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-steyrergasse/",
+      "rooms": {
+        "10-0": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Steyrergasse_KatA.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          }
+        ],
+        "10-1": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Steyrergasse_KatD.max-1860x969.jpg",
+            "label": "Apartamento · categoría D"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Steyrergasse_Gallery_Gemeinschaftsraum.max-1920x1080.jpg",
+          "label": "Sala de uso común"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/steyrergasse_gallery2.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/steyrergasse_gallery10.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/steyrergasse_gallery9.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/steyrergasse_gallery8.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r11": {
+      "source": "https://www.greenbox.co.at/greenbox-tu/",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2025/07/brockmann_pic_8-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2025/07/brockmann_pic_9-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2025/07/brockmann_pic_1-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2025/07/brockmann_pic_13-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2025/07/brockmann_pic_11-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r12": {
+      "source": "https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-neutorgasse/",
+      "rooms": {
+        "12-0": [
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/04/h4s-NEUT-EZ-in-WG-3-scaled.jpg",
+            "label": "Habitación individual en piso compartido"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/04/h4s-NEUT-EZ-in-WG-4-scaled.jpg",
+            "label": "Habitación individual en piso compartido"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/04/h4s-NEUT-EZ-in-WG-1-scaled.jpg",
+            "label": "Habitación individual en piso compartido"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2026/11/Einzelzimmer-in-WG.png",
+            "label": "Habitación individual en piso compartido"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://www.home4students.at/wp-content/uploads/2019/02/h4s_Neutorgasse_Fassade.jpg",
+          "label": "Fachada"
+        },
+        {
+          "url": "https://www.home4students.at/wp-content/uploads/2026/11/Neutorgasse-Lobby.png",
+          "label": "Vestíbulo"
+        }
+      ]
+    },
+    "r13": {
+      "source": "https://www.kolping-graz.at/en/rooms/",
+      "rooms": {
+        "13-0": [
+          {
+            "url": "https://www.kolping-graz.at/wp-content/uploads/2024/05/EZ.jpg",
+            "label": "Habitación individual"
+          }
+        ],
+        "13-1": [
+          {
+            "url": "https://www.kolping-graz.at/wp-content/uploads/2024/05/KOZ.jpg",
+            "label": "Habitación individual Comfort"
+          }
+        ],
+        "13-2": [
+          {
+            "url": "https://www.kolping-graz.at/wp-content/uploads/2024/05/ST-8.jpg",
+            "label": "Estudio"
+          },
+          {
+            "url": "https://www.kolping-graz.at/wp-content/uploads/2024/05/ST-5.jpg",
+            "label": "Estudio"
+          }
+        ]
+      },
+      "general": []
+    },
+    "r14": {
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-neubaugasse/",
+      "rooms": {
+        "14-0": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Neubaugasse_KatA_1.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/neubaugasse_gallery5.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/neubaugasse_gallery7.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/neubaugasse_gallery9.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/neubaugasse_gallery8.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/neubaugasse_gallery2.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r15": {
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-20-22",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/6941a42d6566659c3a618ec6_m20-10.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/6941a43a25d9631cefffa771_m20-11.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/6941a4435771c7b58af37ad7_m20-12.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/6941a447039d792385416d5d_m20-13.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/6941a450229bdcd200ddabd5_m20-14.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r16": {
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-34",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418f66eaa6d89f8bc4d45d_m34-10.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418f6ea809e3a8d48ca03d_m34-11.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418f7146f6137f8022e3c8_m34-12.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418f73c0f8599a0448663f_m34-13.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418f7582db6ade7d06ffbf_m34-14.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r17": {
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-36",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418f9df2d206c243a03e17_m36-10.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418fb1061d1857e02b98d4_m36-11.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418fb3003e28f46a723c6b_m36-12.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418fb64187b7bd396a4c25_m36-13.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418fb98de6048633f0fe27_m36-14.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r19": {
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-munzgrabenstrasse-84a-84c",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418fff5094c23ad347f9d5_mue84-11.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69419008c7214904d23865ae_mue84-12.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/6941900a5ed7cbe4568c6b54_mue84-13.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/6941900e8c6a3b24f05f0f42_mue84-14.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r30": {
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-herbersteinstrasse-4",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418ea3579efe5a545ebdb0_h4-10.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418eb2fb90a7cdd1752416_h4-11.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418eb71d99b69f6ecf723c_h4-13.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418ebb440edc9deedf8438_h4-14.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/634fab40d5febdd35e8a29a8/69418ebd00779dbe8e081545_h4-15.webp",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r18": {
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-moserhofgasse/",
+      "rooms": {
+        "18-0": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_KatA_1.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_KatA-2.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_KatA_3.max-1860x969.jpg",
+            "label": "Habitación individual · categoría A"
+          }
+        ],
+        "18-1": [
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_KatD_1.max-1860x969.jpg",
+            "label": "Apartamento · categoría D"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_KatD_2.max-1860x969.jpg",
+            "label": "Apartamento · categoría D"
+          },
+          {
+            "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_KatD_3.max-1860x969.jpg",
+            "label": "Apartamento · categoría D"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_Gallery_Gemeinschaftsraum1.max-1920x1080.jpg",
+          "label": "Zonas comunes"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/Moserhof_Gallery_Gemeinschaftsraum.max-1920x1080.jpg",
+          "label": "Zonas comunes"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/moserhofgasse_gallery8.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/moserhofgasse_gallery7.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://oeadstudenthousing-public-production.s3.amazonaws.com/images/moserhofgasse_gallery5.max-1920x1080.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r20": {
+      "source": "https://www.johannes-kepler-haus.at/guenstige-schoene-wohnmoeglichkeiten-in-top-lage/uebersicht/",
+      "rooms": {
+        "20-0": [
+          {
+            "url": "https://www.johannes-kepler-haus.at/wp-content/uploads/2017/05/Einzelzimmer-Katharina-und-Davide-800x533.jpg",
+            "label": "Habitación individual en piso de siete personas"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://www.johannes-kepler-haus.at/wp-content/uploads/2017/05/Gemeinschaftsraum-2-800x533.jpg",
+          "label": "Cocina y zona común"
+        },
+        {
+          "url": "https://www.johannes-kepler-haus.at/wp-content/uploads/2017/05/fernsehraum-800x533.jpg",
+          "label": "Sala de televisión"
+        },
+        {
+          "url": "https://www.johannes-kepler-haus.at/wp-content/uploads/2017/05/studierraum-800x533.jpg",
+          "label": "Sala de estudio"
+        }
+      ]
+    },
+    "r21": {
+      "source": "https://graz-vaoe.at/angebot/",
+      "rooms": {
+        "21-0": [
+          {
+            "url": "https://graz-vaoe.at/wp-content/uploads/2014/07/einzelzimmer-180x180.jpg",
+            "label": "Habitación individual"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://graz-vaoe.at/wp-content/uploads/2014/07/dachterrasse-angebot.jpg",
+          "label": "Terraza"
+        },
+        {
+          "url": "https://graz-vaoe.at/wp-content/uploads/2014/07/impressionen41.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://graz-vaoe.at/wp-content/uploads/2014/07/impressionen21.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://graz-vaoe.at/wp-content/uploads/2014/07/impressionen31.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://graz-vaoe.at/wp-content/uploads/2014/07/impressionen51.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r22": {
+      "source": "https://www.greenbox.co.at/greenbox-zentrum-neu/",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2026/07/br_pic0.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2026/07/br_pic1.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2026/07/br_pic2.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2026/07/br_pic3.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2026/07/br_pic4.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r24": {
+      "source": "https://www.akademikerhilfe.at/de/haus-ghegagasse",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2025-08/Stra%C3%9Fenansicht%20%40%20Martin%20Sch%C3%B6nbauer.jpg",
+          "label": "Exterior"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2025-08/Gartenseite1%20%40%20Martin%20Sch%C3%B6nbauer.jpg",
+          "label": "Jardín y edificio"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/styles/large_crop_850x850_/public/2025-08/Gartenseite1%20%40%20Martin%20Sch%C3%B6nbauer.jpg?itok=HiiMecYZ",
+          "label": "Jardín y edificio"
+        },
+        {
+          "url": "https://www.akademikerhilfe.at/sites/default/files/2025-08/K%C3%BCche%20%40%20Martin%20Sch%C3%B6nbauer.jpg",
+          "label": "Cocina"
+        }
+      ]
+    },
+    "r25": {
+      "source": "https://triberaliving.com/graz/graz-lend-student-accommodation/",
+      "rooms": {
+        "25-0": [
+          {
+            "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Standard-Apartment_Copyright-Markus-Kaiser-3_edited.jpg",
+            "label": "The Studio"
+          },
+          {
+            "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Standard-Apartment_Copyright-Markus-Kaiser-2.jpg",
+            "label": "The Studio"
+          },
+          {
+            "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Standard-Apartment_Copyright-Markus-Kaiser.jpg",
+            "label": "The Studio"
+          }
+        ],
+        "25-1": [
+          {
+            "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Deluxe-Apartment_Copyright-Markus-Kaiser.jpg",
+            "label": "Big and Bold Studio"
+          },
+          {
+            "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Deluxe-Apartment_Copyright-Markus-Kaiser-2.jpg",
+            "label": "Big and Bold Studio"
+          },
+          {
+            "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Deluxe-Apartment_Copyright-Markus-Kaiser-5.jpg",
+            "label": "Big and Bold Studio"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Ausenansicht_Copyright-Markus-Kaiser-3.jpg",
+          "label": "Fachada"
+        },
+        {
+          "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Dachterrasse_Copyright-Markus-Kaiser.jpg",
+          "label": "Terraza"
+        },
+        {
+          "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Gym_Copyright-Markus-Kaiser-2.jpg",
+          "label": "Gimnasio"
+        },
+        {
+          "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Learning-Lounge_Copyright-Markus-Kaiser.jpg",
+          "label": "Sala de estudio"
+        },
+        {
+          "url": "https://triberaliving.com/wp-content/uploads/2025/10/MILESTONE-Graz-Lend_Washing-Lounge_Copyright-Markus-Kaiser-2_edited.jpg",
+          "label": "Lavandería"
+        }
+      ]
+    },
+    "r26": {
+      "source": "https://www.stuwo.at/en/dormitories/graz/studentcity/",
+      "rooms": {
+        "26-1": [
+          {
+            "url": "https://www.stuwo.at/wp-content/uploads/2019/07/H19_Zimmer_Kat.B_18.jpg",
+            "label": "Habitación · categoría B"
+          },
+          {
+            "url": "https://www.stuwo.at/wp-content/uploads/2020/11/STUWO-Graz-Student-City-Kategorie-B-1030x687.jpg",
+            "label": "Habitación · categoría B"
+          },
+          {
+            "url": "https://www.stuwo.at/wp-content/uploads/2019/07/H19_Zimmer_Kat.B_11-1030x700.jpg",
+            "label": "Habitación · categoría B"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2019/07/H19_Au%C3%9Fenansicht_11-1030x686.jpg",
+          "label": "Fachada"
+        },
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2019/07/H19_Musikraum_1-1030x686.jpg",
+          "label": "Sala de música"
+        },
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2019/07/H19_Gemeinschaftsk%C3%BCche_1-1030x693.jpg",
+          "label": "Cocina comunitaria"
+        },
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2019/07/H19_Fitnessraum_11-1030x686.jpg",
+          "label": "Gimnasio"
+        }
+      ]
+    },
+    "r27": {
+      "source": "https://www.greenbox.co.at/coolcity/",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_coolcity_1-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_coolcity_2-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_coolcity_3-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_coolcity_4-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/04/greenbox_coolcity_5-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r28": {
+      "source": "https://www.stuwo.at/en/dormitories/graz/smart-living/",
+      "rooms": {
+        "28-2": [
+          {
+            "url": "https://www.stuwo.at/wp-content/uploads/2024/09/H20_B2_Zimmer-Heinzl-1030x773.jpg",
+            "label": "Habitación · categoría B2"
+          }
+        ],
+        "28-3": [
+          {
+            "url": "https://www.stuwo.at/wp-content/uploads/2020/01/H20_Zimmer_Kat.A_8.jpg",
+            "label": "Apartamento · categoría A"
+          },
+          {
+            "url": "https://www.stuwo.at/wp-content/uploads/2019/07/H20_Zimmer_Kat.A_6-1030x686.jpg",
+            "label": "Apartamento · categoría A"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2024/09/H20_Aussen-Heinzl-2-Klein-1030x657.jpg",
+          "label": "Exterior"
+        },
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2020/11/STUWO-Graz-Garten-1030x687.jpg",
+          "label": "Jardín"
+        },
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2020/11/STUWO-Graz-Smart-Living-Fitness-1030x687.jpg",
+          "label": "Gimnasio"
+        },
+        {
+          "url": "https://www.stuwo.at/wp-content/uploads/2019/03/H20_allgemein_Partyraum-1030x773.jpg",
+          "label": "Sala de ocio"
+        }
+      ]
+    },
+    "r29": {
+      "source": "https://www.greenbox.co.at/west/",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/02/greenbox_west_7.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/02/greenbox_west_1-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/02/greenbox_west_2-scaled.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/02/greenbox_west_9.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        },
+        {
+          "url": "https://www.greenbox.co.at/wp-content/uploads/2022/02/greenbox_west_12.jpg",
+          "label": "Foto de la galería oficial de la residencia"
+        }
+      ]
+    },
+    "r23": {
+      "source": "https://www.lumyaliving.com/sites/graz",
+      "rooms": {
+        "23-0": [
+          {
+            "url": "https://www.datocms-assets.com/196210/1771398083-graz-standard-studio-10.avif?h=800",
+            "label": "Ejemplo oficial del Standard Studio",
+            "source": "https://www.lumyaliving.com/rooms/graz-standard-studio"
+          },
+          {
+            "url": "https://www.datocms-assets.com/196210/1771398083-graz-standard-studio-11.avif?h=800",
+            "label": "Ejemplo oficial del Standard Studio",
+            "source": "https://www.lumyaliving.com/rooms/graz-standard-studio"
+          },
+          {
+            "url": "https://www.datocms-assets.com/196210/1771398083-graz-standard-studio-12.avif?h=800",
+            "label": "Ejemplo oficial del Standard Studio",
+            "source": "https://www.lumyaliving.com/rooms/graz-standard-studio"
+          },
+          {
+            "url": "https://www.datocms-assets.com/196210/1771398083-graz-standard-studio-13.avif?h=800",
+            "label": "Ejemplo oficial del Standard Studio",
+            "source": "https://www.lumyaliving.com/rooms/graz-standard-studio"
+          }
+        ]
+      },
+      "general": [
+        {
+          "url": "https://www.datocms-assets.com/196210/1771398111-graz-austria-site-4.avif?h=600",
+          "label": "Galería general de Lumya Graz"
+        },
+        {
+          "url": "https://www.datocms-assets.com/196210/1771398112-graz-austria-site-18.avif?h=600",
+          "label": "Galería general de Lumya Graz"
+        },
+        {
+          "url": "https://www.datocms-assets.com/196210/1771398111-graz-austria-site-5.avif?h=600",
+          "label": "Galería general de Lumya Graz"
+        },
+        {
+          "url": "https://www.datocms-assets.com/196210/1771398106-graz-austria-site-9.avif?h=600",
+          "label": "Galería general de Lumya Graz"
+        },
+        {
+          "url": "https://www.datocms-assets.com/196210/1771398109-graz-austria-site-8.avif?h=600",
+          "label": "Galería general de Lumya Graz"
+        }
+      ]
+    },
+    "r2": {
+      "source": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "rooms": {},
+      "general": [
+        {
+          "url": "https://www.khg-graz.at/img/86/87/809f459a6d711f975a77/QL_04_24_III-15.jpg",
+          "label": "Quartier Leech · fotografía de Harry Schiffer"
+        }
+      ]
+    }
+  }
+}
