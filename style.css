@@ -49,6 +49,7 @@ h1 {font-size:clamp(2rem,4.1vw,3.8rem);font-weight:740;letter-spacing:-.04em;lin
 .trip dt {color:#b4d2d3;font-size:.8rem}
 .trip dd {font-weight:650}
 .trip span {color:#b4d2d3;font-weight:400}
+.compare-hint-compact,#fuentes .source-checked {display:none}
 .content {padding-block:1.6rem 2.5rem}
 .content > section + section {margin-top:2rem;padding-top:1.3rem;border-top:1px solid var(--line)}
 .hint {margin-top:.42rem;color:var(--muted)}
@@ -128,10 +129,25 @@ footer {background:#e3ecea;color:#354f58;padding:.7rem 0;font-size:.83rem}
 }
 @media (max-width:515px) {
   .shell {width:calc(100% - 1.25rem)}
-  .mast-inner {flex-wrap:wrap;gap:.2rem;padding-block:.5rem}
-  nav {gap:.75rem}
-  .trip,.recommendations {grid-template-columns:1fr}
-  .trip div {display:flex;gap:.45rem;align-items:baseline;flex-wrap:wrap}
+  .mast-inner {min-height:44px}
+  .masthead .brand {display:none}
+  .masthead nav {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.15rem;width:100%}
+  .masthead nav a {
+    display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+    min-height:44px;padding:.2rem .15rem;gap:.1rem .24rem;text-align:center;line-height:1.2
+  }
+  #saved-count {margin-left:0}
+  .intro-inner {gap:.45rem;padding-block:.7rem .8rem}
+  h1 {font-size:clamp(1.52rem,6.1vw,1.9rem);line-height:1.12;text-wrap:balance}
+  .intro-description,.trip-checked,.compare-hint-wide {display:none}
+  .trip {grid-template-columns:1fr;gap:.12rem;border-top:0;padding:0;line-height:1.35}
+  .trip dt {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .trip dd {font-size:.92rem}
+  .trip div:nth-child(2) dd {color:#cce1e1;font-weight:500}
+  .content {padding-top:1rem}
+  .compare-hint-compact {display:inline}
+  #fuentes .source-checked {display:block}
+  .recommendations {grid-template-columns:1fr}
   .quick label:first-child {grid-column:span 2}
   .quick button {justify-self:start}
   input,select {font-size:16px}
@@ -168,7 +184,7 @@ footer {background:#e3ecea;color:#354f58;padding:.7rem 0;font-size:.83rem}
 .guide > p {margin:0 .7rem .55rem}
 .reference-list {columns:3;padding-left:1.8rem;margin:.5rem .7rem .65rem 0}
 .reference-list li {break-inside:avoid}
-.presets {display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;padding:.55rem .75rem 0}
+.presets {display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;padding:0 .75rem .55rem}
 .presets button {border-color:#a6bebb;border-radius:20px;padding:.26rem .58rem;font-size:.8rem}
 .presets button[aria-pressed=true] {background:var(--accent);border-color:var(--accent);color:white}
 .jump-results {margin-left:auto;font-size:.8rem}

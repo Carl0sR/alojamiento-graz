@@ -23,23 +23,23 @@
     <div class="shell intro-inner">
       <div>
         <h1>Alojamiento estudiantil<br class="desktop"> en Graz</h1>
-        <p>Compara habitaciones de uso individual para tu intercambio y consulta cómo llegar al campus a pie.</p>
+        <p class="intro-description">Compara habitaciones de uso individual para tu intercambio y consulta cómo llegar al campus a pie.</p>
       </div>
       <dl class="trip">
         <div><dt>Estancia</dt><dd>Febrero–julio de 2027 <span>· 6 meses</span></dd></div>
         <div><dt>Campus de referencia</dt><dd>Universitätsplatz 3, 8010 Graz</dd></div>
-        <div><dt>Última consulta</dt><dd>30 de noviembre de 2026</dd></div>
+        <div class="trip-checked"><dt>Última consulta</dt><dd><time datetime="2026-11-30">30 de noviembre de 2026</time></dd></div>
       </dl>
     </div>
   </section>
   <div class="shell content">
     <section id="comparador" aria-labelledby="compare-heading">
       <h2 id="compare-heading">Comparador de residencias</h2>
-      <p class="hint">Compara las tarifas publicadas y confirma con la residencia si tiene plaza del 1 de febrero al 31 de julio de 2027.</p>
+      <p class="hint"><span class="compare-hint-wide">Compara las tarifas publicadas y confirma con la residencia si tiene plaza del 1 de febrero al 31 de julio de 2027.</span><span class="compare-hint-compact">Confirma plaza y fechas con la residencia.</span></p>
       <details class="guide" id="guia">
         <summary>Cómo elegir residencia</summary>
         <dl class="guide-grid">
-          <div><dt>Estancia y llegada</dt><dd>El mínimo suele ser un semestre. Consulta <strong>Duración contractual</strong> y confirma entrada y salida con el operador, especialmente julio. Si llegas antes, consulta <a href="https://www.graztourismus.at/en/accommodation-packages">hoteles y albergues de Graz</a>.</dd></div>
+          <div><dt>Estancia y llegada</dt><dd>El mínimo suele ser un semestre. Consulta <strong>Duración contractual</strong> y confirma con el operador la entrada el 1 de febrero y la salida el 31 de julio de 2027. Si llegas antes, consulta <a href="https://www.graztourismus.at/en/accommodation-packages">hoteles y albergues de Graz</a>.</dd></div>
           <div><dt>Presupuesto y fianza</dt><dd>Los 250 € al mes de la guía universitaria son una referencia general. El presupuesto para estas fechas depende de la modalidad y los servicios. Abre <strong>Costes y condiciones</strong> para ver los cargos publicados y la fianza, que suele ser de dos mensualidades y se devuelve según las condiciones del contrato.</dd></div>
           <div><dt>Dormitorio y zonas comunes</dt><dd>Una habitación individual es de uso exclusivo. La cocina y el baño pueden compartirse, a menudo en unidades mixtas. Si quieres una unidad completa, filtra por <strong>Estudio o apartamento privado</strong> y comprueba la ficha.</dd></div>
           <div><dt>Trayecto y solicitud</dt><dd>Ordena por <strong>Distancia a pie</strong> para comparar las rutas medidas. Cada operador fija sus fechas y trámite de solicitud. Abre <strong>Reserva o contacto</strong> para confirmar plazo, plaza y condiciones.</dd></div>
@@ -49,17 +49,17 @@
       <p id="load-status" role="status">Cargando residencias…</p>
       <div id="explorer" hidden>
       <form id="filters">
-        <div class="presets" role="group" aria-label="Filtros rápidos">
-          <button type="button" data-filter="type" data-value="individual" aria-pressed="false">Habitación individual</button>
-          <button type="button" data-filter="time" data-value="15" aria-pressed="false">Hasta 15 min a pie</button>
-          <button type="button" data-filter="duration" data-value="flexible" aria-pressed="false">Estancia flexible o Erasmus</button>
-          <a class="jump-results" href="#result-count">Ir a los resultados</a>
-        </div>
         <div class="quick">
           <label>Residencia o dirección <input type="search" name="query" placeholder="P. ej. Leechgasse"></label>
           <label>Precio mensual máximo (€) <input name="price" type="number" min="0" step="1" placeholder="Sin límite"></label>
           <label>Tipo de habitación <select name="type"><option value="">Todos</option><option value="individual">Habitación individual</option><option value="estudio">Estudio o apartamento privado</option><option value="twin">Twin de uso exclusivo</option></select></label>
           <button type="reset" class="quiet">Restablecer</button>
+        </div>
+        <div class="presets" role="group" aria-label="Filtros rápidos">
+          <button type="button" data-filter="type" data-value="individual" aria-pressed="false">Habitación individual</button>
+          <button type="button" data-filter="time" data-value="15" aria-pressed="false">Hasta 15 min a pie</button>
+          <button type="button" data-filter="duration" data-value="flexible" aria-pressed="false">Estancia flexible o Erasmus</button>
+          <a class="jump-results" href="#result-count">Ir a los resultados</a>
         </div>
         <details id="more-filters">
           <summary>Más filtros</summary>
@@ -109,6 +109,7 @@
     </section>
     <section id="fuentes" aria-labelledby="sources-heading">
       <h2 id="sources-heading">Fuentes y criterios</h2>
+      <p class="source-checked secondary">Última consulta del catálogo el <time datetime="2026-11-30">30 de noviembre de 2026</time>.</p>
       <p>Los operadores tramitan las solicitudes de alojamiento. Cada ficha enlaza la tarifa y, cuando existe, la página de reserva o de condiciones. La fianza se muestra por separado.</p>
       <ul class="source-list">
         <li><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio de la Universidad de Graz</a></li>

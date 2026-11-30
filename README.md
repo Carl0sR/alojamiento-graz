@@ -30,3 +30,5 @@ Se probó en Chromium a 1440 × 1000 y con emulación táctil de iPhone 13. Se r
 ## Orientación para elegir
 
 La guía desplegable del comparador relaciona estancia, llegada, presupuesto, fianza, espacios compartidos y solicitud con los controles correspondientes. Los filtros rápidos de habitación individual, trayectos medidos de hasta 15 minutos y estancia flexible o Erasmus se combinan con los demás filtros y se sincronizan con los campos y las etiquetas activas. La sección de fuentes enlaza los dos directorios de residencias y documenta la correspondencia con los operadores del directorio universitario. Los portales de alquiler y asesoramiento se enlazan como recursos externos.
+
+En móvil, la cabecera prioriza el periodo y la dirección del campus para acercar la búsqueda a la primera pantalla. La fecha de consulta del catálogo está en Fuentes y criterios.
