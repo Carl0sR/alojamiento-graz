@@ -31,7 +31,7 @@
           <div><dt>Estancia y llegada</dt><dd>El mínimo suele ser un semestre. Consulta <strong>Duración contractual</strong> y confirma con el operador la entrada el 1 de febrero y la salida el 31 de julio de 2027. Si llegas antes, consulta <a href="https://www.graztourismus.at/en/accommodation-packages">hoteles y albergues de Graz</a>.</dd></div>
           <div><dt>Presupuesto y fianza</dt><dd>Los 250 € al mes de la guía universitaria son una referencia general. El presupuesto para estas fechas depende de la modalidad y los servicios. Abre <strong>Costes y condiciones</strong> para ver los cargos publicados y la fianza, que suele ser de dos mensualidades y se devuelve según las condiciones del contrato.</dd></div>
           <div><dt>Dormitorio y zonas comunes</dt><dd>Una habitación individual es de uso exclusivo. La cocina y el baño pueden compartirse, a menudo en unidades mixtas. Si quieres una unidad completa, filtra por <strong>Estudio o apartamento privado</strong> y comprueba la ficha.</dd></div>
-          <div><dt>Trayecto y solicitud</dt><dd>Ordena por <strong>Distancia a pie</strong> para comparar las rutas medidas. Cada operador fija sus fechas y trámite de solicitud. Abre <strong>Reserva o contacto</strong> para confirmar plazo, plaza y condiciones.</dd></div>
+          <div><dt>Trayecto y solicitud</dt><dd>Compara el trayecto al campus con el trayecto a Hauptplatz, en el centro histórico. Cada operador fija sus fechas y trámite de solicitud. Abre <strong>Reserva o contacto</strong> para confirmar plazo, plaza y condiciones.</dd></div>
         </dl>
         <div class="guide-links"><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio</a><a href="https://www.oeadstudenthousing.at/en/accommodation/Graz/">Residencias OeAD en Graz</a></div>
       </details>
@@ -55,8 +55,9 @@
           <summary>Más filtros</summary>
           <div class="advanced">
             <label>Zona postal <select name="zone"><option value="">Todas</option></select></label>
-            <label>Distancia máxima (km) <input name="distance" type="number" min="0" step="0.1" placeholder="Sin límite"></label>
-            <label>Tiempo máximo a pie (min) <input name="time" type="number" min="0" step="1" placeholder="Sin límite"></label>
+            <label>Distancia máxima al campus (km) <input name="distance" type="number" min="0" step="0.1" placeholder="Sin límite"></label>
+            <label>Tiempo máximo al campus (min) <input name="time" type="number" min="0" step="1" placeholder="Sin límite"></label>
+            <label>Tiempo máximo al centro (min) <input name="centerTime" type="number" min="0" step="1" placeholder="Sin límite"></label>
             <label>Disponibilidad de febrero a julio <select name="availability"><option value="">Cualquier estado</option><option value="confirmada">Confirmada</option><option value="pendiente">Pendiente</option><option value="no disponible">No disponible</option></select></label>
             <label>Duración contractual <select name="duration"><option value="">Cualquiera</option><option value="compatible">Seis meses confirmados</option><option value="flexible">Opciones flexibles o Erasmus</option><option value="consulta">Pendiente de consulta</option><option value="restriccion">Restricciones publicadas</option></select></label>
             <label>Gastos incluidos <select name="included"><option value="">Cualquiera</option><option value="internet">Internet</option><option value="limpieza">Limpieza</option><option value="suministros">Suministros</option></select></label>
@@ -67,10 +68,10 @@
       </form>
       <div class="result-bar">
         <div id="result-count" tabindex="-1" role="status" aria-live="polite"></div>
-        <label class="sort">Orden <select id="sort"><option value="distance">Distancia a pie</option><option value="time">Tiempo a pie</option><option value="price">Precio publicado</option><option value="name">Residencia</option><option value="affinity" disabled>Afinidad</option></select></label>
+        <label class="sort">Orden <select id="sort"><option value="distance">Distancia al campus</option><option value="time">Tiempo al campus</option><option value="centerDistance">Distancia al centro</option><option value="centerTime">Tiempo al centro</option><option value="price">Precio publicado</option><option value="name">Residencia</option><option value="affinity" disabled>Afinidad</option></select></label>
       </div>
       <div id="active" class="active" aria-label="Filtros activos"></div>
-      <p id="walk-note" class="callout">Las rutas medidas indican distancia y tiempo de Valhalla. Los trayectos pendientes se pueden consultar por dirección y quedan al final. El filtro directo de precio usa el importe inferior publicado. El asistente marca un presupuesto sin verificar cuando la tarifa es orientativa o el rango supera el límite.</p>
+      <p id="walk-note" class="callout">Compara el campus con Hauptplatz, la plaza principal del casco histórico. Las rutas peatonales medidas proceden de Valhalla. Los trayectos pendientes se pueden consultar por dirección y quedan al final. El filtro directo de precio usa el importe inferior publicado. El asistente marca un presupuesto sin verificar cuando la tarifa es orientativa o el rango supera el límite.</p>
       <div class="workspace">
         <div class="results">
           <table id="table">
@@ -80,8 +81,11 @@
           <div id="empty" class="empty" hidden><h3>No hay coincidencias</h3><p>Quita un filtro, amplía el límite o revisa los requisitos del asistente.</p><button type="reset" form="filters">Restablecer filtros</button></div>
         </div>
         <aside class="map" aria-labelledby="map-title">
-          <div class="map-head"><h3 id="map-title">Mapa de ubicaciones</h3><label>Ver en el mapa<select id="map-select"></select></label></div>
-          <div id="map-frame" role="region" aria-label="Mapa interactivo de las residencias y el campus"></div>
+          <div class="map-head"><h3 id="map-title">Mapa de ubicaciones</h3><div class="map-controls">
+            <label>Ver en el mapa<select id="map-select"></select></label>
+            <label id="map-destination-field" hidden>Destino de la ruta<select id="map-destination"><option value="campus">Campus</option><option value="center">Centro · Hauptplatz</option></select></label>
+          </div></div>
+          <div id="map-frame" role="region" aria-label="Mapa interactivo de las residencias, el campus y el centro"></div>
           <div class="map-foot"><p id="map-address"></p><p id="map-status"></p><a id="open-map" target="_blank" rel="noopener">Abrir en Google Maps ↗</a></div>
         </aside>
       </div>
@@ -105,6 +109,7 @@
         <li><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio de la Universidad de Graz</a></li>
         <li><a href="https://www.uni-graz.at/en/study/studying-at-the-university-of-graz/accommodation/">Directorio de alojamiento de la Universidad de Graz</a></li>
         <li><a href="https://www.oeadstudenthousing.at/en/accommodation/Graz/">Directorio de residencias OeAD en Graz</a></li>
+        <li><a href="https://www.graztourismus.at/en/sightseeing-culture/sights/hauptplatz-town-hall_shg_1456">Hauptplatz, plaza principal del casco histórico</a></li>
         <li><a href="data.json">Datos y fuentes en JSON</a></li>
       </ul>
       <details class="guide coverage">

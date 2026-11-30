@@ -50,7 +50,8 @@ function passes({ residence, offer }) {
       (booking === 'no-fee' && residence.fees === 'Sin cuota al firmar') ||
       (booking === 'fees-known' && residence.fees != null)) &&
     (!period || (period === 'target') === inPeriod(residence.period)) &&
-    (preferences.rule('price') || numPass(val('price'), offer.monthly)) && numPass(val('distance'), route.meters, 1000) && (preferences.rule('time') || numPass(val('time'), route.minutes));
+    (preferences.rule('price') || numPass(val('price'), offer.monthly)) && numPass(val('distance'), route.meters, 1000) && (preferences.rule('time') || numPass(val('time'), route.minutes)) &&
+    (preferences.rule('centerTime') || numPass(val('centerTime'), residence.centerRoute.minutes));
 }
 
 function compare(a, b) {
@@ -63,6 +64,8 @@ function compare(a, b) {
   const metric = {
     distance: item => item.residence.route.meters,
     time: item => item.residence.route.minutes,
+    centerDistance: item => item.residence.centerRoute.meters,
+    centerTime: item => item.residence.centerRoute.minutes,
     price: item => item.offer.monthly
   }[key];
   if (metric) {
@@ -85,23 +88,29 @@ function affinitySummary(result) {
   return '<div class="affinity">' + pending + '<p class="secondary">' + safe(lines.join(' · ')) + '</p></div>';
 }
 
+function walkText(route) {
+  return [
+    route.meters == null ? null : new Intl.NumberFormat('es-ES').format(route.meters) + ' m',
+    route.minutes == null ? null : route.minutes + ' min'
+  ].filter(Boolean).join(' · ');
+}
+
 function renderTable() {
   const opened = new Set([...table.querySelectorAll('details[open]')].map(node => node.closest('tbody').id));
   for (const body of [...table.tBodies]) body.remove();
   for (const { residence: r, offer: o, affinity } of displayed) {
     const group = table.createTBody();
     group.id = 'offer-' + o.id;
-    const walk = [
-      r.route.meters == null ? null : new Intl.NumberFormat('es-ES').format(r.route.meters) + ' m',
-      r.route.minutes == null ? null : r.route.minutes + ' min'
-    ].filter(Boolean).join(' · ');
+    const walk = walkText(r.route);
+    const centerWalk = walkText(r.centerRoute);
     const fields = [
       ['Uso del alojamiento', o.configuration], ['Gastos incluidos', r.included],
       ['Cargos obligatorios publicados', r.fees], ['Fianza', r.deposit],
       ['Coste total de seis meses', o.total == null ? null : euros.format(o.total)],
       ['Vigencia de la tarifa', r.period], ['Fechas de contrato', duration[r.duration]],
       ['Condiciones de reserva', r.conditions], ['Consulta de la tarifa', checkpoint(r.checked)],
-      ['Trayecto desde la residencia', walk ? r.route.service + ' · ' + checkpoint(r.route.checked) : 'Sin cifra verificable · ' + checkpoint(r.route.checked)]
+      ['Trayecto al campus', walk ? r.route.service + ' · ' + checkpoint(r.route.checked) : 'Sin cifra verificable · ' + checkpoint(r.route.checked)],
+      ['Trayecto al centro', centerWalk ? r.centerRoute.service + ' · ' + checkpoint(r.centerRoute.checked) : 'Sin cifra verificable · ' + checkpoint(r.centerRoute.checked)]
     ];
     const savedHere = saved.has(o.id);
     const shortWalk = r.route.minutes != null && r.route.minutes <= 15;
@@ -109,7 +118,10 @@ function renderTable() {
       <tr>
         <th scope="rowgroup"><strong class="res-name">${safe(r.name)}</strong><p class="secondary">${safe(r.address)}</p><span class="room">${safe(o.label)}</span>${affinitySummary(affinity)}</th>
         <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span><p class="secondary">${safe(r.period)}</p></td>
-        <td data-label="A pie"><p class="walk-value">${safe(walk || 'Pendiente')}</p>${shortWalk ? '<span class="status confirmed">≤15 min</span><br>' : ''}${link(r.route.url, 'Ver ruta ↗')}</td>
+        <td data-label="A pie">
+          <div class="walk-group">${link(r.route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${safe(walk || 'Pendiente')}</p></div>
+          <div class="walk-group">${link(r.centerRoute.url, 'Centro ↗')}<p class="walk-value">${safe(centerWalk || 'Pendiente')}</p></div>
+        </td>
         <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>
         <td class="actions"><div class="action-buttons"><button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}">${savedHere ? 'Guardada' : 'Guardar'}</button><button type="button" data-map="${safe(r.id)}">Ver mapa</button></div></td>
       </tr>
@@ -173,25 +185,31 @@ function buildMap() {
 function showMap(refit = false) {
   const id = $('#map-select').value;
   const residence = data.residences.find(record => record.id === id);
-  const address = residence?.address ?? data.campus;
-  const location = residence ? residence.location : data.campusLocation;
+  const isCenter = id === 'center';
+  const address = residence?.address ?? (isCenter ? data.center : data.campus);
+  const location = residence ? residence.location : (isCenter ? data.centerLocation : data.campusLocation);
+  const toCenter = $('#map-destination').value === 'center';
+  const selectedRoute = toCenter ? residence?.centerRoute : residence?.route;
+  $('#map-destination-field').hidden = !residence;
   $('#map-address').textContent = address;
   $('#open-map').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(address);
   $('#map-status').textContent = !map ? 'Mapa no disponible. Abre la dirección en Google Maps.' :
-    (location ? '' : 'Ubicación sin marcador comprobado. Consulta la dirección en Google Maps.');
+    (location ? (residence && !selectedRoute?.shape ? 'Trayecto pendiente de medición.' : '') : 'Ubicación sin marcador comprobado. Consulta la dirección en Google Maps.');
   if (!map) return;
   const L = window.L;
   markerLayer.clearLayers();
   walkLayer.clearLayers();
   const points = [
     { id: 'campus', name: 'Universidad de Graz', location: data.campusLocation },
+    { id: 'center', name: 'Centro · Hauptplatz', location: data.centerLocation },
     ...visibleResidences.filter(item => item.location)
   ];
   for (const point of points) {
     const isCampus = point.id === 'campus';
-    const isSelected = point.id === id && !isCampus;
-    const size = isSelected || isCampus ? 15 : 11;
-    const icon = L.divIcon({ className: 'map-dot' + (isCampus ? ' campus' : '') +
+    const isCenterPoint = point.id === 'center';
+    const isSelected = point.id === id && !isCampus && !isCenterPoint;
+    const size = isSelected || isCampus || isCenterPoint ? 15 : 11;
+    const icon = L.divIcon({ className: 'map-dot' + (isCampus ? ' campus' : isCenterPoint ? ' center' : '') +
       (isSelected ? ' selected' : ''), iconSize: [size, size] });
     const text = document.createElement('span');
     text.textContent = point.name;
@@ -202,10 +220,10 @@ function showMap(refit = false) {
         $('#map-select').focus({ preventScroll: true });
       }).addTo(markerLayer);
   }
-  if (residence?.route.shape) {
-    const route = L.polyline(residence.route.shape, { color: '#075e56', weight: 4 }).addTo(walkLayer);
+  if (selectedRoute?.shape) {
+    const route = L.polyline(selectedRoute.shape, { color: toCenter ? '#825522' : '#075e56', weight: 4 }).addTo(walkLayer);
     map.fitBounds(route.getBounds(), { padding: [25, 25], maxZoom: 16, animate: false });
-  } else if (residence && location) {
+  } else if ((residence || isCenter) && location) {
     map.setView(location.coordinates, 16, { animate: false });
   } else if (refit || id === 'campus') {
     map.fitBounds(points.map(point => point.location.coordinates), { padding: [25, 25], maxZoom: 15, animate: false });
@@ -215,11 +233,11 @@ function showMap(refit = false) {
 function updateMap() {
   const select = $('#map-select');
   const previous = select.value;
-  select.replaceChildren(new Option('Universidad de Graz', 'campus'));
+  select.replaceChildren(new Option('Universidad de Graz', 'campus'), new Option('Centro · Hauptplatz', 'center'));
   const residences = new Map(displayed.map(({ residence }) => [residence.id, residence]));
   visibleResidences = [...residences.values()];
   for (const { id, name } of visibleResidences) select.add(new Option(name, id));
-  select.value = residences.has(previous) ? previous : 'campus';
+  select.value = residences.has(previous) || previous === 'center' ? previous : 'campus';
   showMap(true);
 }
 
@@ -307,6 +325,7 @@ async function start() {
     });
     $('#sort').addEventListener('change', render);
     $('#map-select').addEventListener('change', () => showMap());
+    $('#map-destination').addEventListener('change', () => showMap());
     document.addEventListener('click', event => {
       const button = event.target.closest('button');
       if (button?.dataset.map) {

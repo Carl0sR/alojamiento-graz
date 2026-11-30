@@ -204,3 +204,9 @@ footer {background:#e3ecea;color:#354f58;padding:.7rem 0;font-size:.83rem}
   .preference-header,.preference-footer {padding-inline:.7rem}
   #preference-step {padding:.7rem}
 }
+
+.walk-group + .walk-group {margin-top:.34rem;padding-top:.28rem;border-top:1px solid var(--line)}
+.walk-group a {font-size:.77rem;font-weight:650}
+.short-walk {color:var(--accent);font-weight:700}
+.map-controls {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:.5rem}
+.map-dot.center {background:#825522;border-radius:3px}

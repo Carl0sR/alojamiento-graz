@@ -3,7 +3,8 @@ const defaultSteps = [
   { key: 'type', title: 'Tipo de habitación', help: 'Una habitación individual puede tener cocina o baño compartidos.' },
   { key: 'price', title: 'Presupuesto mensual', help: 'Introduce el máximo para la renta mensual en euros. La fianza y los cargos se consultan en cada ficha.' },
   { key: 'included', title: '¿Qué quieres que incluya la renta?', help: 'Elige el gasto o servicio que más te importa. Si el operador no indica si está incluido, lo verás como pendiente.' },
-  { key: 'time', title: 'Tiempo máximo a pie', help: 'Introduce el máximo en minutos. Algunas rutas siguen pendientes de medición.' },
+  { key: 'time', title: '¿A cuánto del campus?', help: 'Indica cuántos minutos como máximo caminarías hasta Universitätsplatz 3.' },
+  { key: 'centerTime', title: '¿A cuánto del centro?', help: 'Indica cuántos minutos como máximo caminarías hasta Hauptplatz, la plaza principal del casco histórico.' },
   { key: 'residences', title: 'Residencias que te interesan', help: 'Si ya tienes alguna residencia en mente, puedes marcarla aquí. Si es tu primera búsqueda en Graz, puedes saltar este paso.' }
 ];
 
@@ -61,7 +62,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
   function titleFor(key, value) {
     if (key === 'type') return types[value];
     if (key === 'price') return 'Hasta ' + value + ' €/mes';
-    if (key === 'time') return 'Hasta ' + value + ' min a pie';
+    if (key === 'time' || key === 'centerTime') return 'Hasta ' + value + ' min a pie al ' + (key === 'time' ? 'campus' : 'centro');
     if (key === 'zone') return 'Zona ' + value;
     if (key === 'included') return {internet:'Internet incluido', limpieza:'Limpieza incluida', suministros:'Suministros incluidos'}[value];
     return value.map(id => knownResidences.get(id)).join(', ');
@@ -217,7 +218,10 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
     if (key === 'type') return offer.type == null ? null : offer.type === value;
     if (key === 'zone') return residence.zone == null ? null : residence.zone === value;
     if (key === 'included') return includesService(residence.included, value) ? true : null;
-    if (key === 'time') return residence.route.minutes == null ? null : residence.route.minutes <= Number(value);
+    if (key === 'time' || key === 'centerTime') {
+      const minutes = (key === 'time' ? residence.route : residence.centerRoute).minutes;
+      return minutes == null ? null : minutes <= Number(value);
+    }
     if (key === 'residences') return value.includes(residence.id);
     if (offer.monthly == null || !inPeriod(residence.period)) return null;
     if (offer.monthly > Number(value)) return false;
