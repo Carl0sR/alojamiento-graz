@@ -48,3 +48,5 @@ La tabla y el mapa distinguen el trayecto al campus del trayecto a Hauptplatz, l
 Al aplicar preferencias, el resumen común muestra sus pesos y permite volver a editarlos. Cada fila indica el nivel y los puntos obtenidos. La leyenda usa alta a partir del 75 %, media desde el 40 % hasta menos del 75 %, y baja por debajo del 40 %. Los datos pendientes se señalan por separado. Abre la puntuación de una fila para consultar las aportaciones y el estado de cada requisito.
 
 En el listado, cada opción y sus condiciones forman un bloque. Abre la insignia de afinidad para ver el desglose. La puntuación y los avisos conservan su significado en la leyenda común.
+
+Los iconos de afinidad y de su leyenda proceden del catálogo local Tabler Icons 3.51.0 de DIKAIO. Se sirven los cuatro SVG originales junto con [su licencia MIT](vendor/tabler/LICENSE).
