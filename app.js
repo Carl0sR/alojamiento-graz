@@ -76,16 +76,28 @@ function compare(a, b) {
   return collator.compare(a.residence.name, b.residence.name) || collator.compare(a.offer.label, b.offer.label);
 }
 
-function affinitySummary(result) {
+const affinityIcon = kind => '<span class="affinity-icon ' + kind + '" aria-hidden="true"></span>';
+
+function affinitySummary(result, name, open) {
   if (!preferences.active()) return '';
-  const lines = [];
-  if (result.total) lines.push('Afinidad ' + result.score + '/' + result.total);
-  if (result.matched.length) lines.push('Cumple ' + result.matched.join(', '));
-  if (!result.score && !result.matched.length && !result.pendingRequired.length) lines.push('Sin criterios confirmados a favor');
-  if (result.pendingPreferred.length) lines.push('Preferencias sin verificar: ' + result.pendingPreferred.join(', '));
-  const pending = result.pendingRequired.length ? '<span class="status">Requisitos pendientes de verificación</span>' +
-    '<p class="secondary">' + safe(result.pendingRequired.join(', ')) + '</p>' : '';
-  return '<div class="affinity">' + pending + '<p class="secondary">' + safe(lines.join(' · ')) + '</p></div>';
+  const ratio = result.total ? result.score / result.total : 0;
+  const level = ratio >= .75 ? ['high','Alta'] : ratio >= .4 ? ['medium','Media'] : ['low','Baja'];
+  const pending = result.pendingRequired.length || result.pendingPreferred.length;
+  const title = result.total ? affinityIcon(level[0]) + level[1] + ' ' + result.score + '/' + result.total :
+    (pending ? '' : 'Cumple los requisitos');
+  const pendingLabel = result.pendingRequired.length ? 'Requisitos pendientes' : 'Datos pendientes';
+  const contributions = result.contributions.map(({label, required, match, points}) => {
+    const status = match === null ? 'Por verificar' : match ? 'Cumple' : 'No cumple';
+    const value = required ? 'Requisito · ' + status : (points ? '+' + points : '0') + ' pts · ' + status;
+    return '<div><dt>' + safe(label) + '</dt><dd>' + value + '</dd></div>';
+  }).join('');
+  return `<details class="affinity" ${open ? 'open' : ''}>
+    <summary><span class="sr-only">Desglose de afinidad de ${safe(name)}. </span>
+      ${title ? '<span class="affinity-score">' + title + '</span>' : ''}
+      ${pending ? '<span class="affinity-pending">' + affinityIcon('pending') + pendingLabel + '</span>' : ''}
+    </summary>
+    <dl class="affinity-breakdown">${contributions}</dl>
+  </details>`;
 }
 
 function walkText(route) {
@@ -96,7 +108,8 @@ function walkText(route) {
 }
 
 function renderTable() {
-  const opened = new Set([...table.querySelectorAll('details[open]')].map(node => node.closest('tbody').id));
+  const opened = new Set([...table.querySelectorAll('details[open]')].map(node =>
+    node.closest('tbody').id + ':' + node.className));
   for (const body of [...table.tBodies]) body.remove();
   for (const { residence: r, offer: o, affinity } of displayed) {
     const group = table.createTBody();
@@ -116,7 +129,7 @@ function renderTable() {
     const shortWalk = r.route.minutes != null && r.route.minutes <= 15;
     group.innerHTML = `
       <tr>
-        <th scope="rowgroup"><strong class="res-name">${safe(r.name)}</strong><p class="secondary">${safe(r.address)}</p><span class="room">${safe(o.label)}</span>${affinitySummary(affinity)}</th>
+        <th scope="rowgroup"><strong class="res-name">${safe(r.name)}</strong><p class="secondary">${safe(r.address)}</p><span class="room">${safe(o.label)}</span>${affinitySummary(affinity, r.name, opened.has(group.id + ':affinity'))}</th>
         <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span><p class="secondary">${safe(r.period)}</p></td>
         <td data-label="A pie">
           <div class="walk-group">${link(r.route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${safe(walk || 'Pendiente')}</p></div>
@@ -125,7 +138,7 @@ function renderTable() {
         <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>
         <td class="actions"><div class="action-buttons"><button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}">${savedHere ? 'Guardada' : 'Guardar'}</button><button type="button" data-map="${safe(r.id)}">Ver mapa</button></div></td>
       </tr>
-      <tr><td class="detail-cell" colspan="5"><details class="details" ${opened.has(group.id) ? 'open' : ''}>
+      <tr><td class="detail-cell" colspan="5"><details class="details" ${opened.has(group.id + ':details') ? 'open' : ''}>
         <summary>Costes y condiciones <span class="sr-only">de ${safe(r.name)}</span></summary>
         <dl class="detail-grid">${fields.map(args => field(...args)).join('')}</dl>
         <div class="links">${link(r.apply, 'Reserva o contacto ↗')}${link(r.source, 'Fuente oficial ↗')}${r.policy ? link(r.policy, 'Condiciones o tarifas complementarias ↗') : ''}${r.route.entrance ? link(r.route.entrance, 'Entrada registrada en OpenStreetMap ↗') : ''}</div>
@@ -157,13 +170,26 @@ function renderActive() {
     });
     $('#active').append(button);
   }
+  const preferenceList = $('#affinity-criteria');
+  const workspace = $('.workspace');
+  const hasPreferences = preferences.active();
+  $('#affinity-panel').hidden = !hasPreferences;
+  workspace.classList.toggle('has-affinity', hasPreferences);
+  preferenceList.replaceChildren();
   for (const {key, text, mode} of preferences.descriptions()) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = text + ' · ' + mode;
+    const criterion = document.createElement('span');
+    const weight = document.createElement('span');
+    criterion.textContent = text;
+    weight.textContent = mode;
+    weight.className = 'secondary';
+    button.append(criterion, weight);
     button.setAttribute('aria-label', 'Editar criterio ' + text + ', ' + mode);
     button.onclick = () => preferences.open(key);
-    $('#active').append(button);
+    const item = document.createElement('li');
+    item.append(button);
+    preferenceList.append(item);
   }
 }
 

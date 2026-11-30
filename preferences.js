@@ -251,15 +251,16 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
       persist();
     },
     evaluate(item) {
-      const result = { rejected:false, pendingRequired:[], pendingPreferred:[], matched:[], score:0, total:0 };
+      const result = { rejected:false, pendingRequired:[], pendingPreferred:[], contributions:[], score:0, total:0 };
       for (const [key, rule] of Object.entries(current)) {
         const match = resultFor(key, item, rule.value);
-        const label = titleFor(key, rule.value);
+        const label = key === 'residences' ? 'Residencia de tu lista' : titleFor(key, rule.value);
         const required = rule.mode === 'required';
+        const points = !required && match === true ? rule.weight : 0;
+        result.contributions.push({ label, required, match, points });
         if (!required) result.total += rule.weight;
         if (match === true) {
-          result.matched.push(key === 'residences' ? 'residencia de tu lista' : label);
-          if (!required) result.score += rule.weight;
+          result.score += points;
         } else if (match === null) {
           (required ? result.pendingRequired : result.pendingPreferred).push(label);
         } else if (required) result.rejected = true;

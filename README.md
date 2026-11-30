@@ -44,3 +44,5 @@ Un requisito incompatible excluye la opción. Un requisito sin datos suficientes
 ## Campus y centro histórico
 
 La tabla y el mapa distinguen el trayecto al campus del trayecto a Hauptplatz, la plaza principal del casco histórico. La cercanía a cualquiera de los dos destinos se puede usar por separado como requisito o preferencia. El selector de destino del mapa alterna el trazado para la residencia elegida. Los trayectos medidos hacia Hauptplatz usan el entorno de la fuente del archiduque Johann como punto de llegada, con los mismos criterios de entrada y trazado peatonal que para el campus. Las opciones con medición pendiente conservan enlace por dirección y valores en `null`.
+
+Al aplicar preferencias, el resumen común muestra sus pesos y permite volver a editarlos. Cada fila indica el nivel y los puntos obtenidos. La leyenda usa alta a partir del 75 %, media desde el 40 % hasta menos del 75 %, y baja por debajo del 40 %. Los datos pendientes se señalan por separado. Abre la puntuación de una fila para consultar las aportaciones y el estado de cada requisito.
