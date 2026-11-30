@@ -90,9 +90,9 @@ function renderTable() {
       <tr>
         <th scope="rowgroup"><strong class="res-name">${safe(r.name)}</strong><p class="secondary">${safe(r.address)}</p><span class="room">${safe(o.label)}</span></th>
         <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span><p class="secondary">${safe(r.period)}</p></td>
-        <td data-label="A pie"><p>${safe(walk || 'Pendiente')}</p>${shortWalk ? '<span class="status confirmed">≤15 min a pie</span><br>' : ''}${link(r.route.url, 'Ver ruta ↗')}</td>
+        <td data-label="A pie"><p class="walk-value">${safe(walk || 'Pendiente')}</p>${shortWalk ? '<span class="status confirmed">≤15 min</span><br>' : ''}${link(r.route.url, 'Ver ruta ↗')}</td>
         <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>
-        <td class="actions"><button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}">${savedHere ? 'Guardada' : 'Guardar'}</button><button type="button" data-map="${safe(r.id)}">Ver mapa</button></td>
+        <td class="actions"><div class="action-buttons"><button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}">${savedHere ? 'Guardada' : 'Guardar'}</button><button type="button" data-map="${safe(r.id)}">Ver mapa</button></div></td>
       </tr>
       <tr><td class="detail-cell" colspan="5"><details class="details" ${opened.has(group.id) ? 'open' : ''}>
         <summary>Costes y condiciones <span class="sr-only">de ${safe(r.name)}</span></summary>

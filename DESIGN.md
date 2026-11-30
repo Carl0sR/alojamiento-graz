@@ -8,5 +8,7 @@ En móvil, la misma tabla se presenta como filas apiladas con etiquetas, y el ma
 
 La orientación se abre junto al comparador y mantiene visibles los controles principales. Los tres filtros rápidos se pueden combinar o desactivar y comparten estado con los campos avanzados. La sección de fuentes usa desplegables para el directorio universitario y los recursos de alquiler.
 
-En teléfonos de hasta 515 px, los tres enlaces de navegación ocupan una sola fila con áreas táctiles de 44 px. La introducción deja a la vista el título, la estancia y la dirección del campus. La fecha de consulta se muestra en Fuentes y criterios. El escritorio mantiene la navegación y la introducción completas.
+La cabecera reúne título, estancia, campus y navegación en una barra. En móvil puede distribuirlos en varias líneas y conserva áreas táctiles de 44 px. La fecha de consulta está en Fuentes y criterios.
 La búsqueda y los campos principales preceden a los atajos en el orden de lectura y de teclado.
+
+En escritorio, el mapa ocupa el 46 % del área de comparación y sigue visible al recorrer las filas. Su altura se adapta a la ventana. Hasta 1100 px pasa sobre la tabla para dar ancho al plano y conservar legibles las columnas. La tabla reduce el relleno vertical y mantiene las acciones en una sola línea.
