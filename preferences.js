@@ -1,19 +1,27 @@
 const types = { individual: 'Habitación individual', estudio: 'Estudio o apartamento privado', twin: 'Twin de uso exclusivo' };
-const steps = [
+const defaultSteps = [
   { key: 'type', title: 'Tipo de habitación', help: 'Una habitación individual puede tener cocina o baño compartidos.' },
   { key: 'price', title: 'Presupuesto mensual', help: 'Introduce el máximo para la renta mensual en euros. La fianza y los cargos se consultan en cada ficha.' },
-  { key: 'zone', title: 'Zona postal', help: 'Elige una zona si ya sabes dónde quieres vivir.' },
+  { key: 'included', title: '¿Qué quieres que incluya la renta?', help: 'Elige el gasto o servicio que más te importa. Si el operador no indica si está incluido, lo verás como pendiente.' },
   { key: 'time', title: 'Tiempo máximo a pie', help: 'Introduce el máximo en minutos. Algunas rutas siguen pendientes de medición.' },
-  { key: 'residences', title: 'Residencias que te interesan', help: 'Elige las que quieras considerar. El criterio se cumple si una opción pertenece a cualquiera de las seleccionadas.' }
+  { key: 'residences', title: 'Residencias que te interesan', help: 'Si ya tienes alguna residencia en mente, puedes marcarla aquí. Si es tu primera búsqueda en Graz, puedes saltar este paso.' }
 ];
+
+const legacyZone = {key:'zone', title:'Zona postal guardada', help:'Este criterio viene de una consulta anterior. Puedes quitarlo o ajustarlo en Más filtros.'};
+
+export function includesService(published, service) {
+  const text = (published ?? '').toLowerCase();
+  return text.includes(service) || (service === 'suministros' && text.includes('agua') && /luz|electricidad/.test(text));
+}
 
 export function createPreferences({ form, residences, inPeriod, onApply }) {
   const panel = document.querySelector('#preference-panel');
   const wizard = panel.querySelector('form');
   const body = panel.querySelector('#preference-step');
   const openButton = document.querySelector('#open-preferences');
-  const sharedKeys = steps.filter(({key}) => key !== 'residences').map(({key}) => key);
+  const sharedKeys = defaultSteps.filter(({key}) => key !== 'residences').map(({key}) => key);
   const knownResidences = new Map(residences.map(r => [r.id, r.name]));
+  let steps = defaultSteps;
   let current = {};
   let draft = {};
   let index = 0;
@@ -37,7 +45,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
 
   try {
     const incoming = JSON.parse(new URL(location.href).searchParams.get('preferencias') ?? '{}');
-    for (const {key} of steps) {
+    for (const {key} of [...defaultSteps, legacyZone]) {
       const rule = clean(key, incoming?.[key]);
       if (rule) current[key] = rule;
     }
@@ -55,6 +63,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
     if (key === 'price') return 'Hasta ' + value + ' €/mes';
     if (key === 'time') return 'Hasta ' + value + ' min a pie';
     if (key === 'zone') return 'Zona ' + value;
+    if (key === 'included') return {internet:'Internet incluido', limpieza:'Limpieza incluida', suministros:'Suministros incluidos'}[value];
     return value.map(id => knownResidences.get(id)).join(', ');
   }
 
@@ -127,7 +136,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
         const control = form.elements[key];
         if (control.tagName === 'SELECT') {
           const choices = [...control.options].map(o => [o.value, o.value ? o.text : 'Sin elegir']);
-          body.append(selectField(step.title, 'answer', choices, previous?.value ?? ''));
+          body.append(selectField(key === 'included' ? 'Gasto o servicio' : step.title, 'answer', choices, previous?.value ?? ''));
         } else {
           const label = element('label', key === 'price' ? 'Máximo mensual (€)' : 'Máximo a pie (min)');
           label.append(element('input', '', {name:'answer', type:'number', min:'0', step:'1', value:previous?.value ?? ''}));
@@ -155,6 +164,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
   }
 
   function open(key) {
+    steps = current.zone ? [...defaultSteps, legacyZone] : defaultSteps;
     draft = { ...current };
     for (const sharedKey of sharedKeys) {
       const value = form.elements[sharedKey].value;
@@ -193,8 +203,10 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
       show();
       return;
     }
+    const hadZone = Boolean(current.zone);
     current = Object.fromEntries(Object.entries(draft).filter(([,rule]) => Boolean(rule)));
     for (const key of sharedKeys) form.elements[key].value = current[key]?.value ?? '';
+    if (hadZone) form.elements.zone.value = current.zone?.value ?? '';
     persist();
     panel.close();
     onApply();
@@ -204,6 +216,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
   function resultFor(key, { residence, offer }, value) {
     if (key === 'type') return offer.type == null ? null : offer.type === value;
     if (key === 'zone') return residence.zone == null ? null : residence.zone === value;
+    if (key === 'included') return includesService(residence.included, value) ? true : null;
     if (key === 'time') return residence.route.minutes == null ? null : residence.route.minutes <= Number(value);
     if (key === 'residences') return value.includes(residence.id);
     if (offer.monthly == null || !inPeriod(residence.period)) return null;
@@ -212,7 +225,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
     return true;
   }
 
-  for (const key of sharedKeys) if (current[key]) form.elements[key].value = current[key].value;
+  for (const key of [...sharedKeys, 'zone']) if (current[key]) form.elements[key].value = current[key].value;
 
   return {
     active: () => Object.keys(current).length > 0,

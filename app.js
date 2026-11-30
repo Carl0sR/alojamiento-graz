@@ -1,4 +1,4 @@
-import { createPreferences } from './preferences.js';
+import { createPreferences, includesService } from './preferences.js';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#filters');
@@ -36,7 +36,6 @@ try {
 
 function passes({ residence, offer }) {
   const { route } = residence;
-  const included = normalize(residence.included);
   const booking = val('booking');
   const services = val('included');
   const period = val('period');
@@ -46,7 +45,7 @@ function passes({ residence, offer }) {
     (preferences.rule('type') || (!val('type') || offer.type === val('type'))) &&
     (!val('availability') || residence.availability === val('availability')) &&
     (!val('duration') || residence.duration === val('duration')) &&
-    (!services || included.includes(services) || (services === 'suministros' && included.includes('agua') && /luz|electricidad/.test(included))) &&
+    (preferences.rule('included') || !services || includesService(residence.included, services)) &&
     (!booking || (booking === 'no-deposit' && residence.deposit === '0 €') ||
       (booking === 'no-fee' && residence.fees === 'Sin cuota al firmar') ||
       (booking === 'fees-known' && residence.fees != null)) &&
