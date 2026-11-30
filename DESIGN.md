@@ -18,3 +18,5 @@ El asistente se abre como panel lateral con un paso a la vez. A pantalla estrech
 Campus y centro comparten la columna de trayectos, con etiquetas visibles. El visor identifica Hauptplatz y permite alternar ambos destinos al seleccionar una residencia.
 
 En escritorio ancho, el listado, el mapa y el resumen de preferencias comparten una fila. En pantallas estrechas el resumen aparece antes del mapa y el listado. La fila presenta la puntuación en un control desplegable con texto y formas para distinguir niveles y datos pendientes.
+
+Cada opción conserva las columnas comparables, con un borde suave, separación corta y fondos alternos que agrupan la fila con sus condiciones. La afinidad usa una insignia con forma, nivel y puntuación, un aviso separado para datos pendientes y un desglose que se abre desde la propia insignia.

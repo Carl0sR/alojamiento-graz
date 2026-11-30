@@ -83,9 +83,9 @@ function affinitySummary(result, name, open) {
   const ratio = result.total ? result.score / result.total : 0;
   const level = ratio >= .75 ? ['high','Alta'] : ratio >= .4 ? ['medium','Media'] : ['low','Baja'];
   const pending = result.pendingRequired.length || result.pendingPreferred.length;
-  const title = result.total ? affinityIcon(level[0]) + level[1] + ' ' + result.score + '/' + result.total :
+  const title = result.total ? affinityIcon(level[0]) + '<span>' + level[1] + '</span><strong>' + result.score + '/' + result.total + '</strong>' :
     (pending ? '' : 'Cumple los requisitos');
-  const pendingLabel = result.pendingRequired.length ? 'Requisitos pendientes' : 'Datos pendientes';
+  const pendingLabel = result.pendingRequired.length ? 'Requisitos pendientes' : '<span class="sr-only">Datos </span>por verificar';
   const contributions = result.contributions.map(({label, required, match, points}) => {
     const status = match === null ? 'Por verificar' : match ? 'Cumple' : 'No cumple';
     const value = required ? 'Requisito · ' + status : (points ? '+' + points : '0') + ' pts · ' + status;
@@ -93,10 +93,10 @@ function affinitySummary(result, name, open) {
   }).join('');
   return `<details class="affinity" ${open ? 'open' : ''}>
     <summary><span class="sr-only">Desglose de afinidad de ${safe(name)}. </span>
-      ${title ? '<span class="affinity-score">' + title + '</span>' : ''}
+      ${title ? '<span class="affinity-score ' + (result.total ? level[0] : 'required-only') + '">' + title + '</span>' : ''}
       ${pending ? '<span class="affinity-pending">' + affinityIcon('pending') + pendingLabel + '</span>' : ''}
     </summary>
-    <dl class="affinity-breakdown">${contributions}</dl>
+    <div class="affinity-explanation"><p>Desglose de afinidad</p><dl class="affinity-breakdown">${contributions}</dl></div>
   </details>`;
 }
 
@@ -114,6 +114,7 @@ function renderTable() {
   for (const { residence: r, offer: o, affinity } of displayed) {
     const group = table.createTBody();
     group.id = 'offer-' + o.id;
+    group.className = 'residence-result';
     const walk = walkText(r.route);
     const centerWalk = walkText(r.centerRoute);
     const fields = [
