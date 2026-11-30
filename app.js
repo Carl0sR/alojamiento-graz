@@ -106,6 +106,9 @@ function renderTable() {
 
 function renderActive() {
   $('#active').replaceChildren();
+  for (const button of form.querySelectorAll('[data-filter]')) {
+    button.setAttribute('aria-pressed', String(val(button.dataset.filter) === button.dataset.value));
+  }
   for (const control of form.querySelectorAll('input,select')) {
     if (!control.value.trim()) continue;
     const button = document.createElement('button');
@@ -237,6 +240,13 @@ async function start() {
     saved = new Set([...saved].filter(id => ids.has(id)));
     for (const zone of [...new Set(data.residences.map(r => r.zone))].sort()) form.elements.zone.add(new Option(zone, zone));
     form.addEventListener('input', render);
+    form.addEventListener('click', event => {
+      const shortcut = event.target.closest('button[data-filter]');
+      if (!shortcut) return;
+      const control = form.elements[shortcut.dataset.filter];
+      control.value = control.value === shortcut.dataset.value ? '' : shortcut.dataset.value;
+      render();
+    });
     form.addEventListener('submit', event => event.preventDefault());
     form.addEventListener('reset', event => {
       event.preventDefault();

@@ -26,3 +26,7 @@ GitHub Pages sirve los archivos estáticos desde la raíz de `main`. El archivo 
 ## Comprobaciones de entrega
 
 Se probó en Chromium a 1440 × 1000 y con emulación táctil de iPhone 13. Se revisaron filtros abiertos, textos largos en fichas, orden de rutas y precios, selección guardada después de recargar, marcadores y trazado sobre el mapa, contador, eliminación de filtros y pantalla sin coincidencias. Se comprobaron los destinos y el modo peatonal de los enlaces de ruta. Los enlaces de KHG, las condiciones de OeAD y algunos recursos de ÖJAB devolvieron restricciones HTTP o de certificado en el control directo. Se conservaron las referencias oficiales que pudieron contrastarse mediante el buscador y el directorio universitario.
+
+## Orientación para elegir
+
+La guía desplegable del comparador relaciona estancia, llegada, presupuesto, fianza, espacios compartidos y solicitud con los controles correspondientes. Los filtros rápidos de habitación individual, trayectos medidos de hasta 15 minutos y estancia flexible o Erasmus se combinan con los demás filtros y se sincronizan con los campos y las etiquetas activas. La sección de fuentes enlaza los dos directorios de residencias y documenta la correspondencia con los operadores del directorio universitario. Los portales de alquiler y asesoramiento se enlazan como recursos externos.

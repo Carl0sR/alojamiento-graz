@@ -42,8 +42,8 @@ nav a {color:#eaf7f4;text-decoration:none;font-size:.88rem}
 .masthead a:hover {color:#a6e2cc;text-decoration:underline}
 #saved-count {font-size:.77rem;background:#31515b;border-radius:20px;margin-left:.15rem;padding:.1rem .42rem}
 .intro {background:var(--deep);color:#f0faf7}
-.intro-inner {display:grid;grid-template-columns:1fr minmax(270px,32%);gap:1.6rem;align-items:center;padding-block:2.1rem 2.25rem}
-h1 {font-size:clamp(2rem,4.7vw,4.35rem);font-weight:740;letter-spacing:-.04em;line-height:1.01}
+.intro-inner {display:grid;grid-template-columns:1fr minmax(270px,32%);gap:1.6rem;align-items:center;padding-block:1.55rem 1.7rem}
+h1 {font-size:clamp(2rem,4.1vw,3.8rem);font-weight:740;letter-spacing:-.04em;line-height:1.01}
 .intro p {margin-top:.85rem;color:#cce1e1;font-size:1.03rem}
 .trip {border-left:1px solid #59747c;padding-left:1.2rem;display:grid;gap:.65rem}
 .trip dt {color:#b4d2d3;font-size:.8rem}
@@ -118,7 +118,7 @@ footer {background:#e3ecea;color:#354f58;padding:.7rem 0;font-size:.83rem}
   #map-frame {height:220px}
 }
 @media (max-width:760px) {
-  .intro-inner {grid-template-columns:1fr;gap:1rem;padding-block:1.4rem}
+  .intro-inner {grid-template-columns:1fr;gap:1rem;padding-block:1.05rem}
   .trip {grid-template-columns:repeat(2,minmax(0,1fr));border-left:0;border-top:1px solid #59747c;padding:.6rem 0 0;gap:.45rem}
   .desktop {display:none}
   .quick,.advanced {grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -157,3 +157,26 @@ footer {background:#e3ecea;color:#354f58;padding:.7rem 0;font-size:.83rem}
 .map-dot:focus-visible {outline:3px solid #142d37}
 #map-frame:empty {display:none}
 #map-status {margin-top:.2rem}
+
+
+.guide {margin-top:.65rem;border:1px solid var(--line);border-radius:8px;background:var(--white)}
+.guide summary {padding:.52rem .68rem}
+.guide-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1rem;padding:0 .7rem .62rem}
+.guide-grid dt {font-size:.87rem;font-weight:750}
+.guide-grid dd,.guide > p,.reference-list {color:var(--muted);font-size:.87rem}
+.guide-links {display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0 .7rem .62rem;font-size:.85rem}
+.guide > p {margin:0 .7rem .55rem}
+.reference-list {columns:3;padding-left:1.8rem;margin:.5rem .7rem .65rem 0}
+.reference-list li {break-inside:avoid}
+.presets {display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;padding:.55rem .75rem 0}
+.presets button {border-color:#a6bebb;border-radius:20px;padding:.26rem .58rem;font-size:.8rem}
+.presets button[aria-pressed=true] {background:var(--accent);border-color:var(--accent);color:white}
+.jump-results {margin-left:auto;font-size:.8rem}
+#excluded {margin-top:.8rem}
+@media (max-width:515px) {
+  .guide-grid {grid-template-columns:1fr}
+  .quick label:has([name="type"]),
+  .advanced label:has([name="availability"],[name="duration"],[name="booking"],[name="period"]) {grid-column:span 2}
+  .reference-list {columns:2}
+  .jump-results {margin-left:0;padding:.28rem .3rem}
+}

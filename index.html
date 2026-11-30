@@ -35,10 +35,26 @@
   <div class="shell content">
     <section id="comparador" aria-labelledby="compare-heading">
       <h2 id="compare-heading">Comparador de residencias</h2>
-      <p class="hint">La plaza y las fechas exactas se confirman con cada operador. Las tarifas publicadas pueden ser orientativas.</p>
+      <p class="hint">Compara las tarifas publicadas y confirma con la residencia si tiene plaza del 1 de febrero al 31 de julio de 2027.</p>
+      <details class="guide" id="guia">
+        <summary>Cómo elegir residencia</summary>
+        <dl class="guide-grid">
+          <div><dt>Estancia y llegada</dt><dd>El mínimo suele ser un semestre. Consulta <strong>Duración contractual</strong> y confirma entrada y salida con el operador, especialmente julio. Si llegas antes, consulta <a href="https://www.graztourismus.at/en/accommodation-packages">hoteles y albergues de Graz</a>.</dd></div>
+          <div><dt>Presupuesto y fianza</dt><dd>Los 250 € al mes de la guía universitaria son una referencia general. El presupuesto para estas fechas depende de la modalidad y los servicios. Abre <strong>Costes y condiciones</strong> para ver los cargos publicados y la fianza, que suele ser de dos mensualidades y se devuelve según las condiciones del contrato.</dd></div>
+          <div><dt>Dormitorio y zonas comunes</dt><dd>Una habitación individual es de uso exclusivo. La cocina y el baño pueden compartirse, a menudo en unidades mixtas. Si quieres una unidad completa, filtra por <strong>Estudio o apartamento privado</strong> y comprueba la ficha.</dd></div>
+          <div><dt>Trayecto y solicitud</dt><dd>Ordena por <strong>Distancia a pie</strong> para comparar las rutas medidas. Cada operador fija sus fechas y trámite de solicitud. Abre <strong>Reserva o contacto</strong> para confirmar plazo, plaza y condiciones.</dd></div>
+        </dl>
+        <div class="guide-links"><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio</a><a href="https://www.oeadstudenthousing.at/en/accommodation/Graz/">Residencias OeAD en Graz</a></div>
+      </details>
       <p id="load-status" role="status">Cargando residencias…</p>
       <div id="explorer" hidden>
       <form id="filters">
+        <div class="presets" role="group" aria-label="Filtros rápidos">
+          <button type="button" data-filter="type" data-value="individual" aria-pressed="false">Habitación individual</button>
+          <button type="button" data-filter="time" data-value="15" aria-pressed="false">Hasta 15 min a pie</button>
+          <button type="button" data-filter="duration" data-value="flexible" aria-pressed="false">Estancia flexible o Erasmus</button>
+          <a class="jump-results" href="#result-count">Ir a los resultados</a>
+        </div>
         <div class="quick">
           <label>Residencia o dirección <input type="search" name="query" placeholder="P. ej. Leechgasse"></label>
           <label>Precio mensual máximo (€) <input name="price" type="number" min="0" step="1" placeholder="Sin límite"></label>
@@ -60,7 +76,7 @@
         </details>
       </form>
       <div class="result-bar">
-        <div id="result-count" role="status" aria-live="polite"></div>
+        <div id="result-count" tabindex="-1" role="status" aria-live="polite"></div>
         <label class="sort">Orden <select id="sort"><option value="distance">Distancia a pie</option><option value="time">Tiempo a pie</option><option value="price">Precio publicado</option><option value="name">Residencia</option></select></label>
       </div>
       <div id="active" class="active" aria-label="Filtros activos"></div>
@@ -97,8 +113,31 @@
       <ul class="source-list">
         <li><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio de la Universidad de Graz</a></li>
         <li><a href="https://www.uni-graz.at/en/study/studying-at-the-university-of-graz/accommodation/">Directorio de alojamiento de la Universidad de Graz</a></li>
+        <li><a href="https://www.oeadstudenthousing.at/en/accommodation/Graz/">Directorio de residencias OeAD en Graz</a></li>
         <li><a href="data.json">Datos y fuentes en JSON</a></li>
       </ul>
+      <details class="guide coverage">
+        <summary>Operadores del directorio universitario</summary>
+        <p>Busca estas denominaciones en el comparador. El Instituto Afroasiático y la comunidad universitaria católica comparten la referencia de Leechgasse 24, que figura como <strong>Quartier Leech — KHG/AAI</strong>. Las demás sedes de KHG se muestran por separado.</p>
+        <ul class="reference-list">
+          <li>Friedrich Schiller</li><li>Home4students</li><li>Johannes Kepler Haus</li><li>Kolpinghaus Graz</li>
+          <li>Lumis Living Graz</li><li>MILESTONE Graz Lend</li><li>OeAD Student Housing</li><li>ÖJAB</li>
+          <li>Akademikerhilfe</li><li>Greenbox</li><li>STUWO</li><li>VAÖ</li><li>WIST</li>
+        </ul>
+        <p>Bildungszentrum Geidorf figura en las opciones con restricciones, junto a Schönbrunnheim de Akademikerhilfe.</p>
+      </details>
+      <details class="guide coverage">
+        <summary>Portales de alquiler y asesoramiento</summary>
+        <p>La guía universitaria recoge estos recursos para buscar fuera de las residencias y consultar dudas de alquiler.</p>
+        <ul class="reference-list">
+          <li><a href="https://campusboard.at/">Campusboard</a></li><li><a href="http://www.flohmarkt.at/">Flohmarkt</a></li>
+          <li><a href="http://www.immobilienscout24.at/">ImmobilienScout24</a></li><li><a href="http://www.immosuchmaschine.at/">Immosuchmaschine</a></li>
+          <li><a href="http://www.jobwohnen.at/">Jobwohnen</a></li><li><a href="https://schwarzesbrett.oeh.ac.at/wohnen/">Tablón de vivienda de la ÖH</a></li>
+          <li><a href="http://www.sws.or.at/">SWS</a></li><li><a href="http://www.willhaben.at/">Willhaben</a></li><li><a href="http://www.wohnnet.at/">Wohnnet</a></li>
+          <li><a href="https://mietervereinigung.at/">Asociación de Inquilinos</a></li>
+          <li><a href="https://stmk.arbeiterkammer.at/beratung/konsumentenschutz/wohnen/Wohnen.html">Cámara de Trabajo de Estiria</a></li>
+        </ul>
+      </details>
       <div id="excluded"></div>
     </section>
   </div>
