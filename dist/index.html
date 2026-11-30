@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compara residencias de estudiantes en Graz para el intercambio de febrero a julio de 2027.">
+<title>Alojamiento estudiantil en Graz</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a href="#comparador" class="skip">Saltar al comparador</a>
+<header class="masthead">
+  <div class="shell mast-inner">
+    <a class="brand" href="#inicio">Graz <span>·</span> Movilidad</a>
+    <nav aria-label="Secciones"><a href="#comparador">Comparador</a><a href="#seleccion">Mi selección <span id="saved-count">0</span></a><a href="#fuentes">Fuentes</a></nav>
+  </div>
+</header>
+<main id="inicio">
+  <section class="intro">
+    <div class="shell intro-inner">
+      <div>
+        <h1>Alojamiento estudiantil<br class="desktop"> en Graz</h1>
+        <p>Compara habitaciones de uso individual para tu intercambio y consulta cómo llegar al campus a pie.</p>
+      </div>
+      <dl class="trip">
+        <div><dt>Estancia</dt><dd>Febrero–julio de 2027 <span>· 6 meses</span></dd></div>
+        <div><dt>Campus de referencia</dt><dd>Universitätsplatz 3, 8010 Graz</dd></div>
+        <div><dt>Última consulta</dt><dd>30 de noviembre de 2026</dd></div>
+      </dl>
+    </div>
+  </section>
+  <div class="shell content">
+    <section id="comparador" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">Comparador de residencias</h2>
+      <p class="hint">La plaza y las fechas exactas se confirman con cada operador. Las tarifas publicadas pueden ser orientativas.</p>
+      <p id="load-status" role="status">Cargando residencias…</p>
+      <div id="explorer" hidden>
+      <form id="filters">
+        <div class="quick">
+          <label>Residencia o dirección <input type="search" name="query" placeholder="P. ej. Leechgasse"></label>
+          <label>Precio mensual máximo (€) <input name="price" type="number" min="0" step="1" placeholder="Sin límite"></label>
+          <label>Tipo de habitación <select name="type"><option value="">Todos</option><option value="individual">Habitación individual</option><option value="estudio">Estudio o apartamento privado</option><option value="twin">Twin de uso exclusivo</option></select></label>
+          <button type="reset" class="quiet">Restablecer</button>
+        </div>
+        <details id="more-filters">
+          <summary>Más filtros</summary>
+          <div class="advanced">
+            <label>Zona postal <select name="zone"><option value="">Todas</option></select></label>
+            <label>Distancia máxima (km) <input name="distance" type="number" min="0" step="0.1" placeholder="Sin límite"></label>
+            <label>Tiempo máximo a pie (min) <input name="time" type="number" min="0" step="1" placeholder="Sin límite"></label>
+            <label>Disponibilidad de febrero a julio <select name="availability"><option value="">Cualquier estado</option><option value="confirmada">Confirmada</option><option value="pendiente">Pendiente</option><option value="no disponible">No disponible</option></select></label>
+            <label>Duración contractual <select name="duration"><option value="">Cualquiera</option><option value="compatible">Seis meses confirmados</option><option value="flexible">Opciones flexibles o Erasmus</option><option value="consulta">Pendiente de consulta</option><option value="restriccion">Restricciones publicadas</option></select></label>
+            <label>Gastos incluidos <select name="included"><option value="">Cualquiera</option><option value="internet">Internet</option><option value="limpieza">Limpieza</option><option value="suministros">Suministros</option></select></label>
+            <label>Condiciones de reserva <select name="booking"><option value="">Cualquiera</option><option value="no-deposit">Sin fianza</option><option value="no-fee">Sin cuota al firmar</option><option value="fees-known">Cargos publicados</option></select></label>
+            <label>Vigencia de la tarifa <select name="period"><option value="">Cualquiera</option><option value="target">En el periodo solicitado</option><option value="pending">Otra vigencia o pendiente</option></select></label>
+          </div>
+        </details>
+      </form>
+      <div class="result-bar">
+        <div id="result-count" role="status" aria-live="polite"></div>
+        <label class="sort">Orden <select id="sort"><option value="distance">Distancia a pie</option><option value="time">Tiempo a pie</option><option value="price">Precio publicado</option><option value="name">Residencia</option></select></label>
+      </div>
+      <div id="active" class="active" aria-label="Filtros activos"></div>
+      <p id="walk-note" class="callout">Las rutas medidas indican distancia y tiempo de Valhalla. Los trayectos pendientes se pueden consultar por dirección y quedan al final. El filtro de precio usa el importe inferior de los rangos y de las tarifas «desde».</p>
+      <div class="workspace">
+        <div class="results">
+          <table id="table">
+            <caption class="sr-only">Opciones de alojamiento y datos de reserva</caption>
+            <thead><tr><th scope="col">Residencia y habitación</th><th scope="col">Renta mensual</th><th scope="col">A pie</th><th scope="col">Plaza feb.–jul.</th><th scope="col"><span class="sr-only">Acciones</span></th></tr></thead>
+          </table>
+          <div id="empty" class="empty" hidden><h3>No hay coincidencias</h3><p>Quita un filtro o amplía el límite. Los filtros numéricos excluyen los valores pendientes.</p><button type="reset" form="filters">Restablecer filtros</button></div>
+        </div>
+        <aside class="map" aria-labelledby="map-title">
+          <div class="map-head"><h3 id="map-title">Mapa de ubicaciones</h3><label>Ver en el mapa<select id="map-select"></select></label></div>
+          <div id="map-frame" role="region" aria-label="Mapa interactivo de las residencias y el campus"></div>
+          <div class="map-foot"><p id="map-address"></p><p id="map-status"></p><a id="open-map" target="_blank" rel="noopener">Abrir en Google Maps ↗</a></div>
+        </aside>
+      </div>
+      </div>
+    </section>
+    <section id="seleccion" aria-labelledby="saved-heading">
+      <h2 id="saved-heading">Mi selección</h2>
+      <p class="hint">Guarda opciones del comparador para volver a ellas desde este navegador.</p>
+      <div id="saved"></div>
+    </section>
+    <section id="orientacion" aria-labelledby="guide-heading">
+      <h2 id="guide-heading">Por dónde empezar</h2>
+      <p class="hint">Candidatas para pedir oferta. Confirma la plaza, la entrada en febrero, la salida en julio y la ruta a pie antes de decidir.</p>
+      <div id="recommendations" class="recommendations"></div>
+    </section>
+    <section id="fuentes" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Fuentes y criterios</h2>
+      <p>Los operadores tramitan las solicitudes de alojamiento. Cada ficha enlaza la tarifa y, cuando existe, la página de reserva o de condiciones. La fianza se muestra por separado.</p>
+      <ul class="source-list">
+        <li><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio de la Universidad de Graz</a></li>
+        <li><a href="https://www.uni-graz.at/en/study/studying-at-the-university-of-graz/accommodation/">Directorio de alojamiento de la Universidad de Graz</a></li>
+        <li><a href="data.json">Datos y fuentes en JSON</a></li>
+      </ul>
+      <div id="excluded"></div>
+    </section>
+  </div>
+</main>
+<footer><div class="shell">Guía independiente para estudiantes de intercambio en Graz</div></footer>
+</body>
+</html>

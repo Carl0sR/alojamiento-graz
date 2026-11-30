@@ -1,0 +1,7678 @@
+{
+  "campus": "Universitätsplatz 3, 8010 Graz, Austria",
+  "months": 6,
+  "checked": "2026-11-30",
+  "residences": [
+    {
+      "id": "r0",
+      "name": "Home4students Leechgasse",
+      "address": "Leechgasse 1, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-leechgasse/",
+      "apply": "https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-leechgasse/",
+      "policy": null,
+      "period": "2026/27",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet y limpieza",
+      "fees": "Gestión 100 € y limpieza desde 55 €",
+      "deposit": "2 mensualidades",
+      "conditions": "Confirma fechas de entrada y salida.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0761834%2C15.4510239%3B47.077675%2C15.4497233",
+        "meters": 434,
+        "minutes": 6,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 375.26,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0761834%2C%22lon%22%3A15.4510239%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/2381578329",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.07609,
+            15.450982
+          ],
+          [
+            47.076119,
+            15.45084
+          ],
+          [
+            47.07613,
+            15.450786
+          ],
+          [
+            47.076179,
+            15.450653
+          ],
+          [
+            47.076232,
+            15.450644
+          ],
+          [
+            47.07629,
+            15.450654
+          ],
+          [
+            47.076327,
+            15.450703
+          ],
+          [
+            47.076357,
+            15.450647
+          ],
+          [
+            47.076403,
+            15.450539
+          ],
+          [
+            47.076282,
+            15.450348
+          ],
+          [
+            47.076258,
+            15.450173
+          ],
+          [
+            47.076286,
+            15.450124
+          ],
+          [
+            47.07638,
+            15.450027
+          ],
+          [
+            47.076732,
+            15.449675
+          ],
+          [
+            47.076745,
+            15.449662
+          ],
+          [
+            47.076924,
+            15.449485
+          ],
+          [
+            47.077054,
+            15.449352
+          ],
+          [
+            47.07717,
+            15.449242
+          ],
+          [
+            47.077213,
+            15.4492
+          ],
+          [
+            47.07737,
+            15.44905
+          ],
+          [
+            47.077457,
+            15.449255
+          ],
+          [
+            47.077487,
+            15.449283
+          ],
+          [
+            47.077599,
+            15.44918
+          ],
+          [
+            47.077643,
+            15.449196
+          ],
+          [
+            47.077666,
+            15.449259
+          ],
+          [
+            47.077799,
+            15.449139
+          ],
+          [
+            47.077894,
+            15.449053
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "0-0",
+          "label": "Single Room",
+          "monthly": 456,
+          "max": 481,
+          "type": "individual",
+          "configuration": "Dormitorio privado en piso compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "0-1",
+          "label": "Single Room",
+          "monthly": 498,
+          "max": 505,
+          "type": "individual",
+          "configuration": "Dormitorio privado. Consulta si cocina y baño corresponden a la categoría ofertada.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0761834,
+          15.4510239
+        ],
+        "source": "https://www.openstreetmap.org/node/2381578329",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r1",
+      "name": "OeAD Zinzendorfgasse",
+      "address": "Zinzendorfgasse 19, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-zinzendorfgasse/",
+      "apply": "https://housing.oead.at/en/",
+      "policy": "https://www.oeadstudenthousing.at/agb.pdf",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet, mobiliario, menaje, ropa de cama y limpieza",
+      "fees": "Solicitud 35 €, gestión 21 €/mes y limpieza final 79 € según modalidad. Confirma los cargos de la oferta.",
+      "deposit": "2 mensualidades",
+      "conditions": "Solicita una oferta para las fechas exactas. El precio es orientativo.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0756826%2C15.4485334%3B47.077675%2C15.4497233",
+        "meters": 495,
+        "minutes": 7,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 430.049,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0756826%2C%22lon%22%3A15.4485334%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/3907268332",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.075674,
+            15.448538
+          ],
+          [
+            47.075754,
+            15.44885
+          ],
+          [
+            47.075791,
+            15.448999
+          ],
+          [
+            47.075921,
+            15.449571
+          ],
+          [
+            47.07606,
+            15.450116
+          ],
+          [
+            47.07618,
+            15.450062
+          ],
+          [
+            47.076221,
+            15.450043
+          ],
+          [
+            47.076335,
+            15.449922
+          ],
+          [
+            47.076707,
+            15.449555
+          ],
+          [
+            47.077134,
+            15.449132
+          ],
+          [
+            47.077153,
+            15.449183
+          ],
+          [
+            47.07717,
+            15.449242
+          ],
+          [
+            47.077213,
+            15.4492
+          ],
+          [
+            47.07737,
+            15.44905
+          ],
+          [
+            47.077457,
+            15.449255
+          ],
+          [
+            47.077487,
+            15.449283
+          ],
+          [
+            47.077599,
+            15.44918
+          ],
+          [
+            47.077643,
+            15.449196
+          ],
+          [
+            47.077666,
+            15.449259
+          ],
+          [
+            47.077799,
+            15.449139
+          ],
+          [
+            47.077894,
+            15.449053
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "1-0",
+          "label": "Single room A",
+          "monthly": 630,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en unidad compartida.",
+          "from": true,
+          "total": null
+        },
+        {
+          "id": "1-1",
+          "label": "Single room A+3",
+          "monthly": 641,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en unidad compartida.",
+          "from": true,
+          "total": null
+        },
+        {
+          "id": "1-2",
+          "label": "Category D",
+          "monthly": 756,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": true,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0756826,
+          15.4485334
+        ],
+        "source": "https://www.openstreetmap.org/node/3907268332",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r2",
+      "name": "Quartier Leech — KHG/AAI",
+      "address": "Leechgasse 22–24, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/preise/article/14199.html",
+      "apply": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "policy": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Equipamiento e instalaciones comunes",
+      "fees": null,
+      "deposit": "600 €",
+      "conditions": "Mandato SEPA. Cargos de 300–600 € si no se ocupa la habitación contratada.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Leechgasse+24+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "2-0",
+          "label": "Einzelzimmer",
+          "monthly": 394,
+          "max": 458,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0763608,
+          15.4536391
+        ],
+        "source": "https://www.openstreetmap.org/way/95076473",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r3",
+      "name": "ÖJAB-Haus Steiermark",
+      "address": "Liebiggasse 4, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.oejab.at/studierende-jugend/studierendenwohnheime/liebig",
+      "apply": "https://www.oejab.at/studierende-jugend/studierendenwohnheime/liebig",
+      "policy": "https://www.oejab.at/_Resources/Persistent/6/1/7/3/6173e2be951f05b7d973f6b6f07bda626ce5f6c1/OEJAB_Preis%C3%BCbersicht_A4_barrierefrei.pdf",
+      "period": "2026/27",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Calefacción, electricidad, internet, TV y limpieza",
+      "fees": null,
+      "deposit": "2 mensualidades",
+      "conditions": "Confirma las fechas y condiciones con la residencia.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Liebiggasse+4+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "3-0",
+          "label": "Single Comfort",
+          "monthly": 478,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "3-1",
+          "label": "Single Comfort L",
+          "monthly": 505,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "3-2",
+          "label": "Single Comfort XL",
+          "monthly": 519,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0797799,
+          15.4513
+        ],
+        "source": "https://www.openstreetmap.org/way/97937203",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r4",
+      "name": "Greenbox UNI Rosenhain",
+      "address": "Aigner-Rollett-Allee 16, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.greenbox.co.at/uni/",
+      "apply": "https://www.greenbox.co.at/uni/",
+      "policy": "https://www.greenbox.co.at/faq/?lang=en",
+      "period": "Sin periodo indicado",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, luz, calefacción, impuestos, internet y TV",
+      "fees": "Gestión 90 €",
+      "deposit": "0 €",
+      "conditions": "Contrato ordinario anual. Admite contratos más cortos durante el curso, sujetos a disponibilidad.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Aigner-Rollett-Allee+16+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "4-0",
+          "label": "Einzelzimmer 2er WG",
+          "monthly": 485,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": null
+    },
+    {
+      "id": "r5",
+      "name": "Greenbox UNI",
+      "address": "Elisabethstraße 69–71, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.greenbox.co.at/uni/",
+      "apply": "https://www.greenbox.co.at/uni/",
+      "policy": "https://www.greenbox.co.at/faq/?lang=en",
+      "period": "Sin periodo indicado",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, luz, calefacción, impuestos, internet y TV",
+      "fees": "Gestión 90 €",
+      "deposit": "0 €",
+      "conditions": "Contrato ordinario anual. Admite contratos más cortos durante el curso, sujetos a disponibilidad.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Elisabethstra%C3%9Fe+69+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "5-0",
+          "label": "Einzelzimmer DG",
+          "monthly": 455,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "5-1",
+          "label": "Einzelzimmer EG/OG",
+          "monthly": 485,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0770146,
+          15.4583439
+        ],
+        "source": "https://www.openstreetmap.org/way/96882591",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r6",
+      "name": "ÖJAB-Haus Graz",
+      "address": "Glacisstraße 39–41, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.oejab.at/studierende-jugend/studierendenwohnheime/graz",
+      "apply": "https://www.oejab.at/studierende-jugend/studierendenwohnheime/graz",
+      "policy": "https://www.oejab.at/_Resources/Persistent/6/1/7/3/6173e2be951f05b7d973f6b6f07bda626ce5f6c1/OEJAB_Preis%C3%BCbersicht_A4_barrierefrei.pdf",
+      "period": "2026/27",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Calefacción, electricidad, internet, TV y limpieza",
+      "fees": null,
+      "deposit": null,
+      "conditions": "Confirma las fechas y condiciones con la residencia.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.07332%2C15.4471592%3B47.077675%2C15.4497233",
+        "meters": 877,
+        "minutes": 11,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 687.531,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.07332%2C%22lon%22%3A15.4471592%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/6450145142",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.073318,
+            15.447146
+          ],
+          [
+            47.073454,
+            15.447105
+          ],
+          [
+            47.073472,
+            15.447098
+          ],
+          [
+            47.073486,
+            15.447092
+          ],
+          [
+            47.073538,
+            15.447079
+          ],
+          [
+            47.073557,
+            15.447084
+          ],
+          [
+            47.073571,
+            15.447113
+          ],
+          [
+            47.073587,
+            15.447172
+          ],
+          [
+            47.073593,
+            15.447169
+          ],
+          [
+            47.073648,
+            15.447137
+          ],
+          [
+            47.07366,
+            15.447179
+          ],
+          [
+            47.073776,
+            15.447597
+          ],
+          [
+            47.073846,
+            15.447831
+          ],
+          [
+            47.073864,
+            15.447891
+          ],
+          [
+            47.073892,
+            15.44799
+          ],
+          [
+            47.074009,
+            15.448401
+          ],
+          [
+            47.074094,
+            15.4487
+          ],
+          [
+            47.074184,
+            15.44902
+          ],
+          [
+            47.074346,
+            15.449598
+          ],
+          [
+            47.074484,
+            15.450091
+          ],
+          [
+            47.074501,
+            15.450154
+          ],
+          [
+            47.074541,
+            15.450129
+          ],
+          [
+            47.074545,
+            15.450125
+          ],
+          [
+            47.074547,
+            15.450113
+          ],
+          [
+            47.074557,
+            15.450107
+          ],
+          [
+            47.074689,
+            15.450026
+          ],
+          [
+            47.0747,
+            15.450018
+          ],
+          [
+            47.074721,
+            15.450007
+          ],
+          [
+            47.074888,
+            15.449915
+          ],
+          [
+            47.075449,
+            15.449629
+          ],
+          [
+            47.075764,
+            15.449464
+          ],
+          [
+            47.075801,
+            15.449445
+          ],
+          [
+            47.075845,
+            15.449607
+          ],
+          [
+            47.075987,
+            15.45016
+          ],
+          [
+            47.076033,
+            15.450132
+          ],
+          [
+            47.07606,
+            15.450116
+          ],
+          [
+            47.07618,
+            15.450062
+          ],
+          [
+            47.076221,
+            15.450043
+          ],
+          [
+            47.076335,
+            15.449922
+          ],
+          [
+            47.076707,
+            15.449555
+          ],
+          [
+            47.077134,
+            15.449132
+          ],
+          [
+            47.077153,
+            15.449183
+          ],
+          [
+            47.07717,
+            15.449242
+          ],
+          [
+            47.077213,
+            15.4492
+          ],
+          [
+            47.07737,
+            15.44905
+          ],
+          [
+            47.077457,
+            15.449255
+          ],
+          [
+            47.077487,
+            15.449283
+          ],
+          [
+            47.077599,
+            15.44918
+          ],
+          [
+            47.077643,
+            15.449196
+          ],
+          [
+            47.077666,
+            15.449259
+          ],
+          [
+            47.077799,
+            15.449139
+          ],
+          [
+            47.077894,
+            15.449053
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "6-0",
+          "label": "Single Economy",
+          "monthly": 556,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "6-1",
+          "label": "Single Economy+",
+          "monthly": 582,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "6-2",
+          "label": "Single Comfort",
+          "monthly": 568,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "6-3",
+          "label": "Single Comfort+",
+          "monthly": 594,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.07332,
+          15.4471592
+        ],
+        "source": "https://www.openstreetmap.org/node/6450145142",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r7",
+      "name": "Friedrich Schiller",
+      "address": "Elisabethstraße 85, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://fssh.at/",
+      "apply": "https://fssh.at/",
+      "policy": null,
+      "period": "Sin periodo indicado",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Equipamiento, espacios comunes e IVA",
+      "fees": "Gestión 60 €",
+      "deposit": "500 €",
+      "conditions": "Consulta la disponibilidad, las fechas y el precio final.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Elisabethstra%C3%9Fe+85+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "7-0",
+          "label": "Einzelzimmer, baño privado o compartido",
+          "monthly": 397,
+          "max": 496,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0777247,
+          15.4602186
+        ],
+        "source": "https://www.openstreetmap.org/way/86068969",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r8",
+      "name": "Akademikerhilfe Elisabethheim",
+      "address": "Elisabethstraße 93, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.akademikerhilfe.at/en/haus-elisabethstrasse-93",
+      "apply": "https://www.akademikerhilfe.at/en/haus-elisabethstrasse-93",
+      "policy": null,
+      "period": "Desde 01/10/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, electricidad, calefacción y residuos",
+      "fees": "Solicitud 20 €, gestión 30 €, representación 30 € y limpieza final 70 €",
+      "deposit": "600 €",
+      "conditions": "Confirma fechas, internet y limpieza ordinaria.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Elisabethstra%C3%9Fe+93+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "8-0",
+          "label": "Linked single room",
+          "monthly": 483,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio individual. Cocina y baño compartidos entre dos personas.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "8-1",
+          "label": "Single-room apartment",
+          "monthly": 517,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0783398,
+          15.4626012
+        ],
+        "source": "https://www.openstreetmap.org/way/96934111",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r9",
+      "name": "Akademikerhilfe Die Münze",
+      "address": "Münzgrabenstraße 59 y 61, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.akademikerhilfe.at/en/haus-munzgrabenstrasse-59-und-61",
+      "apply": "https://www.akademikerhilfe.at/en/haus-munzgrabenstrasse-59-und-61",
+      "policy": null,
+      "period": "Desde 01/10/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, electricidad, calefacción y residuos",
+      "fees": "Solicitud 20 €, gestión 30 €, representación 30 € y limpieza final 100 €",
+      "deposit": "600 €",
+      "conditions": "Confirma fechas, internet y limpieza ordinaria.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=M%C3%BCnzgrabenstra%C3%9Fe+59+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "9-0",
+          "label": "Linked single room",
+          "monthly": 487,
+          "max": 553,
+          "type": "individual",
+          "configuration": "Dormitorio individual. Baño y cocina compartidos.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "9-1",
+          "label": "Single-room apartment",
+          "monthly": 502,
+          "max": 514,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "9-2",
+          "label": "Twin room/Single use",
+          "monthly": 550,
+          "max": 563,
+          "type": "twin",
+          "configuration": "Dormitorio de dos camas de uso exclusivo para una persona.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": null
+    },
+    {
+      "id": "r10",
+      "name": "OeAD Steyrergasse",
+      "address": "Steyrergasse 3–5, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-steyrergasse/",
+      "apply": "https://housing.oead.at/en/",
+      "policy": "https://www.oeadstudenthousing.at/agb.pdf",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet, mobiliario, menaje, ropa de cama y limpieza",
+      "fees": "Solicitud 35 €, gestión 21 €/mes y limpieza final 79 € según modalidad. Confirma los cargos de la oferta.",
+      "deposit": "2 mensualidades",
+      "conditions": "Solicita una oferta para las fechas exactas. El precio es orientativo.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Steyrergasse+3+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "10-0",
+          "label": "Single room A",
+          "monthly": 515,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": true,
+          "total": null
+        },
+        {
+          "id": "10-1",
+          "label": "Category D",
+          "monthly": 662,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": true,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0643709,
+          15.4545825
+        ],
+        "source": "https://www.openstreetmap.org/way/83824587",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r11",
+      "name": "Greenbox TU",
+      "address": "Münzgrabenstraße 33 / Brockmanngasse 31, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.greenbox.co.at/greenbox-tu/",
+      "apply": "https://www.greenbox.co.at/greenbox-tu/",
+      "policy": "https://www.greenbox.co.at/faq/?lang=en",
+      "period": "Sin indicar",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, luz, calefacción, impuestos, internet y TV",
+      "fees": "Gestión 90 €",
+      "deposit": "0 €",
+      "conditions": "Contrato ordinario anual. Admite contratos más cortos durante el curso, sujetos a disponibilidad.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=M%C3%BCnzgrabenstra%C3%9Fe+33+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "11-0",
+          "label": "Einzelzimmer im Apartment",
+          "monthly": 485,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "11-1",
+          "label": "Garconniere",
+          "monthly": 560,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": true,
+          "total": null
+        }
+      ],
+      "location": null
+    },
+    {
+      "id": "r12",
+      "name": "Home4students Neutorgasse",
+      "address": "Neutorgasse 46, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-neutorgasse/",
+      "apply": "https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-neutorgasse/",
+      "policy": null,
+      "period": "2026/27",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet y limpieza",
+      "fees": "Gestión 100 € y limpieza desde 55 €",
+      "deposit": "2 mensualidades",
+      "conditions": "Confirma julio, ya que el alojamiento de verano puede requerir una reserva aparte.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Neutorgasse+46+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "12-0",
+          "label": "Single Room",
+          "monthly": 434,
+          "max": 475,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0673941,
+          15.4374739
+        ],
+        "source": "https://www.openstreetmap.org/node/3215867561",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r13",
+      "name": "Kolpinghaus",
+      "address": "Adolf-Kolping-Gasse 6, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.kolping-graz.at/en/rooms/",
+      "apply": "https://www.kolping-graz.at/en/rooms/",
+      "policy": null,
+      "period": "Sin indicar",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Comidas, internet, conexión de TV, limpieza semanal y zonas comunes",
+      "fees": null,
+      "deposit": null,
+      "conditions": "Periodo ordinario de septiembre a junio. Julio se reserva aparte. Tarifas publicadas para estancias desde tres meses.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Adolf-Kolping-Gasse+6+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "13-0",
+          "label": "Single room",
+          "monthly": 605,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "13-1",
+          "label": "Comfort single room",
+          "monthly": 675,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "13-2",
+          "label": "Studio",
+          "monthly": 715,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0630387,
+          15.4420387
+        ],
+        "source": "https://www.openstreetmap.org/way/89071582",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r14",
+      "name": "OeAD Neubaugasse",
+      "address": "Neubaugasse 12, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-neubaugasse/",
+      "apply": "https://housing.oead.at/en/",
+      "policy": "https://www.oeadstudenthousing.at/agb.pdf",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet, mobiliario, menaje, ropa de cama y limpieza",
+      "fees": "Solicitud 35 €, gestión 21 €/mes y limpieza final 79 € según modalidad. Confirma los cargos de la oferta.",
+      "deposit": "2 mensualidades",
+      "conditions": "Solicita una oferta para las fechas exactas. El precio es orientativo.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Neubaugasse+12+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "14-0",
+          "label": "Single room A",
+          "monthly": 520,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": true,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0762131,
+          15.4311131
+        ],
+        "source": "https://www.openstreetmap.org/node/1474234365",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r15",
+      "name": "WIST M20/22",
+      "address": "Moserhofgasse 20–22, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-20-22",
+      "apply": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-20-22",
+      "policy": null,
+      "period": "Desde 01/09/2025 · vigencia para 2027 pendiente",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet e instalaciones comunes",
+      "fees": "Gestión 95 €",
+      "deposit": "700 € para plaza individual",
+      "conditions": "La ficha indica contrato anual. Consulta si admite un contrato excepcional de seis meses.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Moserhofgasse+20+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "15-0",
+          "label": "Einzelzimmer",
+          "monthly": 391,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0616987,
+          15.4563722
+        ],
+        "source": "https://www.openstreetmap.org/way/83043549",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r16",
+      "name": "WIST M34",
+      "address": "Moserhofgasse 34, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-34",
+      "apply": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-34",
+      "policy": null,
+      "period": "Desde 01/09/2025 · vigencia para 2027 pendiente",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet e instalaciones comunes",
+      "fees": "Gestión 95 €",
+      "deposit": "700 € para plaza individual",
+      "conditions": "La ficha indica contrato anual. Consulta si admite un contrato excepcional de seis meses.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Moserhofgasse+34+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "16-0",
+          "label": "Einzelzimmer",
+          "monthly": 391,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0609024,
+          15.4551547
+        ],
+        "source": "https://www.openstreetmap.org/way/83043503",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r17",
+      "name": "WIST M36",
+      "address": "Moserhofgasse 36, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-36",
+      "apply": "https://www.wist-steiermark.at/studentenheime/graz-moserhofgasse-36",
+      "policy": null,
+      "period": "Desde 01/09/2025 · vigencia para 2027 pendiente",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet e instalaciones comunes",
+      "fees": "Gestión 95 €",
+      "deposit": "700 € para plaza individual",
+      "conditions": "La ficha indica contrato anual. Consulta si admite un contrato excepcional de seis meses.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Moserhofgasse+36+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "17-0",
+          "label": "Einzelzimmer",
+          "monthly": 391,
+          "max": 413,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0608684,
+          15.454677
+        ],
+        "source": "https://www.openstreetmap.org/way/83043520",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r18",
+      "name": "OeAD Moserhofgasse",
+      "address": "Moserhofgasse 41b, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.oeadstudenthousing.at/en/accommodation/Graz/oead-guesthouse-moserhofgasse/",
+      "apply": "https://housing.oead.at/en/",
+      "policy": "https://www.oeadstudenthousing.at/agb.pdf",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet, mobiliario, menaje, ropa de cama y limpieza",
+      "fees": "Solicitud 35 €, gestión 21 €/mes y limpieza final 79 € según modalidad. Confirma los cargos de la oferta.",
+      "deposit": "2 mensualidades",
+      "conditions": "Solicita una oferta para las fechas exactas. El precio es orientativo.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Moserhofgasse+41b+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "18-0",
+          "label": "Single room A",
+          "monthly": 540,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": true,
+          "total": null
+        },
+        {
+          "id": "18-1",
+          "label": "Category D",
+          "monthly": 683,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": true,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0594562,
+          15.4552614
+        ],
+        "source": "https://www.openstreetmap.org/way/71928754",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r19",
+      "name": "WIST Messequartier",
+      "address": "Münzgrabenstraße 84a–84c, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-munzgrabenstrasse-84a-84c",
+      "apply": "https://www.wist-steiermark.at/studentenheime/graz-munzgrabenstrasse-84a-84c",
+      "policy": null,
+      "period": "Desde 01/09/2025 · vigencia para 2027 pendiente",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet e instalaciones comunes",
+      "fees": "Gestión 95 €",
+      "deposit": "700 € para plaza individual",
+      "conditions": "La ficha indica contrato anual. Consulta si admite un contrato excepcional de seis meses.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=M%C3%BCnzgrabenstra%C3%9Fe+84a+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "19-0",
+          "label": "Einzelzimmer",
+          "monthly": 399,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0602313,
+          15.4511326
+        ],
+        "source": "https://www.openstreetmap.org/node/1473522243",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r20",
+      "name": "Johannes Kepler Haus",
+      "address": "Am Rehgrund 4, 8043 Graz, Austria",
+      "zone": "8043",
+      "source": "https://www.johannes-kepler-haus.at/guenstige-schoene-wohnmoeglichkeiten-in-top-lage/uebersicht/",
+      "apply": "https://www.johannes-kepler-haus.at/guenstige-schoene-wohnmoeglichkeiten-in-top-lage/uebersicht/",
+      "policy": null,
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": null,
+      "fees": null,
+      "deposit": null,
+      "conditions": "Consulta la disponibilidad, las fechas y el precio final.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0936133%2C15.4667932%3B47.077675%2C15.4497233",
+        "meters": 2652,
+        "minutes": 32,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 1945.228,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0936133%2C%22lon%22%3A15.4667932%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/13300406734",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.093613,
+            15.466793
+          ],
+          [
+            47.093703,
+            15.466796
+          ],
+          [
+            47.093711,
+            15.466281
+          ],
+          [
+            47.093721,
+            15.466225
+          ],
+          [
+            47.09376,
+            15.466165
+          ],
+          [
+            47.093576,
+            15.465833
+          ],
+          [
+            47.093444,
+            15.465593
+          ],
+          [
+            47.093467,
+            15.465519
+          ],
+          [
+            47.093518,
+            15.465377
+          ],
+          [
+            47.093559,
+            15.465327
+          ],
+          [
+            47.093687,
+            15.465156
+          ],
+          [
+            47.093693,
+            15.465148
+          ],
+          [
+            47.093702,
+            15.465135
+          ],
+          [
+            47.093722,
+            15.465107
+          ],
+          [
+            47.093735,
+            15.46509
+          ],
+          [
+            47.093747,
+            15.465076
+          ],
+          [
+            47.093761,
+            15.465055
+          ],
+          [
+            47.093755,
+            15.465041
+          ],
+          [
+            47.093491,
+            15.464408
+          ],
+          [
+            47.093297,
+            15.463976
+          ],
+          [
+            47.093134,
+            15.463857
+          ],
+          [
+            47.092963,
+            15.463789
+          ],
+          [
+            47.092184,
+            15.463558
+          ],
+          [
+            47.092131,
+            15.463535
+          ],
+          [
+            47.091869,
+            15.463424
+          ],
+          [
+            47.091854,
+            15.463418
+          ],
+          [
+            47.091831,
+            15.463395
+          ],
+          [
+            47.091585,
+            15.463155
+          ],
+          [
+            47.091349,
+            15.462925
+          ],
+          [
+            47.091321,
+            15.462898
+          ],
+          [
+            47.091295,
+            15.462865
+          ],
+          [
+            47.091112,
+            15.462632
+          ],
+          [
+            47.090875,
+            15.462089
+          ],
+          [
+            47.090763,
+            15.46187
+          ],
+          [
+            47.090747,
+            15.461849
+          ],
+          [
+            47.09071,
+            15.461813
+          ],
+          [
+            47.090688,
+            15.4618
+          ],
+          [
+            47.090663,
+            15.461784
+          ],
+          [
+            47.090647,
+            15.461754
+          ],
+          [
+            47.090642,
+            15.461713
+          ],
+          [
+            47.090615,
+            15.461507
+          ],
+          [
+            47.090569,
+            15.461222
+          ],
+          [
+            47.090558,
+            15.461158
+          ],
+          [
+            47.090538,
+            15.461045
+          ],
+          [
+            47.090496,
+            15.46084
+          ],
+          [
+            47.090458,
+            15.460706
+          ],
+          [
+            47.090412,
+            15.460587
+          ],
+          [
+            47.090376,
+            15.460503
+          ],
+          [
+            47.090349,
+            15.460433
+          ],
+          [
+            47.090262,
+            15.460192
+          ],
+          [
+            47.090241,
+            15.460116
+          ],
+          [
+            47.090225,
+            15.459971
+          ],
+          [
+            47.090208,
+            15.459845
+          ],
+          [
+            47.090206,
+            15.459825
+          ],
+          [
+            47.0902,
+            15.459782
+          ],
+          [
+            47.090215,
+            15.459684
+          ],
+          [
+            47.090072,
+            15.45961
+          ],
+          [
+            47.089966,
+            15.459558
+          ],
+          [
+            47.089759,
+            15.459435
+          ],
+          [
+            47.089549,
+            15.459297
+          ],
+          [
+            47.089443,
+            15.45923
+          ],
+          [
+            47.089351,
+            15.459164
+          ],
+          [
+            47.089244,
+            15.459086
+          ],
+          [
+            47.089101,
+            15.458991
+          ],
+          [
+            47.088993,
+            15.458917
+          ],
+          [
+            47.088905,
+            15.458859
+          ],
+          [
+            47.088772,
+            15.458795
+          ],
+          [
+            47.088709,
+            15.458768
+          ],
+          [
+            47.0886,
+            15.45872
+          ],
+          [
+            47.088446,
+            15.458655
+          ],
+          [
+            47.088301,
+            15.458596
+          ],
+          [
+            47.088201,
+            15.458536
+          ],
+          [
+            47.088176,
+            15.45852
+          ],
+          [
+            47.088049,
+            15.458422
+          ],
+          [
+            47.088006,
+            15.458386
+          ],
+          [
+            47.087924,
+            15.458317
+          ],
+          [
+            47.087675,
+            15.458096
+          ],
+          [
+            47.087574,
+            15.458009
+          ],
+          [
+            47.087507,
+            15.457946
+          ],
+          [
+            47.087426,
+            15.457872
+          ],
+          [
+            47.087359,
+            15.457821
+          ],
+          [
+            47.087317,
+            15.457785
+          ],
+          [
+            47.087304,
+            15.457774
+          ],
+          [
+            47.087245,
+            15.457726
+          ],
+          [
+            47.086741,
+            15.457276
+          ],
+          [
+            47.086427,
+            15.457027
+          ],
+          [
+            47.086268,
+            15.456899
+          ],
+          [
+            47.086224,
+            15.456869
+          ],
+          [
+            47.086204,
+            15.45686
+          ],
+          [
+            47.086132,
+            15.456831
+          ],
+          [
+            47.086045,
+            15.456808
+          ],
+          [
+            47.0858,
+            15.456761
+          ],
+          [
+            47.085717,
+            15.45674
+          ],
+          [
+            47.08528,
+            15.456627
+          ],
+          [
+            47.085058,
+            15.456593
+          ],
+          [
+            47.084986,
+            15.456576
+          ],
+          [
+            47.084917,
+            15.456565
+          ],
+          [
+            47.08485,
+            15.456557
+          ],
+          [
+            47.084817,
+            15.456556
+          ],
+          [
+            47.084778,
+            15.456554
+          ],
+          [
+            47.08468,
+            15.456556
+          ],
+          [
+            47.084662,
+            15.456555
+          ],
+          [
+            47.084635,
+            15.456554
+          ],
+          [
+            47.084582,
+            15.456552
+          ],
+          [
+            47.084515,
+            15.45655
+          ],
+          [
+            47.084346,
+            15.456534
+          ],
+          [
+            47.084222,
+            15.456522
+          ],
+          [
+            47.084169,
+            15.456506
+          ],
+          [
+            47.084122,
+            15.456492
+          ],
+          [
+            47.084013,
+            15.456439
+          ],
+          [
+            47.083863,
+            15.456345
+          ],
+          [
+            47.083816,
+            15.456312
+          ],
+          [
+            47.083642,
+            15.456189
+          ],
+          [
+            47.083334,
+            15.455926
+          ],
+          [
+            47.083284,
+            15.455987
+          ],
+          [
+            47.083136,
+            15.45586
+          ],
+          [
+            47.082925,
+            15.455653
+          ],
+          [
+            47.082749,
+            15.455482
+          ],
+          [
+            47.082663,
+            15.455392
+          ],
+          [
+            47.082525,
+            15.455257
+          ],
+          [
+            47.082357,
+            15.455093
+          ],
+          [
+            47.08217,
+            15.454915
+          ],
+          [
+            47.082172,
+            15.454888
+          ],
+          [
+            47.082173,
+            15.454857
+          ],
+          [
+            47.081937,
+            15.454594
+          ],
+          [
+            47.081824,
+            15.454469
+          ],
+          [
+            47.081764,
+            15.454383
+          ],
+          [
+            47.081715,
+            15.454312
+          ],
+          [
+            47.081667,
+            15.454238
+          ],
+          [
+            47.081561,
+            15.454046
+          ],
+          [
+            47.081551,
+            15.454028
+          ],
+          [
+            47.081507,
+            15.453932
+          ],
+          [
+            47.081474,
+            15.453868
+          ],
+          [
+            47.081399,
+            15.453698
+          ],
+          [
+            47.081419,
+            15.453688
+          ],
+          [
+            47.081457,
+            15.453654
+          ],
+          [
+            47.081411,
+            15.453515
+          ],
+          [
+            47.081322,
+            15.45323
+          ],
+          [
+            47.081164,
+            15.452634
+          ],
+          [
+            47.081139,
+            15.452545
+          ],
+          [
+            47.081091,
+            15.452367
+          ],
+          [
+            47.081029,
+            15.452115
+          ],
+          [
+            47.08102,
+            15.452078
+          ],
+          [
+            47.080963,
+            15.451848
+          ],
+          [
+            47.080904,
+            15.451718
+          ],
+          [
+            47.080896,
+            15.451702
+          ],
+          [
+            47.080861,
+            15.451635
+          ],
+          [
+            47.080837,
+            15.451587
+          ],
+          [
+            47.080681,
+            15.451312
+          ],
+          [
+            47.080611,
+            15.451185
+          ],
+          [
+            47.08055,
+            15.451077
+          ],
+          [
+            47.080538,
+            15.451056
+          ],
+          [
+            47.080479,
+            15.450955
+          ],
+          [
+            47.080442,
+            15.450891
+          ],
+          [
+            47.08041,
+            15.450836
+          ],
+          [
+            47.080144,
+            15.450399
+          ],
+          [
+            47.079978,
+            15.450124
+          ],
+          [
+            47.079938,
+            15.450056
+          ],
+          [
+            47.079876,
+            15.449941
+          ],
+          [
+            47.079854,
+            15.4499
+          ],
+          [
+            47.079735,
+            15.44969
+          ],
+          [
+            47.079575,
+            15.449333
+          ],
+          [
+            47.079337,
+            15.448807
+          ],
+          [
+            47.079308,
+            15.448836
+          ],
+          [
+            47.079,
+            15.448133
+          ],
+          [
+            47.078971,
+            15.44816
+          ],
+          [
+            47.078822,
+            15.448312
+          ],
+          [
+            47.078719,
+            15.448415
+          ],
+          [
+            47.078644,
+            15.448492
+          ],
+          [
+            47.078679,
+            15.448596
+          ],
+          [
+            47.078723,
+            15.448723
+          ],
+          [
+            47.078748,
+            15.44885
+          ],
+          [
+            47.078731,
+            15.448958
+          ],
+          [
+            47.078686,
+            15.449052
+          ],
+          [
+            47.078666,
+            15.449073
+          ],
+          [
+            47.078599,
+            15.449143
+          ],
+          [
+            47.078483,
+            15.449265
+          ],
+          [
+            47.07843,
+            15.449321
+          ],
+          [
+            47.078176,
+            15.449588
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "20-0",
+          "label": "Einzelzimmer, WG de 7 personas",
+          "monthly": 430,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0936133,
+          15.4667932
+        ],
+        "source": "https://www.openstreetmap.org/node/13300406734",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r21",
+      "name": "VAÖ Studentenheim",
+      "address": "Am Rehgrund 14, 8043 Graz, Austria",
+      "zone": "8043",
+      "source": "https://graz-vaoe.at/angebot/",
+      "apply": "https://graz-vaoe.at/angebot/",
+      "policy": null,
+      "period": "2026/27",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": null,
+      "fees": null,
+      "deposit": null,
+      "conditions": "Solicita un acuerdo para las fechas concretas.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Am+Rehgrund+14+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "21-0",
+          "label": "Einzelzimmer",
+          "monthly": 385,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": true,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0939538,
+          15.4669878
+        ],
+        "source": "https://www.openstreetmap.org/way/167991111",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r22",
+      "name": "Greenbox Zentrum",
+      "address": "Grenadiergasse 12–14, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.greenbox.co.at/greenbox-zentrum-neu/",
+      "apply": "https://www.greenbox.co.at/greenbox-zentrum-neu/",
+      "policy": "https://www.greenbox.co.at/faq/?lang=en",
+      "period": "Sin indicar",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, luz, calefacción, impuestos, internet y TV",
+      "fees": "Gestión 90 €",
+      "deposit": "0 €",
+      "conditions": "Contrato ordinario anual. Admite contratos más cortos durante el curso, sujetos a disponibilidad.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0692117%2C15.4305733%3B47.077675%2C15.4497233",
+        "meters": 2278,
+        "minutes": 29,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 1726.991,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0692117%2C%22lon%22%3A15.4305733%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/11548256021",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.069211,
+            15.430581
+          ],
+          [
+            47.06928,
+            15.430593
+          ],
+          [
+            47.069421,
+            15.430616
+          ],
+          [
+            47.069469,
+            15.430627
+          ],
+          [
+            47.069605,
+            15.430656
+          ],
+          [
+            47.069645,
+            15.43066
+          ],
+          [
+            47.069666,
+            15.430659
+          ],
+          [
+            47.069666,
+            15.4307
+          ],
+          [
+            47.069664,
+            15.43075
+          ],
+          [
+            47.069665,
+            15.430765
+          ],
+          [
+            47.069665,
+            15.430771
+          ],
+          [
+            47.06963,
+            15.431151
+          ],
+          [
+            47.069619,
+            15.431285
+          ],
+          [
+            47.069582,
+            15.431687
+          ],
+          [
+            47.069582,
+            15.431725
+          ],
+          [
+            47.069581,
+            15.431767
+          ],
+          [
+            47.06958,
+            15.431797
+          ],
+          [
+            47.069606,
+            15.431815
+          ],
+          [
+            47.069609,
+            15.431849
+          ],
+          [
+            47.069606,
+            15.431873
+          ],
+          [
+            47.069548,
+            15.433697
+          ],
+          [
+            47.06954,
+            15.433924
+          ],
+          [
+            47.069547,
+            15.433925
+          ],
+          [
+            47.069575,
+            15.433931
+          ],
+          [
+            47.069596,
+            15.433935
+          ],
+          [
+            47.069592,
+            15.434032
+          ],
+          [
+            47.069588,
+            15.434139
+          ],
+          [
+            47.069577,
+            15.434469
+          ],
+          [
+            47.069576,
+            15.434501
+          ],
+          [
+            47.069573,
+            15.434643
+          ],
+          [
+            47.069598,
+            15.434645
+          ],
+          [
+            47.069687,
+            15.43465
+          ],
+          [
+            47.069719,
+            15.434652
+          ],
+          [
+            47.070067,
+            15.434654
+          ],
+          [
+            47.070628,
+            15.4346
+          ],
+          [
+            47.070685,
+            15.434591
+          ],
+          [
+            47.070795,
+            15.434573
+          ],
+          [
+            47.07083,
+            15.434566
+          ],
+          [
+            47.070882,
+            15.434545
+          ],
+          [
+            47.070896,
+            15.434543
+          ],
+          [
+            47.070896,
+            15.434633
+          ],
+          [
+            47.070896,
+            15.434675
+          ],
+          [
+            47.070897,
+            15.434841
+          ],
+          [
+            47.070903,
+            15.434994
+          ],
+          [
+            47.070913,
+            15.43517
+          ],
+          [
+            47.070926,
+            15.435338
+          ],
+          [
+            47.070936,
+            15.435443
+          ],
+          [
+            47.070938,
+            15.435475
+          ],
+          [
+            47.070952,
+            15.435473
+          ],
+          [
+            47.071008,
+            15.435464
+          ],
+          [
+            47.071029,
+            15.435462
+          ],
+          [
+            47.071029,
+            15.435674
+          ],
+          [
+            47.071029,
+            15.435719
+          ],
+          [
+            47.071029,
+            15.435728
+          ],
+          [
+            47.071046,
+            15.435805
+          ],
+          [
+            47.071104,
+            15.436072
+          ],
+          [
+            47.071105,
+            15.436113
+          ],
+          [
+            47.071113,
+            15.436145
+          ],
+          [
+            47.071143,
+            15.436262
+          ],
+          [
+            47.071157,
+            15.436316
+          ],
+          [
+            47.071161,
+            15.436332
+          ],
+          [
+            47.07117,
+            15.436374
+          ],
+          [
+            47.071226,
+            15.436526
+          ],
+          [
+            47.071234,
+            15.436546
+          ],
+          [
+            47.07124,
+            15.436562
+          ],
+          [
+            47.071286,
+            15.436686
+          ],
+          [
+            47.07129,
+            15.436696
+          ],
+          [
+            47.071293,
+            15.436707
+          ],
+          [
+            47.071334,
+            15.436881
+          ],
+          [
+            47.071347,
+            15.436935
+          ],
+          [
+            47.071383,
+            15.437082
+          ],
+          [
+            47.071385,
+            15.437094
+          ],
+          [
+            47.071394,
+            15.437131
+          ],
+          [
+            47.071425,
+            15.437236
+          ],
+          [
+            47.071433,
+            15.437268
+          ],
+          [
+            47.071444,
+            15.437304
+          ],
+          [
+            47.07146,
+            15.43736
+          ],
+          [
+            47.071469,
+            15.437391
+          ],
+          [
+            47.071503,
+            15.43751
+          ],
+          [
+            47.071507,
+            15.437523
+          ],
+          [
+            47.071514,
+            15.43755
+          ],
+          [
+            47.071527,
+            15.437579
+          ],
+          [
+            47.071537,
+            15.437588
+          ],
+          [
+            47.071596,
+            15.437546
+          ],
+          [
+            47.071623,
+            15.437604
+          ],
+          [
+            47.071632,
+            15.437624
+          ],
+          [
+            47.071639,
+            15.437638
+          ],
+          [
+            47.071645,
+            15.437653
+          ],
+          [
+            47.071651,
+            15.437665
+          ],
+          [
+            47.071662,
+            15.43769
+          ],
+          [
+            47.071602,
+            15.437764
+          ],
+          [
+            47.071556,
+            15.437835
+          ],
+          [
+            47.071574,
+            15.437882
+          ],
+          [
+            47.071603,
+            15.437936
+          ],
+          [
+            47.071621,
+            15.437969
+          ],
+          [
+            47.071648,
+            15.437951
+          ],
+          [
+            47.071662,
+            15.437981
+          ],
+          [
+            47.071691,
+            15.438044
+          ],
+          [
+            47.071697,
+            15.438057
+          ],
+          [
+            47.071715,
+            15.438098
+          ],
+          [
+            47.071749,
+            15.438157
+          ],
+          [
+            47.071807,
+            15.438238
+          ],
+          [
+            47.071853,
+            15.43832
+          ],
+          [
+            47.07186,
+            15.438328
+          ],
+          [
+            47.071877,
+            15.438347
+          ],
+          [
+            47.071899,
+            15.438371
+          ],
+          [
+            47.071923,
+            15.438398
+          ],
+          [
+            47.071931,
+            15.438406
+          ],
+          [
+            47.071958,
+            15.438434
+          ],
+          [
+            47.072008,
+            15.438483
+          ],
+          [
+            47.072015,
+            15.43849
+          ],
+          [
+            47.07202,
+            15.438495
+          ],
+          [
+            47.072025,
+            15.438499
+          ],
+          [
+            47.072034,
+            15.438507
+          ],
+          [
+            47.072066,
+            15.438536
+          ],
+          [
+            47.072112,
+            15.438577
+          ],
+          [
+            47.072163,
+            15.438624
+          ],
+          [
+            47.072179,
+            15.438638
+          ],
+          [
+            47.072199,
+            15.438654
+          ],
+          [
+            47.072225,
+            15.438675
+          ],
+          [
+            47.072254,
+            15.438698
+          ],
+          [
+            47.072264,
+            15.438707
+          ],
+          [
+            47.072292,
+            15.438749
+          ],
+          [
+            47.072312,
+            15.438773
+          ],
+          [
+            47.072322,
+            15.438787
+          ],
+          [
+            47.072338,
+            15.438807
+          ],
+          [
+            47.072359,
+            15.438836
+          ],
+          [
+            47.072367,
+            15.438846
+          ],
+          [
+            47.072398,
+            15.438899
+          ],
+          [
+            47.072427,
+            15.438949
+          ],
+          [
+            47.072471,
+            15.439024
+          ],
+          [
+            47.072477,
+            15.439035
+          ],
+          [
+            47.072535,
+            15.439125
+          ],
+          [
+            47.07255,
+            15.439143
+          ],
+          [
+            47.072557,
+            15.439151
+          ],
+          [
+            47.072565,
+            15.439161
+          ],
+          [
+            47.072574,
+            15.439168
+          ],
+          [
+            47.072581,
+            15.439168
+          ],
+          [
+            47.07259,
+            15.439163
+          ],
+          [
+            47.072653,
+            15.439211
+          ],
+          [
+            47.0729,
+            15.439369
+          ],
+          [
+            47.072903,
+            15.439371
+          ],
+          [
+            47.072932,
+            15.439388
+          ],
+          [
+            47.073147,
+            15.439518
+          ],
+          [
+            47.073157,
+            15.439524
+          ],
+          [
+            47.073166,
+            15.439529
+          ],
+          [
+            47.073206,
+            15.439553
+          ],
+          [
+            47.07322,
+            15.439562
+          ],
+          [
+            47.073244,
+            15.439579
+          ],
+          [
+            47.073316,
+            15.439639
+          ],
+          [
+            47.073406,
+            15.439708
+          ],
+          [
+            47.073467,
+            15.439763
+          ],
+          [
+            47.073478,
+            15.439773
+          ],
+          [
+            47.073488,
+            15.439778
+          ],
+          [
+            47.073516,
+            15.439801
+          ],
+          [
+            47.073656,
+            15.43989
+          ],
+          [
+            47.073693,
+            15.439909
+          ],
+          [
+            47.073696,
+            15.439908
+          ],
+          [
+            47.073727,
+            15.439891
+          ],
+          [
+            47.073783,
+            15.439861
+          ],
+          [
+            47.073833,
+            15.439843
+          ],
+          [
+            47.073856,
+            15.439839
+          ],
+          [
+            47.073857,
+            15.439838
+          ],
+          [
+            47.073876,
+            15.439842
+          ],
+          [
+            47.073888,
+            15.439846
+          ],
+          [
+            47.073953,
+            15.439867
+          ],
+          [
+            47.073974,
+            15.439875
+          ],
+          [
+            47.07404,
+            15.439894
+          ],
+          [
+            47.074037,
+            15.439921
+          ],
+          [
+            47.074033,
+            15.439967
+          ],
+          [
+            47.074046,
+            15.439967
+          ],
+          [
+            47.074159,
+            15.439997
+          ],
+          [
+            47.074164,
+            15.439999
+          ],
+          [
+            47.074318,
+            15.440049
+          ],
+          [
+            47.074423,
+            15.440083
+          ],
+          [
+            47.074467,
+            15.440098
+          ],
+          [
+            47.074774,
+            15.440199
+          ],
+          [
+            47.074838,
+            15.440221
+          ],
+          [
+            47.074925,
+            15.440258
+          ],
+          [
+            47.074925,
+            15.440298
+          ],
+          [
+            47.074924,
+            15.440329
+          ],
+          [
+            47.074946,
+            15.440334
+          ],
+          [
+            47.074968,
+            15.440341
+          ],
+          [
+            47.075078,
+            15.440381
+          ],
+          [
+            47.07519,
+            15.440422
+          ],
+          [
+            47.075243,
+            15.440441
+          ],
+          [
+            47.075496,
+            15.440535
+          ],
+          [
+            47.075786,
+            15.440728
+          ],
+          [
+            47.075812,
+            15.440754
+          ],
+          [
+            47.075835,
+            15.440776
+          ],
+          [
+            47.075977,
+            15.44092
+          ],
+          [
+            47.076019,
+            15.440967
+          ],
+          [
+            47.076083,
+            15.441061
+          ],
+          [
+            47.076256,
+            15.441281
+          ],
+          [
+            47.0763,
+            15.441336
+          ],
+          [
+            47.07635,
+            15.441396
+          ],
+          [
+            47.076362,
+            15.44141
+          ],
+          [
+            47.076386,
+            15.44144
+          ],
+          [
+            47.076519,
+            15.441626
+          ],
+          [
+            47.076587,
+            15.441722
+          ],
+          [
+            47.076597,
+            15.441735
+          ],
+          [
+            47.076604,
+            15.441747
+          ],
+          [
+            47.076616,
+            15.441761
+          ],
+          [
+            47.07669,
+            15.441872
+          ],
+          [
+            47.0769,
+            15.442204
+          ],
+          [
+            47.077314,
+            15.442892
+          ],
+          [
+            47.077414,
+            15.443066
+          ],
+          [
+            47.077598,
+            15.443383
+          ],
+          [
+            47.077624,
+            15.443436
+          ],
+          [
+            47.077663,
+            15.44352
+          ],
+          [
+            47.077684,
+            15.443566
+          ],
+          [
+            47.077714,
+            15.443644
+          ],
+          [
+            47.077732,
+            15.443688
+          ],
+          [
+            47.077741,
+            15.443712
+          ],
+          [
+            47.077746,
+            15.443728
+          ],
+          [
+            47.077754,
+            15.443721
+          ],
+          [
+            47.077804,
+            15.443679
+          ],
+          [
+            47.077838,
+            15.44377
+          ],
+          [
+            47.07784,
+            15.443773
+          ],
+          [
+            47.077851,
+            15.443805
+          ],
+          [
+            47.077859,
+            15.443824
+          ],
+          [
+            47.077882,
+            15.44388
+          ],
+          [
+            47.077902,
+            15.443928
+          ],
+          [
+            47.077912,
+            15.443954
+          ],
+          [
+            47.077944,
+            15.44403
+          ],
+          [
+            47.077966,
+            15.444124
+          ],
+          [
+            47.077975,
+            15.444164
+          ],
+          [
+            47.077994,
+            15.444248
+          ],
+          [
+            47.078018,
+            15.444344
+          ],
+          [
+            47.078048,
+            15.444461
+          ],
+          [
+            47.078094,
+            15.444646
+          ],
+          [
+            47.078112,
+            15.444721
+          ],
+          [
+            47.078133,
+            15.444804
+          ],
+          [
+            47.078147,
+            15.44486
+          ],
+          [
+            47.078165,
+            15.444932
+          ],
+          [
+            47.078168,
+            15.444945
+          ],
+          [
+            47.078177,
+            15.444986
+          ],
+          [
+            47.078185,
+            15.445025
+          ],
+          [
+            47.078187,
+            15.445036
+          ],
+          [
+            47.078228,
+            15.445183
+          ],
+          [
+            47.078254,
+            15.445278
+          ],
+          [
+            47.078307,
+            15.445487
+          ],
+          [
+            47.078311,
+            15.4455
+          ],
+          [
+            47.078316,
+            15.445518
+          ],
+          [
+            47.078379,
+            15.445761
+          ],
+          [
+            47.078385,
+            15.445787
+          ],
+          [
+            47.078391,
+            15.44581
+          ],
+          [
+            47.078466,
+            15.446101
+          ],
+          [
+            47.078489,
+            15.446188
+          ],
+          [
+            47.078505,
+            15.446254
+          ],
+          [
+            47.078494,
+            15.446276
+          ],
+          [
+            47.078464,
+            15.446292
+          ],
+          [
+            47.078466,
+            15.446303
+          ],
+          [
+            47.078479,
+            15.446345
+          ],
+          [
+            47.078488,
+            15.446389
+          ],
+          [
+            47.078494,
+            15.446412
+          ],
+          [
+            47.078521,
+            15.446402
+          ],
+          [
+            47.078532,
+            15.446408
+          ],
+          [
+            47.078545,
+            15.446429
+          ],
+          [
+            47.078635,
+            15.446781
+          ],
+          [
+            47.078712,
+            15.447096
+          ],
+          [
+            47.078728,
+            15.44716
+          ],
+          [
+            47.078737,
+            15.447196
+          ],
+          [
+            47.078763,
+            15.447296
+          ],
+          [
+            47.07882,
+            15.447512
+          ],
+          [
+            47.078831,
+            15.447554
+          ],
+          [
+            47.07884,
+            15.447591
+          ],
+          [
+            47.078885,
+            15.447768
+          ],
+          [
+            47.078899,
+            15.447824
+          ],
+          [
+            47.078913,
+            15.447868
+          ],
+          [
+            47.078966,
+            15.448036
+          ],
+          [
+            47.079,
+            15.448133
+          ],
+          [
+            47.078971,
+            15.44816
+          ],
+          [
+            47.078822,
+            15.448312
+          ],
+          [
+            47.078719,
+            15.448415
+          ],
+          [
+            47.078644,
+            15.448492
+          ],
+          [
+            47.078679,
+            15.448596
+          ],
+          [
+            47.078723,
+            15.448723
+          ],
+          [
+            47.078748,
+            15.44885
+          ],
+          [
+            47.078731,
+            15.448958
+          ],
+          [
+            47.078686,
+            15.449052
+          ],
+          [
+            47.078666,
+            15.449073
+          ],
+          [
+            47.078599,
+            15.449143
+          ],
+          [
+            47.078483,
+            15.449265
+          ],
+          [
+            47.07843,
+            15.449321
+          ],
+          [
+            47.078176,
+            15.449588
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "22-0",
+          "label": "Einzelzimmer en WG",
+          "monthly": 460,
+          "max": 520,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0692117,
+          15.4305733
+        ],
+        "source": "https://www.openstreetmap.org/node/11548256021",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r23",
+      "name": "Lumis Living",
+      "address": "Schönaugürtel 20, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://app.lumisliving.com/booking/rooms/11/11/",
+      "apply": "https://app.lumisliving.com/booking/rooms/11/11/",
+      "policy": null,
+      "period": "Precio para las fechas solicitadas pendiente",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": null,
+      "fees": null,
+      "deposit": null,
+      "conditions": "Consulta la disponibilidad, las fechas y el precio final.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0579095%2C15.438912%3B47.077675%2C15.4497233",
+        "meters": 2982,
+        "minutes": 38,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 2282.923,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0579095%2C%22lon%22%3A15.438912%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/12181226105",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.057924,
+            15.438996
+          ],
+          [
+            47.058021,
+            15.43896
+          ],
+          [
+            47.058035,
+            15.439043
+          ],
+          [
+            47.058105,
+            15.439486
+          ],
+          [
+            47.05819,
+            15.440228
+          ],
+          [
+            47.058221,
+            15.440481
+          ],
+          [
+            47.05823,
+            15.44048
+          ],
+          [
+            47.058262,
+            15.440475
+          ],
+          [
+            47.058291,
+            15.440467
+          ],
+          [
+            47.058312,
+            15.440462
+          ],
+          [
+            47.058324,
+            15.440458
+          ],
+          [
+            47.058333,
+            15.440456
+          ],
+          [
+            47.058342,
+            15.440454
+          ],
+          [
+            47.058365,
+            15.440447
+          ],
+          [
+            47.058397,
+            15.440438
+          ],
+          [
+            47.058414,
+            15.440434
+          ],
+          [
+            47.058421,
+            15.440481
+          ],
+          [
+            47.058434,
+            15.440503
+          ],
+          [
+            47.058447,
+            15.440509
+          ],
+          [
+            47.058448,
+            15.440523
+          ],
+          [
+            47.058453,
+            15.440595
+          ],
+          [
+            47.05851,
+            15.440587
+          ],
+          [
+            47.058596,
+            15.440577
+          ],
+          [
+            47.058885,
+            15.440534
+          ],
+          [
+            47.058993,
+            15.440522
+          ],
+          [
+            47.059407,
+            15.440477
+          ],
+          [
+            47.059936,
+            15.440405
+          ],
+          [
+            47.059958,
+            15.440401
+          ],
+          [
+            47.060161,
+            15.440364
+          ],
+          [
+            47.060241,
+            15.440351
+          ],
+          [
+            47.06032,
+            15.440339
+          ],
+          [
+            47.060569,
+            15.440308
+          ],
+          [
+            47.06059,
+            15.440305
+          ],
+          [
+            47.061009,
+            15.440232
+          ],
+          [
+            47.06117,
+            15.440212
+          ],
+          [
+            47.06119,
+            15.440209
+          ],
+          [
+            47.061273,
+            15.440195
+          ],
+          [
+            47.061576,
+            15.440147
+          ],
+          [
+            47.061831,
+            15.440111
+          ],
+          [
+            47.061973,
+            15.440095
+          ],
+          [
+            47.062014,
+            15.44009
+          ],
+          [
+            47.062175,
+            15.44007
+          ],
+          [
+            47.062434,
+            15.440026
+          ],
+          [
+            47.06253,
+            15.440018
+          ],
+          [
+            47.062599,
+            15.440079
+          ],
+          [
+            47.062653,
+            15.440114
+          ],
+          [
+            47.062736,
+            15.440137
+          ],
+          [
+            47.062767,
+            15.440145
+          ],
+          [
+            47.062789,
+            15.440148
+          ],
+          [
+            47.062873,
+            15.44016
+          ],
+          [
+            47.063187,
+            15.440204
+          ],
+          [
+            47.063234,
+            15.440212
+          ],
+          [
+            47.063308,
+            15.440222
+          ],
+          [
+            47.063509,
+            15.440247
+          ],
+          [
+            47.063672,
+            15.440268
+          ],
+          [
+            47.063863,
+            15.440293
+          ],
+          [
+            47.063885,
+            15.440296
+          ],
+          [
+            47.063908,
+            15.440315
+          ],
+          [
+            47.063969,
+            15.440368
+          ],
+          [
+            47.064155,
+            15.440594
+          ],
+          [
+            47.064166,
+            15.440607
+          ],
+          [
+            47.064218,
+            15.44067
+          ],
+          [
+            47.064378,
+            15.440864
+          ],
+          [
+            47.064414,
+            15.440917
+          ],
+          [
+            47.064463,
+            15.441073
+          ],
+          [
+            47.064479,
+            15.441152
+          ],
+          [
+            47.06449,
+            15.44117
+          ],
+          [
+            47.064484,
+            15.441219
+          ],
+          [
+            47.064495,
+            15.441236
+          ],
+          [
+            47.064514,
+            15.441263
+          ],
+          [
+            47.064517,
+            15.441235
+          ],
+          [
+            47.064556,
+            15.441219
+          ],
+          [
+            47.064629,
+            15.441185
+          ],
+          [
+            47.064736,
+            15.441131
+          ],
+          [
+            47.064757,
+            15.441109
+          ],
+          [
+            47.064788,
+            15.441126
+          ],
+          [
+            47.064844,
+            15.441159
+          ],
+          [
+            47.065175,
+            15.441302
+          ],
+          [
+            47.065424,
+            15.441403
+          ],
+          [
+            47.06564,
+            15.441491
+          ],
+          [
+            47.065806,
+            15.44148
+          ],
+          [
+            47.065958,
+            15.441471
+          ],
+          [
+            47.066633,
+            15.441395
+          ],
+          [
+            47.066643,
+            15.441394
+          ],
+          [
+            47.066674,
+            15.441391
+          ],
+          [
+            47.06669,
+            15.441385
+          ],
+          [
+            47.066702,
+            15.441375
+          ],
+          [
+            47.066711,
+            15.441363
+          ],
+          [
+            47.066717,
+            15.441348
+          ],
+          [
+            47.066724,
+            15.441328
+          ],
+          [
+            47.066755,
+            15.441344
+          ],
+          [
+            47.066788,
+            15.441362
+          ],
+          [
+            47.06681,
+            15.441422
+          ],
+          [
+            47.066825,
+            15.441437
+          ],
+          [
+            47.06701,
+            15.441724
+          ],
+          [
+            47.067076,
+            15.441778
+          ],
+          [
+            47.067106,
+            15.441802
+          ],
+          [
+            47.067209,
+            15.44191
+          ],
+          [
+            47.067274,
+            15.441885
+          ],
+          [
+            47.067342,
+            15.441901
+          ],
+          [
+            47.067432,
+            15.441934
+          ],
+          [
+            47.067464,
+            15.441941
+          ],
+          [
+            47.067495,
+            15.441896
+          ],
+          [
+            47.067558,
+            15.441889
+          ],
+          [
+            47.067618,
+            15.44182
+          ],
+          [
+            47.067662,
+            15.441829
+          ],
+          [
+            47.067729,
+            15.441841
+          ],
+          [
+            47.067762,
+            15.441823
+          ],
+          [
+            47.067785,
+            15.441823
+          ],
+          [
+            47.067807,
+            15.44182
+          ],
+          [
+            47.067823,
+            15.441874
+          ],
+          [
+            47.067895,
+            15.442062
+          ],
+          [
+            47.068015,
+            15.442356
+          ],
+          [
+            47.068022,
+            15.442373
+          ],
+          [
+            47.06803,
+            15.442392
+          ],
+          [
+            47.068044,
+            15.44245
+          ],
+          [
+            47.068065,
+            15.442525
+          ],
+          [
+            47.068116,
+            15.442463
+          ],
+          [
+            47.068166,
+            15.442402
+          ],
+          [
+            47.0682,
+            15.442363
+          ],
+          [
+            47.068236,
+            15.442405
+          ],
+          [
+            47.068246,
+            15.442427
+          ],
+          [
+            47.068513,
+            15.44295
+          ],
+          [
+            47.068535,
+            15.442981
+          ],
+          [
+            47.068555,
+            15.442982
+          ],
+          [
+            47.068571,
+            15.442966
+          ],
+          [
+            47.068578,
+            15.442959
+          ],
+          [
+            47.068583,
+            15.442954
+          ],
+          [
+            47.06859,
+            15.442971
+          ],
+          [
+            47.068608,
+            15.443006
+          ],
+          [
+            47.068626,
+            15.443047
+          ],
+          [
+            47.06863,
+            15.443055
+          ],
+          [
+            47.068644,
+            15.443083
+          ],
+          [
+            47.068655,
+            15.443105
+          ],
+          [
+            47.06867,
+            15.443129
+          ],
+          [
+            47.0687,
+            15.443087
+          ],
+          [
+            47.068722,
+            15.44306
+          ],
+          [
+            47.068747,
+            15.443029
+          ],
+          [
+            47.068758,
+            15.443016
+          ],
+          [
+            47.068795,
+            15.442966
+          ],
+          [
+            47.068858,
+            15.442882
+          ],
+          [
+            47.069036,
+            15.443219
+          ],
+          [
+            47.069276,
+            15.443673
+          ],
+          [
+            47.069311,
+            15.44374
+          ],
+          [
+            47.069345,
+            15.443805
+          ],
+          [
+            47.069376,
+            15.443863
+          ],
+          [
+            47.06941,
+            15.443927
+          ],
+          [
+            47.069438,
+            15.443981
+          ],
+          [
+            47.069474,
+            15.444048
+          ],
+          [
+            47.069502,
+            15.444101
+          ],
+          [
+            47.069536,
+            15.444167
+          ],
+          [
+            47.069579,
+            15.444248
+          ],
+          [
+            47.06963,
+            15.444343
+          ],
+          [
+            47.069808,
+            15.444681
+          ],
+          [
+            47.069817,
+            15.444697
+          ],
+          [
+            47.069827,
+            15.444717
+          ],
+          [
+            47.069841,
+            15.444747
+          ],
+          [
+            47.069858,
+            15.44478
+          ],
+          [
+            47.069864,
+            15.444794
+          ],
+          [
+            47.06988,
+            15.444762
+          ],
+          [
+            47.069998,
+            15.444659
+          ],
+          [
+            47.070008,
+            15.444649
+          ],
+          [
+            47.070018,
+            15.444641
+          ],
+          [
+            47.070025,
+            15.444634
+          ],
+          [
+            47.070086,
+            15.444581
+          ],
+          [
+            47.070153,
+            15.444523
+          ],
+          [
+            47.070183,
+            15.444496
+          ],
+          [
+            47.070192,
+            15.444493
+          ],
+          [
+            47.070202,
+            15.444512
+          ],
+          [
+            47.070363,
+            15.444828
+          ],
+          [
+            47.070481,
+            15.445047
+          ],
+          [
+            47.07064,
+            15.445351
+          ],
+          [
+            47.070771,
+            15.445603
+          ],
+          [
+            47.070792,
+            15.445607
+          ],
+          [
+            47.070844,
+            15.445611
+          ],
+          [
+            47.070876,
+            15.445573
+          ],
+          [
+            47.07088,
+            15.445567
+          ],
+          [
+            47.07092,
+            15.445521
+          ],
+          [
+            47.071125,
+            15.445275
+          ],
+          [
+            47.071318,
+            15.445042
+          ],
+          [
+            47.071414,
+            15.444975
+          ],
+          [
+            47.071468,
+            15.444957
+          ],
+          [
+            47.071526,
+            15.444934
+          ],
+          [
+            47.071662,
+            15.444918
+          ],
+          [
+            47.071781,
+            15.444904
+          ],
+          [
+            47.071893,
+            15.444923
+          ],
+          [
+            47.071996,
+            15.444975
+          ],
+          [
+            47.072073,
+            15.44504
+          ],
+          [
+            47.072099,
+            15.445056
+          ],
+          [
+            47.072139,
+            15.445081
+          ],
+          [
+            47.07217,
+            15.4451
+          ],
+          [
+            47.072204,
+            15.445121
+          ],
+          [
+            47.072229,
+            15.44515
+          ],
+          [
+            47.072288,
+            15.445078
+          ],
+          [
+            47.072371,
+            15.445221
+          ],
+          [
+            47.072456,
+            15.445311
+          ],
+          [
+            47.072573,
+            15.445394
+          ],
+          [
+            47.072782,
+            15.445502
+          ],
+          [
+            47.073146,
+            15.445666
+          ],
+          [
+            47.073235,
+            15.445707
+          ],
+          [
+            47.073415,
+            15.445788
+          ],
+          [
+            47.073591,
+            15.445886
+          ],
+          [
+            47.073746,
+            15.44585
+          ],
+          [
+            47.073969,
+            15.445834
+          ],
+          [
+            47.074063,
+            15.445827
+          ],
+          [
+            47.074254,
+            15.445859
+          ],
+          [
+            47.074492,
+            15.445859
+          ],
+          [
+            47.074662,
+            15.445898
+          ],
+          [
+            47.07477,
+            15.445959
+          ],
+          [
+            47.074788,
+            15.445981
+          ],
+          [
+            47.074792,
+            15.445987
+          ],
+          [
+            47.074827,
+            15.446033
+          ],
+          [
+            47.074945,
+            15.445935
+          ],
+          [
+            47.074969,
+            15.445918
+          ],
+          [
+            47.075003,
+            15.445886
+          ],
+          [
+            47.07502,
+            15.445932
+          ],
+          [
+            47.075037,
+            15.445983
+          ],
+          [
+            47.075062,
+            15.446063
+          ],
+          [
+            47.07506,
+            15.446087
+          ],
+          [
+            47.075345,
+            15.445841
+          ],
+          [
+            47.075511,
+            15.445695
+          ],
+          [
+            47.075648,
+            15.445574
+          ],
+          [
+            47.075785,
+            15.445454
+          ],
+          [
+            47.075876,
+            15.445361
+          ],
+          [
+            47.076284,
+            15.446276
+          ],
+          [
+            47.076334,
+            15.446389
+          ],
+          [
+            47.076739,
+            15.447324
+          ],
+          [
+            47.076741,
+            15.447339
+          ],
+          [
+            47.076752,
+            15.447369
+          ],
+          [
+            47.076791,
+            15.447344
+          ],
+          [
+            47.076806,
+            15.447337
+          ],
+          [
+            47.076842,
+            15.447317
+          ],
+          [
+            47.076905,
+            15.447456
+          ],
+          [
+            47.077071,
+            15.447821
+          ],
+          [
+            47.0772,
+            15.448104
+          ],
+          [
+            47.077336,
+            15.448401
+          ],
+          [
+            47.077501,
+            15.448764
+          ],
+          [
+            47.07751,
+            15.448789
+          ],
+          [
+            47.077512,
+            15.448813
+          ],
+          [
+            47.077489,
+            15.448838
+          ],
+          [
+            47.07737,
+            15.448973
+          ],
+          [
+            47.077348,
+            15.448998
+          ],
+          [
+            47.077359,
+            15.449025
+          ],
+          [
+            47.07737,
+            15.44905
+          ],
+          [
+            47.077457,
+            15.449255
+          ],
+          [
+            47.077487,
+            15.449283
+          ],
+          [
+            47.077599,
+            15.44918
+          ],
+          [
+            47.077643,
+            15.449196
+          ],
+          [
+            47.077666,
+            15.449259
+          ],
+          [
+            47.077799,
+            15.449139
+          ],
+          [
+            47.077894,
+            15.449053
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "23-0",
+          "label": "Standard Studio",
+          "monthly": null,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0579095,
+          15.438912
+        ],
+        "source": "https://www.openstreetmap.org/node/12181226105",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r24",
+      "name": "Akademikerhilfe Ghegagasse",
+      "address": "Ghegagasse 9–19, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.akademikerhilfe.at/de/haus-ghegagasse",
+      "apply": "https://www.akademikerhilfe.at/de/haus-ghegagasse",
+      "policy": null,
+      "period": "Desde 01/10/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, electricidad, calefacción y residuos",
+      "fees": "Solicitud 20 €, gestión 30 €, representación 30 € y limpieza final 70 €",
+      "deposit": "600 €",
+      "conditions": "Confirma fechas, internet y limpieza ordinaria.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Ghegagasse+9+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "24-0",
+          "label": "Einbettzimmer, WG de 2, 5 o 6 personas",
+          "monthly": 421,
+          "max": 441,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0745403,
+          15.4215279
+        ],
+        "source": "https://www.openstreetmap.org/way/144773392",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r25",
+      "name": "Milestone Graz Lend",
+      "address": "Bahnhofgürtel 55, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://triberaliving.com/graz/graz-lend-student-accommodation/",
+      "apply": "https://triberaliving.com/graz/graz-lend-student-accommodation/",
+      "policy": null,
+      "period": "Precio para las fechas solicitadas pendiente",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": null,
+      "fees": null,
+      "deposit": null,
+      "conditions": "Consulta la disponibilidad, las fechas y el precio final.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0769283%2C15.4175888%3B47.077675%2C15.4497233",
+        "meters": 3171,
+        "minutes": 40,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 2382.23,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0769283%2C%22lon%22%3A15.4175888%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/13482578828",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.076922,
+            15.417555
+          ],
+          [
+            47.076914,
+            15.417558
+          ],
+          [
+            47.076777,
+            15.417592
+          ],
+          [
+            47.076697,
+            15.41729
+          ],
+          [
+            47.076686,
+            15.417247
+          ],
+          [
+            47.076674,
+            15.417252
+          ],
+          [
+            47.076619,
+            15.417275
+          ],
+          [
+            47.076591,
+            15.417287
+          ],
+          [
+            47.076398,
+            15.417369
+          ],
+          [
+            47.076011,
+            15.417533
+          ],
+          [
+            47.07592,
+            15.417577
+          ],
+          [
+            47.075922,
+            15.417585
+          ],
+          [
+            47.075911,
+            15.417589
+          ],
+          [
+            47.075863,
+            15.41761
+          ],
+          [
+            47.075834,
+            15.417619
+          ],
+          [
+            47.07582,
+            15.417624
+          ],
+          [
+            47.075118,
+            15.417869
+          ],
+          [
+            47.0751,
+            15.417875
+          ],
+          [
+            47.075052,
+            15.417892
+          ],
+          [
+            47.075005,
+            15.417912
+          ],
+          [
+            47.074985,
+            15.41792
+          ],
+          [
+            47.074507,
+            15.418113
+          ],
+          [
+            47.074448,
+            15.418139
+          ],
+          [
+            47.074473,
+            15.418292
+          ],
+          [
+            47.074596,
+            15.418952
+          ],
+          [
+            47.074617,
+            15.419061
+          ],
+          [
+            47.074727,
+            15.419614
+          ],
+          [
+            47.074757,
+            15.419788
+          ],
+          [
+            47.074752,
+            15.419808
+          ],
+          [
+            47.074725,
+            15.419821
+          ],
+          [
+            47.074702,
+            15.419831
+          ],
+          [
+            47.074665,
+            15.419847
+          ],
+          [
+            47.07465,
+            15.419846
+          ],
+          [
+            47.074648,
+            15.419857
+          ],
+          [
+            47.074653,
+            15.419879
+          ],
+          [
+            47.074673,
+            15.419962
+          ],
+          [
+            47.074685,
+            15.420023
+          ],
+          [
+            47.074687,
+            15.420035
+          ],
+          [
+            47.074463,
+            15.420137
+          ],
+          [
+            47.074126,
+            15.420296
+          ],
+          [
+            47.073908,
+            15.420468
+          ],
+          [
+            47.073721,
+            15.420611
+          ],
+          [
+            47.07365,
+            15.420617
+          ],
+          [
+            47.073719,
+            15.420982
+          ],
+          [
+            47.073943,
+            15.421809
+          ],
+          [
+            47.07414,
+            15.422477
+          ],
+          [
+            47.07431,
+            15.42306
+          ],
+          [
+            47.074321,
+            15.423083
+          ],
+          [
+            47.074339,
+            15.423086
+          ],
+          [
+            47.074342,
+            15.423096
+          ],
+          [
+            47.074362,
+            15.423156
+          ],
+          [
+            47.074384,
+            15.42322
+          ],
+          [
+            47.074388,
+            15.423229
+          ],
+          [
+            47.074363,
+            15.423253
+          ],
+          [
+            47.074364,
+            15.423273
+          ],
+          [
+            47.074398,
+            15.423393
+          ],
+          [
+            47.07444,
+            15.423542
+          ],
+          [
+            47.074483,
+            15.423677
+          ],
+          [
+            47.07451,
+            15.423773
+          ],
+          [
+            47.074527,
+            15.423832
+          ],
+          [
+            47.074653,
+            15.424253
+          ],
+          [
+            47.074715,
+            15.424455
+          ],
+          [
+            47.074929,
+            15.42519
+          ],
+          [
+            47.075113,
+            15.425819
+          ],
+          [
+            47.075231,
+            15.426239
+          ],
+          [
+            47.07531,
+            15.426525
+          ],
+          [
+            47.075341,
+            15.426635
+          ],
+          [
+            47.075351,
+            15.426651
+          ],
+          [
+            47.075368,
+            15.426653
+          ],
+          [
+            47.075374,
+            15.42667
+          ],
+          [
+            47.075386,
+            15.426706
+          ],
+          [
+            47.0754,
+            15.426748
+          ],
+          [
+            47.075417,
+            15.42681
+          ],
+          [
+            47.075414,
+            15.426889
+          ],
+          [
+            47.075562,
+            15.42741
+          ],
+          [
+            47.075737,
+            15.428009
+          ],
+          [
+            47.075748,
+            15.428046
+          ],
+          [
+            47.075839,
+            15.42838
+          ],
+          [
+            47.075857,
+            15.428399
+          ],
+          [
+            47.075875,
+            15.428399
+          ],
+          [
+            47.075897,
+            15.428462
+          ],
+          [
+            47.075905,
+            15.428482
+          ],
+          [
+            47.075914,
+            15.428516
+          ],
+          [
+            47.075922,
+            15.428544
+          ],
+          [
+            47.075933,
+            15.428605
+          ],
+          [
+            47.075935,
+            15.428623
+          ],
+          [
+            47.075958,
+            15.428705
+          ],
+          [
+            47.075967,
+            15.428725
+          ],
+          [
+            47.076057,
+            15.429083
+          ],
+          [
+            47.076114,
+            15.429157
+          ],
+          [
+            47.076133,
+            15.429223
+          ],
+          [
+            47.076161,
+            15.429317
+          ],
+          [
+            47.076189,
+            15.429399
+          ],
+          [
+            47.07621,
+            15.429462
+          ],
+          [
+            47.076227,
+            15.429514
+          ],
+          [
+            47.076243,
+            15.429555
+          ],
+          [
+            47.076256,
+            15.429589
+          ],
+          [
+            47.07622,
+            15.429633
+          ],
+          [
+            47.076209,
+            15.429668
+          ],
+          [
+            47.076216,
+            15.429697
+          ],
+          [
+            47.076429,
+            15.430021
+          ],
+          [
+            47.076438,
+            15.430035
+          ],
+          [
+            47.076649,
+            15.430541
+          ],
+          [
+            47.076728,
+            15.430729
+          ],
+          [
+            47.076757,
+            15.430752
+          ],
+          [
+            47.076801,
+            15.430756
+          ],
+          [
+            47.076803,
+            15.430774
+          ],
+          [
+            47.076808,
+            15.430813
+          ],
+          [
+            47.076814,
+            15.430844
+          ],
+          [
+            47.076817,
+            15.430881
+          ],
+          [
+            47.076778,
+            15.43093
+          ],
+          [
+            47.077115,
+            15.432255
+          ],
+          [
+            47.07713,
+            15.432259
+          ],
+          [
+            47.077136,
+            15.432268
+          ],
+          [
+            47.077144,
+            15.432315
+          ],
+          [
+            47.077149,
+            15.432349
+          ],
+          [
+            47.077146,
+            15.432362
+          ],
+          [
+            47.077406,
+            15.433372
+          ],
+          [
+            47.077412,
+            15.433395
+          ],
+          [
+            47.077449,
+            15.433469
+          ],
+          [
+            47.077474,
+            15.433572
+          ],
+          [
+            47.077486,
+            15.433627
+          ],
+          [
+            47.077482,
+            15.433659
+          ],
+          [
+            47.077599,
+            15.434152
+          ],
+          [
+            47.07763,
+            15.43425
+          ],
+          [
+            47.077645,
+            15.434299
+          ],
+          [
+            47.077679,
+            15.434325
+          ],
+          [
+            47.077714,
+            15.434432
+          ],
+          [
+            47.077744,
+            15.43452
+          ],
+          [
+            47.077747,
+            15.434531
+          ],
+          [
+            47.077757,
+            15.434569
+          ],
+          [
+            47.077767,
+            15.434606
+          ],
+          [
+            47.07777,
+            15.434616
+          ],
+          [
+            47.077754,
+            15.434635
+          ],
+          [
+            47.077749,
+            15.434703
+          ],
+          [
+            47.077752,
+            15.434725
+          ],
+          [
+            47.077762,
+            15.434747
+          ],
+          [
+            47.077947,
+            15.434986
+          ],
+          [
+            47.0781,
+            15.435184
+          ],
+          [
+            47.078252,
+            15.435391
+          ],
+          [
+            47.078415,
+            15.435605
+          ],
+          [
+            47.078476,
+            15.435706
+          ],
+          [
+            47.078591,
+            15.435916
+          ],
+          [
+            47.07869,
+            15.436128
+          ],
+          [
+            47.078808,
+            15.436449
+          ],
+          [
+            47.078859,
+            15.43665
+          ],
+          [
+            47.078906,
+            15.436852
+          ],
+          [
+            47.078946,
+            15.437072
+          ],
+          [
+            47.078972,
+            15.43736
+          ],
+          [
+            47.078984,
+            15.437393
+          ],
+          [
+            47.078993,
+            15.437406
+          ],
+          [
+            47.079017,
+            15.437436
+          ],
+          [
+            47.079022,
+            15.437474
+          ],
+          [
+            47.07903,
+            15.437529
+          ],
+          [
+            47.078992,
+            15.437602
+          ],
+          [
+            47.078992,
+            15.437612
+          ],
+          [
+            47.079009,
+            15.43784
+          ],
+          [
+            47.079032,
+            15.438074
+          ],
+          [
+            47.079057,
+            15.438311
+          ],
+          [
+            47.07911,
+            15.438832
+          ],
+          [
+            47.079115,
+            15.438889
+          ],
+          [
+            47.079135,
+            15.438885
+          ],
+          [
+            47.079142,
+            15.438925
+          ],
+          [
+            47.079168,
+            15.439093
+          ],
+          [
+            47.079082,
+            15.439168
+          ],
+          [
+            47.078962,
+            15.439328
+          ],
+          [
+            47.07891,
+            15.439397
+          ],
+          [
+            47.078654,
+            15.439742
+          ],
+          [
+            47.0785,
+            15.439949
+          ],
+          [
+            47.078494,
+            15.439957
+          ],
+          [
+            47.078471,
+            15.440086
+          ],
+          [
+            47.078191,
+            15.441643
+          ],
+          [
+            47.078179,
+            15.44171
+          ],
+          [
+            47.078049,
+            15.442529
+          ],
+          [
+            47.078099,
+            15.442673
+          ],
+          [
+            47.078084,
+            15.442749
+          ],
+          [
+            47.078046,
+            15.442936
+          ],
+          [
+            47.077974,
+            15.443284
+          ],
+          [
+            47.077966,
+            15.443325
+          ],
+          [
+            47.07795,
+            15.443355
+          ],
+          [
+            47.077956,
+            15.443365
+          ],
+          [
+            47.077981,
+            15.44342
+          ],
+          [
+            47.078016,
+            15.443496
+          ],
+          [
+            47.078024,
+            15.443513
+          ],
+          [
+            47.07803,
+            15.443527
+          ],
+          [
+            47.078006,
+            15.443561
+          ],
+          [
+            47.078,
+            15.443605
+          ],
+          [
+            47.078006,
+            15.443681
+          ],
+          [
+            47.078072,
+            15.443979
+          ],
+          [
+            47.078094,
+            15.444077
+          ],
+          [
+            47.078099,
+            15.444112
+          ],
+          [
+            47.078103,
+            15.444124
+          ],
+          [
+            47.078128,
+            15.44423
+          ],
+          [
+            47.078196,
+            15.444506
+          ],
+          [
+            47.078219,
+            15.444601
+          ],
+          [
+            47.078289,
+            15.444887
+          ],
+          [
+            47.078298,
+            15.444926
+          ],
+          [
+            47.078355,
+            15.445158
+          ],
+          [
+            47.078426,
+            15.445447
+          ],
+          [
+            47.0785,
+            15.445749
+          ],
+          [
+            47.078545,
+            15.445932
+          ],
+          [
+            47.07857,
+            15.446035
+          ],
+          [
+            47.078589,
+            15.446112
+          ],
+          [
+            47.078593,
+            15.446131
+          ],
+          [
+            47.078602,
+            15.446172
+          ],
+          [
+            47.078612,
+            15.446193
+          ],
+          [
+            47.078641,
+            15.446184
+          ],
+          [
+            47.078645,
+            15.446199
+          ],
+          [
+            47.078656,
+            15.446237
+          ],
+          [
+            47.078666,
+            15.446272
+          ],
+          [
+            47.078668,
+            15.446281
+          ],
+          [
+            47.078648,
+            15.446305
+          ],
+          [
+            47.078646,
+            15.44634
+          ],
+          [
+            47.078647,
+            15.446359
+          ],
+          [
+            47.07902,
+            15.44778
+          ],
+          [
+            47.079035,
+            15.447803
+          ],
+          [
+            47.079059,
+            15.447869
+          ],
+          [
+            47.079071,
+            15.447902
+          ],
+          [
+            47.079072,
+            15.447915
+          ],
+          [
+            47.079062,
+            15.447934
+          ],
+          [
+            47.079072,
+            15.447963
+          ],
+          [
+            47.079068,
+            15.447966
+          ],
+          [
+            47.079061,
+            15.447972
+          ],
+          [
+            47.079008,
+            15.448011
+          ],
+          [
+            47.078985,
+            15.448025
+          ],
+          [
+            47.078966,
+            15.448036
+          ],
+          [
+            47.079,
+            15.448133
+          ],
+          [
+            47.078971,
+            15.44816
+          ],
+          [
+            47.078822,
+            15.448312
+          ],
+          [
+            47.078719,
+            15.448415
+          ],
+          [
+            47.078644,
+            15.448492
+          ],
+          [
+            47.078679,
+            15.448596
+          ],
+          [
+            47.078723,
+            15.448723
+          ],
+          [
+            47.078748,
+            15.44885
+          ],
+          [
+            47.078731,
+            15.448958
+          ],
+          [
+            47.078686,
+            15.449052
+          ],
+          [
+            47.078666,
+            15.449073
+          ],
+          [
+            47.078599,
+            15.449143
+          ],
+          [
+            47.078483,
+            15.449265
+          ],
+          [
+            47.07843,
+            15.449321
+          ],
+          [
+            47.078176,
+            15.449588
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "25-0",
+          "label": "The Studio",
+          "monthly": null,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "25-1",
+          "label": "Big and Bold Studio",
+          "monthly": null,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0769283,
+          15.4175888
+        ],
+        "source": "https://www.openstreetmap.org/node/13482578828",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r26",
+      "name": "STUWO StudentCity",
+      "address": "Eggenbergergürtel 71, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.stuwo.at/en/dormitories/graz/studentcity/",
+      "apply": "https://www.stuwo.at/en/dormitories/graz/studentcity/",
+      "policy": "https://www.stuwo.at/en/faq/",
+      "period": "01/09/2026–31/08/2027",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet y limpieza regular",
+      "fees": "Sin cuota al firmar",
+      "deposit": "750 € o, según alojamiento, hasta dos mensualidades",
+      "conditions": "Mínimo de un semestre para Erasmus. Piden carta de admisión. Confirma febrero y julio en la oferta.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Eggenbergerg%C3%BCrtel+71+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "26-0",
+          "label": "Category BD",
+          "monthly": 479,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "26-1",
+          "label": "Category B",
+          "monthly": 549,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "26-2",
+          "label": "Category B1",
+          "monthly": 560,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "26-3",
+          "label": "Category A+",
+          "monthly": 749,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": null
+    },
+    {
+      "id": "r27",
+      "name": "Greenbox Coolcity",
+      "address": "Waagner-Biro-Straße 109, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.greenbox.co.at/coolcity/",
+      "apply": "https://www.greenbox.co.at/coolcity/",
+      "policy": "https://www.greenbox.co.at/faq/?lang=en",
+      "period": "Sin indicar",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, luz, calefacción, impuestos, internet y TV",
+      "fees": "Gestión 90 €",
+      "deposit": "0 €",
+      "conditions": "Contrato ordinario anual. Admite contratos más cortos durante el curso, sujetos a disponibilidad.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0801368%2C15.4104453%3B47.077675%2C15.4497233",
+        "meters": 4043,
+        "minutes": 50,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 2982.798,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0801368%2C%22lon%22%3A15.4104453%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/7829468696",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.080142,
+            15.410467
+          ],
+          [
+            47.080598,
+            15.410224
+          ],
+          [
+            47.080617,
+            15.410211
+          ],
+          [
+            47.080668,
+            15.410177
+          ],
+          [
+            47.080706,
+            15.410151
+          ],
+          [
+            47.080772,
+            15.410109
+          ],
+          [
+            47.08078,
+            15.410147
+          ],
+          [
+            47.080785,
+            15.410172
+          ],
+          [
+            47.080789,
+            15.410191
+          ],
+          [
+            47.080795,
+            15.410215
+          ],
+          [
+            47.080801,
+            15.41024
+          ],
+          [
+            47.080835,
+            15.410364
+          ],
+          [
+            47.080837,
+            15.410376
+          ],
+          [
+            47.080841,
+            15.410393
+          ],
+          [
+            47.081128,
+            15.41023
+          ],
+          [
+            47.081148,
+            15.410218
+          ],
+          [
+            47.082091,
+            15.409657
+          ],
+          [
+            47.082164,
+            15.409618
+          ],
+          [
+            47.082282,
+            15.409549
+          ],
+          [
+            47.082316,
+            15.409545
+          ],
+          [
+            47.082353,
+            15.409554
+          ],
+          [
+            47.082414,
+            15.409532
+          ],
+          [
+            47.082451,
+            15.409502
+          ],
+          [
+            47.082534,
+            15.409784
+          ],
+          [
+            47.08254,
+            15.409886
+          ],
+          [
+            47.082582,
+            15.410041
+          ],
+          [
+            47.082631,
+            15.410114
+          ],
+          [
+            47.082673,
+            15.410281
+          ],
+          [
+            47.082926,
+            15.411189
+          ],
+          [
+            47.082958,
+            15.411306
+          ],
+          [
+            47.082976,
+            15.411364
+          ],
+          [
+            47.083102,
+            15.411731
+          ],
+          [
+            47.083161,
+            15.411971
+          ],
+          [
+            47.083258,
+            15.412458
+          ],
+          [
+            47.083333,
+            15.412913
+          ],
+          [
+            47.083334,
+            15.412936
+          ],
+          [
+            47.083341,
+            15.413094
+          ],
+          [
+            47.08334,
+            15.413148
+          ],
+          [
+            47.083334,
+            15.413199
+          ],
+          [
+            47.083312,
+            15.41337
+          ],
+          [
+            47.083301,
+            15.413502
+          ],
+          [
+            47.083243,
+            15.413934
+          ],
+          [
+            47.083215,
+            15.414388
+          ],
+          [
+            47.083234,
+            15.414665
+          ],
+          [
+            47.083237,
+            15.414729
+          ],
+          [
+            47.083259,
+            15.415169
+          ],
+          [
+            47.083262,
+            15.415247
+          ],
+          [
+            47.083271,
+            15.415359
+          ],
+          [
+            47.083283,
+            15.415449
+          ],
+          [
+            47.083293,
+            15.415535
+          ],
+          [
+            47.083297,
+            15.415599
+          ],
+          [
+            47.083303,
+            15.41566
+          ],
+          [
+            47.083297,
+            15.415678
+          ],
+          [
+            47.083241,
+            15.415744
+          ],
+          [
+            47.083138,
+            15.415847
+          ],
+          [
+            47.083119,
+            15.415865
+          ],
+          [
+            47.082998,
+            15.41603
+          ],
+          [
+            47.082974,
+            15.416088
+          ],
+          [
+            47.082952,
+            15.416159
+          ],
+          [
+            47.082932,
+            15.416242
+          ],
+          [
+            47.082926,
+            15.416277
+          ],
+          [
+            47.082996,
+            15.416429
+          ],
+          [
+            47.083002,
+            15.416442
+          ],
+          [
+            47.083081,
+            15.416618
+          ],
+          [
+            47.083118,
+            15.416701
+          ],
+          [
+            47.083146,
+            15.416751
+          ],
+          [
+            47.083166,
+            15.416788
+          ],
+          [
+            47.083163,
+            15.416792
+          ],
+          [
+            47.083134,
+            15.41684
+          ],
+          [
+            47.083114,
+            15.416874
+          ],
+          [
+            47.083109,
+            15.416883
+          ],
+          [
+            47.083081,
+            15.416888
+          ],
+          [
+            47.082827,
+            15.417909
+          ],
+          [
+            47.082625,
+            15.418581
+          ],
+          [
+            47.082602,
+            15.418643
+          ],
+          [
+            47.08254,
+            15.418808
+          ],
+          [
+            47.082415,
+            15.419139
+          ],
+          [
+            47.08228,
+            15.419479
+          ],
+          [
+            47.082206,
+            15.419648
+          ],
+          [
+            47.082162,
+            15.419819
+          ],
+          [
+            47.082096,
+            15.420108
+          ],
+          [
+            47.082076,
+            15.420293
+          ],
+          [
+            47.082053,
+            15.42044
+          ],
+          [
+            47.08193,
+            15.420674
+          ],
+          [
+            47.081899,
+            15.420723
+          ],
+          [
+            47.081877,
+            15.420793
+          ],
+          [
+            47.081868,
+            15.420843
+          ],
+          [
+            47.081696,
+            15.421063
+          ],
+          [
+            47.081492,
+            15.421316
+          ],
+          [
+            47.081473,
+            15.421364
+          ],
+          [
+            47.081456,
+            15.421404
+          ],
+          [
+            47.081448,
+            15.421395
+          ],
+          [
+            47.08141,
+            15.421352
+          ],
+          [
+            47.081391,
+            15.421334
+          ],
+          [
+            47.081379,
+            15.421324
+          ],
+          [
+            47.081224,
+            15.421628
+          ],
+          [
+            47.081004,
+            15.42206
+          ],
+          [
+            47.080779,
+            15.422482
+          ],
+          [
+            47.080625,
+            15.422777
+          ],
+          [
+            47.080567,
+            15.422886
+          ],
+          [
+            47.080542,
+            15.422897
+          ],
+          [
+            47.08054,
+            15.422907
+          ],
+          [
+            47.080515,
+            15.422971
+          ],
+          [
+            47.080489,
+            15.423043
+          ],
+          [
+            47.080484,
+            15.423057
+          ],
+          [
+            47.08049,
+            15.423071
+          ],
+          [
+            47.080397,
+            15.423362
+          ],
+          [
+            47.080367,
+            15.423458
+          ],
+          [
+            47.080265,
+            15.423659
+          ],
+          [
+            47.080235,
+            15.423679
+          ],
+          [
+            47.080005,
+            15.424125
+          ],
+          [
+            47.080001,
+            15.424175
+          ],
+          [
+            47.079853,
+            15.424453
+          ],
+          [
+            47.079779,
+            15.424607
+          ],
+          [
+            47.079753,
+            15.424649
+          ],
+          [
+            47.079747,
+            15.424663
+          ],
+          [
+            47.079728,
+            15.424717
+          ],
+          [
+            47.079717,
+            15.424752
+          ],
+          [
+            47.079718,
+            15.424786
+          ],
+          [
+            47.079624,
+            15.425134
+          ],
+          [
+            47.079586,
+            15.425983
+          ],
+          [
+            47.079558,
+            15.426101
+          ],
+          [
+            47.079516,
+            15.426171
+          ],
+          [
+            47.079248,
+            15.426523
+          ],
+          [
+            47.078933,
+            15.426958
+          ],
+          [
+            47.078857,
+            15.427097
+          ],
+          [
+            47.078742,
+            15.427248
+          ],
+          [
+            47.078526,
+            15.427528
+          ],
+          [
+            47.078141,
+            15.428047
+          ],
+          [
+            47.077997,
+            15.428168
+          ],
+          [
+            47.077636,
+            15.428325
+          ],
+          [
+            47.077299,
+            15.428479
+          ],
+          [
+            47.077279,
+            15.428505
+          ],
+          [
+            47.077282,
+            15.428521
+          ],
+          [
+            47.077289,
+            15.428561
+          ],
+          [
+            47.077296,
+            15.428607
+          ],
+          [
+            47.077302,
+            15.428643
+          ],
+          [
+            47.077143,
+            15.428708
+          ],
+          [
+            47.077108,
+            15.42872
+          ],
+          [
+            47.077082,
+            15.428695
+          ],
+          [
+            47.077053,
+            15.428703
+          ],
+          [
+            47.076831,
+            15.42894
+          ],
+          [
+            47.076681,
+            15.429112
+          ],
+          [
+            47.076256,
+            15.429589
+          ],
+          [
+            47.07622,
+            15.429633
+          ],
+          [
+            47.076209,
+            15.429668
+          ],
+          [
+            47.076216,
+            15.429697
+          ],
+          [
+            47.076429,
+            15.430021
+          ],
+          [
+            47.076438,
+            15.430035
+          ],
+          [
+            47.076649,
+            15.430541
+          ],
+          [
+            47.076728,
+            15.430729
+          ],
+          [
+            47.076757,
+            15.430752
+          ],
+          [
+            47.076801,
+            15.430756
+          ],
+          [
+            47.076803,
+            15.430774
+          ],
+          [
+            47.076808,
+            15.430813
+          ],
+          [
+            47.076814,
+            15.430844
+          ],
+          [
+            47.076817,
+            15.430881
+          ],
+          [
+            47.076778,
+            15.43093
+          ],
+          [
+            47.077115,
+            15.432255
+          ],
+          [
+            47.07713,
+            15.432259
+          ],
+          [
+            47.077136,
+            15.432268
+          ],
+          [
+            47.077144,
+            15.432315
+          ],
+          [
+            47.077149,
+            15.432349
+          ],
+          [
+            47.077146,
+            15.432362
+          ],
+          [
+            47.077406,
+            15.433372
+          ],
+          [
+            47.077412,
+            15.433395
+          ],
+          [
+            47.077449,
+            15.433469
+          ],
+          [
+            47.077474,
+            15.433572
+          ],
+          [
+            47.077486,
+            15.433627
+          ],
+          [
+            47.077482,
+            15.433659
+          ],
+          [
+            47.077599,
+            15.434152
+          ],
+          [
+            47.07763,
+            15.43425
+          ],
+          [
+            47.077645,
+            15.434299
+          ],
+          [
+            47.077679,
+            15.434325
+          ],
+          [
+            47.077714,
+            15.434432
+          ],
+          [
+            47.077744,
+            15.43452
+          ],
+          [
+            47.077747,
+            15.434531
+          ],
+          [
+            47.077757,
+            15.434569
+          ],
+          [
+            47.077767,
+            15.434606
+          ],
+          [
+            47.07777,
+            15.434616
+          ],
+          [
+            47.077754,
+            15.434635
+          ],
+          [
+            47.077749,
+            15.434703
+          ],
+          [
+            47.077752,
+            15.434725
+          ],
+          [
+            47.077762,
+            15.434747
+          ],
+          [
+            47.077947,
+            15.434986
+          ],
+          [
+            47.0781,
+            15.435184
+          ],
+          [
+            47.078252,
+            15.435391
+          ],
+          [
+            47.078415,
+            15.435605
+          ],
+          [
+            47.078476,
+            15.435706
+          ],
+          [
+            47.078591,
+            15.435916
+          ],
+          [
+            47.07869,
+            15.436128
+          ],
+          [
+            47.078808,
+            15.436449
+          ],
+          [
+            47.078859,
+            15.43665
+          ],
+          [
+            47.078906,
+            15.436852
+          ],
+          [
+            47.078946,
+            15.437072
+          ],
+          [
+            47.078972,
+            15.43736
+          ],
+          [
+            47.078984,
+            15.437393
+          ],
+          [
+            47.078993,
+            15.437406
+          ],
+          [
+            47.079017,
+            15.437436
+          ],
+          [
+            47.079022,
+            15.437474
+          ],
+          [
+            47.07903,
+            15.437529
+          ],
+          [
+            47.078992,
+            15.437602
+          ],
+          [
+            47.078992,
+            15.437612
+          ],
+          [
+            47.079009,
+            15.43784
+          ],
+          [
+            47.079032,
+            15.438074
+          ],
+          [
+            47.079057,
+            15.438311
+          ],
+          [
+            47.07911,
+            15.438832
+          ],
+          [
+            47.079115,
+            15.438889
+          ],
+          [
+            47.079135,
+            15.438885
+          ],
+          [
+            47.079142,
+            15.438925
+          ],
+          [
+            47.079168,
+            15.439093
+          ],
+          [
+            47.079082,
+            15.439168
+          ],
+          [
+            47.078962,
+            15.439328
+          ],
+          [
+            47.07891,
+            15.439397
+          ],
+          [
+            47.078654,
+            15.439742
+          ],
+          [
+            47.0785,
+            15.439949
+          ],
+          [
+            47.078494,
+            15.439957
+          ],
+          [
+            47.078471,
+            15.440086
+          ],
+          [
+            47.078191,
+            15.441643
+          ],
+          [
+            47.078179,
+            15.44171
+          ],
+          [
+            47.078049,
+            15.442529
+          ],
+          [
+            47.078099,
+            15.442673
+          ],
+          [
+            47.078084,
+            15.442749
+          ],
+          [
+            47.078046,
+            15.442936
+          ],
+          [
+            47.077974,
+            15.443284
+          ],
+          [
+            47.077966,
+            15.443325
+          ],
+          [
+            47.07795,
+            15.443355
+          ],
+          [
+            47.077956,
+            15.443365
+          ],
+          [
+            47.077981,
+            15.44342
+          ],
+          [
+            47.078016,
+            15.443496
+          ],
+          [
+            47.078024,
+            15.443513
+          ],
+          [
+            47.07803,
+            15.443527
+          ],
+          [
+            47.078006,
+            15.443561
+          ],
+          [
+            47.078,
+            15.443605
+          ],
+          [
+            47.078006,
+            15.443681
+          ],
+          [
+            47.078072,
+            15.443979
+          ],
+          [
+            47.078094,
+            15.444077
+          ],
+          [
+            47.078099,
+            15.444112
+          ],
+          [
+            47.078103,
+            15.444124
+          ],
+          [
+            47.078128,
+            15.44423
+          ],
+          [
+            47.078196,
+            15.444506
+          ],
+          [
+            47.078219,
+            15.444601
+          ],
+          [
+            47.078289,
+            15.444887
+          ],
+          [
+            47.078298,
+            15.444926
+          ],
+          [
+            47.078355,
+            15.445158
+          ],
+          [
+            47.078426,
+            15.445447
+          ],
+          [
+            47.0785,
+            15.445749
+          ],
+          [
+            47.078545,
+            15.445932
+          ],
+          [
+            47.07857,
+            15.446035
+          ],
+          [
+            47.078589,
+            15.446112
+          ],
+          [
+            47.078593,
+            15.446131
+          ],
+          [
+            47.078602,
+            15.446172
+          ],
+          [
+            47.078612,
+            15.446193
+          ],
+          [
+            47.078641,
+            15.446184
+          ],
+          [
+            47.078645,
+            15.446199
+          ],
+          [
+            47.078656,
+            15.446237
+          ],
+          [
+            47.078666,
+            15.446272
+          ],
+          [
+            47.078668,
+            15.446281
+          ],
+          [
+            47.078648,
+            15.446305
+          ],
+          [
+            47.078646,
+            15.44634
+          ],
+          [
+            47.078647,
+            15.446359
+          ],
+          [
+            47.07902,
+            15.44778
+          ],
+          [
+            47.079035,
+            15.447803
+          ],
+          [
+            47.079059,
+            15.447869
+          ],
+          [
+            47.079071,
+            15.447902
+          ],
+          [
+            47.079072,
+            15.447915
+          ],
+          [
+            47.079062,
+            15.447934
+          ],
+          [
+            47.079072,
+            15.447963
+          ],
+          [
+            47.079068,
+            15.447966
+          ],
+          [
+            47.079061,
+            15.447972
+          ],
+          [
+            47.079008,
+            15.448011
+          ],
+          [
+            47.078985,
+            15.448025
+          ],
+          [
+            47.078966,
+            15.448036
+          ],
+          [
+            47.079,
+            15.448133
+          ],
+          [
+            47.078971,
+            15.44816
+          ],
+          [
+            47.078822,
+            15.448312
+          ],
+          [
+            47.078719,
+            15.448415
+          ],
+          [
+            47.078644,
+            15.448492
+          ],
+          [
+            47.078679,
+            15.448596
+          ],
+          [
+            47.078723,
+            15.448723
+          ],
+          [
+            47.078748,
+            15.44885
+          ],
+          [
+            47.078731,
+            15.448958
+          ],
+          [
+            47.078686,
+            15.449052
+          ],
+          [
+            47.078666,
+            15.449073
+          ],
+          [
+            47.078599,
+            15.449143
+          ],
+          [
+            47.078483,
+            15.449265
+          ],
+          [
+            47.07843,
+            15.449321
+          ],
+          [
+            47.078176,
+            15.449588
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "27-0",
+          "label": "Einzelzimmer, WG de 2 personas",
+          "monthly": 470,
+          "max": 490,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0801368,
+          15.4104453
+        ],
+        "source": "https://www.openstreetmap.org/node/7829468696",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r28",
+      "name": "STUWO Smart Living",
+      "address": "Köflacher Gasse 9, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.stuwo.at/en/dormitories/graz/smart-living/",
+      "apply": "https://www.stuwo.at/en/dormitories/graz/smart-living/",
+      "policy": "https://www.stuwo.at/en/faq/",
+      "period": "01/09/2026–31/08/2027",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet y limpieza regular",
+      "fees": "Sin cuota al firmar",
+      "deposit": "750 € o, según alojamiento, hasta dos mensualidades",
+      "conditions": "Mínimo de un semestre para Erasmus. Piden carta de admisión. Confirma febrero y julio en la oferta.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=K%C3%B6flacher+Gasse+9+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "28-0",
+          "label": "Category C",
+          "monthly": 469,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "28-1",
+          "label": "Category BD",
+          "monthly": 489,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "28-2",
+          "label": "Category B2",
+          "monthly": 549,
+          "max": null,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "28-3",
+          "label": "Category A",
+          "monthly": 645,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "28-4",
+          "label": "Category A+",
+          "monthly": 749,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0694152,
+          15.4155304
+        ],
+        "source": "https://www.openstreetmap.org/way/571933482",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r29",
+      "name": "Greenbox West",
+      "address": "Eggenberger Allee 31, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.greenbox.co.at/west/",
+      "apply": "https://www.greenbox.co.at/west/",
+      "policy": "https://www.greenbox.co.at/faq/?lang=en",
+      "period": "Sin indicar",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Agua, luz, calefacción, impuestos, internet y TV",
+      "fees": "Gestión 90 €",
+      "deposit": "0 €",
+      "conditions": "Contrato ordinario anual. Admite contratos más cortos durante el curso, sujetos a disponibilidad.",
+      "duration": "flexible",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Eggenberger+Allee+31+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "29-0",
+          "label": "Einzelzimmer, WG de 2–6 personas",
+          "monthly": 410,
+          "max": 480,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0697682,
+          15.4047129
+        ],
+        "source": "https://www.openstreetmap.org/way/129092272",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r30",
+      "name": "WIST Herbersteinstraße",
+      "address": "Herbersteinstraße 4, 8020 Graz, Austria",
+      "zone": "8020",
+      "source": "https://www.wist-steiermark.at/studentenheime/graz-herbersteinstrasse-4",
+      "apply": "https://www.wist-steiermark.at/studentenheime/graz-herbersteinstrasse-4",
+      "policy": null,
+      "period": "Desde 01/09/2025 · vigencia para 2027 pendiente",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Suministros, internet e instalaciones comunes",
+      "fees": "Gestión 95 €",
+      "deposit": "700 € para plaza individual",
+      "conditions": "La ficha indica contrato anual. Consulta si admite un contrato excepcional de seis meses.",
+      "duration": "restriccion",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Herbersteinstra%C3%9Fe+4+Graz+Austria&destination=Universit%C3%A4tsplatz+3+Graz+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "30-0",
+          "label": "Einzelzimmer (2er / 3er / 4er WG)",
+          "monthly": 400,
+          "max": 434,
+          "type": "individual",
+          "configuration": "Dormitorio privado en apartamento compartido.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "30-1",
+          "label": "Einzelbelegung in Garconniere",
+          "monthly": 470,
+          "max": 481,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": null
+    },
+    {
+      "id": "r31",
+      "name": "KHG · Strassoldogasse",
+      "address": "Strassoldogasse 4–6, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/preise/article/14199.html",
+      "apply": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "policy": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Equipamiento e instalaciones comunes",
+      "fees": null,
+      "deposit": "600 €",
+      "conditions": "Mandato SEPA. Cargos de 300–600 € si no se ocupa la habitación contratada.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Strassoldogasse+4%E2%80%936%2C+8010+Graz%2C+Austria&destination=Universit%C3%A4tsplatz+3%2C+8010+Graz%2C+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "31-0",
+          "label": "Einzelzimmer",
+          "monthly": 394,
+          "max": 445,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0762469,
+          15.4537866
+        ],
+        "source": "https://www.openstreetmap.org/way/95515098",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r32",
+      "name": "KHG · Elisabethstraße",
+      "address": "Elisabethstraße 45, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/preise/article/14199.html",
+      "apply": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "policy": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Equipamiento e instalaciones comunes",
+      "fees": null,
+      "deposit": "600 €",
+      "conditions": "Mandato SEPA. Cargos de 300–600 € si no se ocupa la habitación contratada.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.openstreetmap.org/directions?engine=fossgis_valhalla_foot&route=47.0757228%2C15.4535988%3B47.077675%2C15.4497233",
+        "meters": 723,
+        "minutes": 10,
+        "service": "Valhalla (OpenStreetMap)",
+        "checked": "2026-11-30",
+        "seconds": 584.044,
+        "response": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%5B%7B%22lat%22%3A47.0757228%2C%22lon%22%3A15.4535988%2C%22radius%22%3A30%7D%2C%7B%22lat%22%3A47.077675%2C%22lon%22%3A15.4497233%2C%22radius%22%3A30%7D%5D%2C%22costing%22%3A%22pedestrian%22%2C%22units%22%3A%22kilometers%22%7D",
+        "entrance": "https://www.openstreetmap.org/node/4693228100",
+        "destinationEntrance": "https://www.openstreetmap.org/node/1437286824",
+        "shape": [
+          [
+            47.075723,
+            15.453599
+          ],
+          [
+            47.075782,
+            15.453566
+          ],
+          [
+            47.075828,
+            15.453548
+          ],
+          [
+            47.075864,
+            15.453567
+          ],
+          [
+            47.075899,
+            15.45357
+          ],
+          [
+            47.076021,
+            15.45355
+          ],
+          [
+            47.075951,
+            15.453334
+          ],
+          [
+            47.075962,
+            15.453329
+          ],
+          [
+            47.076357,
+            15.453066
+          ],
+          [
+            47.076216,
+            15.452643
+          ],
+          [
+            47.076053,
+            15.452139
+          ],
+          [
+            47.076042,
+            15.452136
+          ],
+          [
+            47.076023,
+            15.452148
+          ],
+          [
+            47.076018,
+            15.452133
+          ],
+          [
+            47.076003,
+            15.452091
+          ],
+          [
+            47.075988,
+            15.452048
+          ],
+          [
+            47.075984,
+            15.452038
+          ],
+          [
+            47.075996,
+            15.452025
+          ],
+          [
+            47.076007,
+            15.452011
+          ],
+          [
+            47.076008,
+            15.451986
+          ],
+          [
+            47.076001,
+            15.451966
+          ],
+          [
+            47.075988,
+            15.451924
+          ],
+          [
+            47.075974,
+            15.451876
+          ],
+          [
+            47.075885,
+            15.451599
+          ],
+          [
+            47.07589,
+            15.451572
+          ],
+          [
+            47.075974,
+            15.451149
+          ],
+          [
+            47.076002,
+            15.451012
+          ],
+          [
+            47.07606,
+            15.450748
+          ],
+          [
+            47.076087,
+            15.450613
+          ],
+          [
+            47.076054,
+            15.450552
+          ],
+          [
+            47.076057,
+            15.450491
+          ],
+          [
+            47.076059,
+            15.450444
+          ],
+          [
+            47.075987,
+            15.45016
+          ],
+          [
+            47.076033,
+            15.450132
+          ],
+          [
+            47.07606,
+            15.450116
+          ],
+          [
+            47.07618,
+            15.450062
+          ],
+          [
+            47.076221,
+            15.450043
+          ],
+          [
+            47.076335,
+            15.449922
+          ],
+          [
+            47.076707,
+            15.449555
+          ],
+          [
+            47.077134,
+            15.449132
+          ],
+          [
+            47.077153,
+            15.449183
+          ],
+          [
+            47.07717,
+            15.449242
+          ],
+          [
+            47.077213,
+            15.4492
+          ],
+          [
+            47.07737,
+            15.44905
+          ],
+          [
+            47.077457,
+            15.449255
+          ],
+          [
+            47.077487,
+            15.449283
+          ],
+          [
+            47.077599,
+            15.44918
+          ],
+          [
+            47.077643,
+            15.449196
+          ],
+          [
+            47.077666,
+            15.449259
+          ],
+          [
+            47.077799,
+            15.449139
+          ],
+          [
+            47.077894,
+            15.449053
+          ],
+          [
+            47.078135,
+            15.449565
+          ],
+          [
+            47.078102,
+            15.449595
+          ],
+          [
+            47.077999,
+            15.449692
+          ],
+          [
+            47.077945,
+            15.449743
+          ],
+          [
+            47.077882,
+            15.4496
+          ],
+          [
+            47.077697,
+            15.449774
+          ],
+          [
+            47.077675,
+            15.449723
+          ]
+        ]
+      },
+      "offers": [
+        {
+          "id": "32-0",
+          "label": "Einzelzimmer",
+          "monthly": 388,
+          "max": 433,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": {
+        "coordinates": [
+          47.0757228,
+          15.4535988
+        ],
+        "source": "https://www.openstreetmap.org/node/4693228100",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "r33",
+      "name": "KHG · Lange Gasse",
+      "address": "Lange Gasse 2, 8010 Graz, Austria",
+      "zone": "8010",
+      "source": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/preise/article/14199.html",
+      "apply": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "policy": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Equipamiento e instalaciones comunes",
+      "fees": null,
+      "deposit": "600 €",
+      "conditions": "Mandato SEPA. Cargos de 300–600 € si no se ocupa la habitación contratada.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Lange+Gasse+2%2C+8010+Graz%2C+Austria&destination=Universit%C3%A4tsplatz+3%2C+8010+Graz%2C+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "33-0",
+          "label": "Einzelzimmer",
+          "monthly": 434,
+          "max": 459,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        },
+        {
+          "id": "33-1",
+          "label": "Garçonnière",
+          "monthly": 578,
+          "max": null,
+          "type": "estudio",
+          "configuration": "Unidad de uso exclusivo.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": null
+    },
+    {
+      "id": "r34",
+      "name": "KHG · Am Rehgrund",
+      "address": "Am Rehgrund 2, 8043 Graz, Austria",
+      "zone": "8043",
+      "source": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/preise/article/14199.html",
+      "apply": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "policy": "https://www.khg-graz.at/einrichtung/139/studierendenhaeuserreside/heime/quartierleech/article/14200.html",
+      "period": "Desde 01/09/2026",
+      "checked": "2026-11-30",
+      "availability": "pendiente",
+      "included": "Equipamiento e instalaciones comunes",
+      "fees": null,
+      "deposit": "600 €",
+      "conditions": "Mandato SEPA. Cargos de 300–600 € si no se ocupa la habitación contratada.",
+      "duration": "consulta",
+      "route": {
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Am+Rehgrund+2%2C+8043+Graz%2C+Austria&destination=Universit%C3%A4tsplatz+3%2C+8010+Graz%2C+Austria&travelmode=walking",
+        "meters": null,
+        "minutes": null,
+        "service": "Google Maps",
+        "checked": "2026-11-30"
+      },
+      "offers": [
+        {
+          "id": "34-0",
+          "label": "Einzelzimmer",
+          "monthly": 434,
+          "max": 447,
+          "type": "individual",
+          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "from": false,
+          "total": null
+        }
+      ],
+      "location": null
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Schönbrunnheim",
+      "reason": "Cerrado por reformas durante la estancia. Reapertura anunciada para el 15 de septiembre de 2027.",
+      "source": "https://www.akademikerhilfe.at/en/haus-untere-schonbrunngasse-7-11"
+    },
+    {
+      "name": "Bildungszentrum Geidorf",
+      "reason": "Alojamiento dirigido a estudiantes mujeres. Tarifa pendiente de confirmación.",
+      "source": "https://www.bildungszentrum-geidorf.at/"
+    }
+  ],
+  "campusLocation": {
+    "coordinates": [
+      47.077675,
+      15.4497233
+    ],
+    "source": "https://www.openstreetmap.org/node/1437286824",
+    "checked": "2026-11-30"
+  }
+}
