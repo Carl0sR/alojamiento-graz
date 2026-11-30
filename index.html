@@ -45,6 +45,7 @@
           <button type="reset" class="quiet">Restablecer</button>
         </div>
         <div class="presets" role="group" aria-label="Filtros rápidos">
+          <button type="button" class="preference-launch" id="open-preferences" aria-haspopup="dialog">Asistente de preferencias</button>
           <button type="button" data-filter="type" data-value="individual" aria-pressed="false">Habitación individual</button>
           <button type="button" data-filter="time" data-value="15" aria-pressed="false">Hasta 15 min a pie</button>
           <button type="button" data-filter="duration" data-value="flexible" aria-pressed="false">Estancia flexible o Erasmus</button>
@@ -66,17 +67,17 @@
       </form>
       <div class="result-bar">
         <div id="result-count" tabindex="-1" role="status" aria-live="polite"></div>
-        <label class="sort">Orden <select id="sort"><option value="distance">Distancia a pie</option><option value="time">Tiempo a pie</option><option value="price">Precio publicado</option><option value="name">Residencia</option></select></label>
+        <label class="sort">Orden <select id="sort"><option value="distance">Distancia a pie</option><option value="time">Tiempo a pie</option><option value="price">Precio publicado</option><option value="name">Residencia</option><option value="affinity" disabled>Afinidad</option></select></label>
       </div>
       <div id="active" class="active" aria-label="Filtros activos"></div>
-      <p id="walk-note" class="callout">Las rutas medidas indican distancia y tiempo de Valhalla. Los trayectos pendientes se pueden consultar por dirección y quedan al final. El filtro de precio usa el importe inferior de los rangos y de las tarifas «desde».</p>
+      <p id="walk-note" class="callout">Las rutas medidas indican distancia y tiempo de Valhalla. Los trayectos pendientes se pueden consultar por dirección y quedan al final. El filtro directo de precio usa el importe inferior publicado. El asistente marca un presupuesto sin verificar cuando la tarifa es orientativa o el rango supera el límite.</p>
       <div class="workspace">
         <div class="results">
           <table id="table">
             <caption class="sr-only">Opciones de alojamiento y datos de reserva</caption>
             <thead><tr><th scope="col">Residencia y habitación</th><th scope="col">Renta mensual</th><th scope="col">A pie</th><th scope="col">Plaza feb.–jul.</th><th scope="col"><span class="sr-only">Acciones</span></th></tr></thead>
           </table>
-          <div id="empty" class="empty" hidden><h3>No hay coincidencias</h3><p>Quita un filtro o amplía el límite. Los filtros numéricos excluyen los valores pendientes.</p><button type="reset" form="filters">Restablecer filtros</button></div>
+          <div id="empty" class="empty" hidden><h3>No hay coincidencias</h3><p>Quita un filtro, amplía el límite o revisa los requisitos del asistente.</p><button type="reset" form="filters">Restablecer filtros</button></div>
         </div>
         <aside class="map" aria-labelledby="map-title">
           <div class="map-head"><h3 id="map-title">Mapa de ubicaciones</h3><label>Ver en el mapa<select id="map-select"></select></label></div>
@@ -131,6 +132,20 @@
       <div id="excluded"></div>
     </section>
 </main>
+<dialog id="preference-panel" aria-labelledby="preference-title">
+  <form>
+    <div class="preference-header">
+      <div><p id="preference-progress" class="secondary"></p><h2 id="preference-title" tabindex="-1"></h2></div>
+      <button type="button" data-step-close>Cerrar</button>
+    </div>
+    <div id="preference-step"></div>
+    <div class="preference-footer">
+      <button type="button" data-step-back>Atrás</button>
+      <button type="button" data-step-skip>Saltar</button>
+      <button type="submit" data-step-next>Siguiente</button>
+    </div>
+  </form>
+</dialog>
 <footer><div class="shell">Guía independiente para estudiantes de intercambio en Graz</div></footer>
 </body>
 </html>

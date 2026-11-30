@@ -12,3 +12,5 @@ La cabecera reúne título, estancia, campus y navegación en una barra. En móv
 La búsqueda y los campos principales preceden a los atajos en el orden de lectura y de teclado.
 
 En escritorio, el mapa ocupa el 46 % del área de comparación y sigue visible al recorrer las filas. Su altura se adapta a la ventana. Hasta 1100 px pasa sobre la tabla para dar ancho al plano y conservar legibles las columnas. La tabla reduce el relleno vertical y mantiene las acciones en una sola línea.
+
+El asistente se abre como panel lateral con un paso a la vez. A pantalla estrecha ocupa todo el ancho, con el contenido desplazable y las acciones accesibles al final. Al aplicar, el resumen de cada criterio queda disponible junto a los filtros y las razones de afinidad aparecen en la fila de cada opción.

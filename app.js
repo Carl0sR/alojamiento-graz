@@ -1,3 +1,5 @@
+import { createPreferences } from './preferences.js';
+
 const $ = selector => document.querySelector(selector);
 const form = $('#filters');
 const table = $('#table');
@@ -18,6 +20,7 @@ const priceText = offer => offer.monthly == null ? 'Pendiente' : (offer.from ? '
   (offer.max ? offer.monthly + '–' + euros.format(offer.max) : euros.format(offer.monthly));
 const checkpoint = value => date.format(new Date(value + 'T00:00:00Z'));
 let data;
+let preferences;
 let items;
 let map;
 let markerLayer;
@@ -39,8 +42,8 @@ function passes({ residence, offer }) {
   const period = val('period');
   const text = normalize(residence.name + ' ' + residence.address);
   return normalize(val('query')).split(/\s+/).every(word => text.includes(word)) &&
-    (!val('zone') || residence.zone === val('zone')) &&
-    (!val('type') || offer.type === val('type')) &&
+    (preferences.rule('zone') || (!val('zone') || residence.zone === val('zone'))) &&
+    (preferences.rule('type') || (!val('type') || offer.type === val('type'))) &&
     (!val('availability') || residence.availability === val('availability')) &&
     (!val('duration') || residence.duration === val('duration')) &&
     (!services || included.includes(services) || (services === 'suministros' && included.includes('agua') && /luz|electricidad/.test(included))) &&
@@ -48,11 +51,16 @@ function passes({ residence, offer }) {
       (booking === 'no-fee' && residence.fees === 'Sin cuota al firmar') ||
       (booking === 'fees-known' && residence.fees != null)) &&
     (!period || (period === 'target') === inPeriod(residence.period)) &&
-    numPass(val('price'), offer.monthly) && numPass(val('distance'), route.meters, 1000) && numPass(val('time'), route.minutes);
+    (preferences.rule('price') || numPass(val('price'), offer.monthly)) && numPass(val('distance'), route.meters, 1000) && (preferences.rule('time') || numPass(val('time'), route.minutes));
 }
 
 function compare(a, b) {
   const key = $('#sort').value;
+  if (key === 'affinity') {
+    const difference = Number(Boolean(a.affinity.pendingRequired.length)) - Number(Boolean(b.affinity.pendingRequired.length)) ||
+      b.affinity.score - a.affinity.score;
+    if (difference) return difference;
+  }
   const metric = {
     distance: item => item.residence.route.meters,
     time: item => item.residence.route.minutes,
@@ -66,10 +74,22 @@ function compare(a, b) {
   return collator.compare(a.residence.name, b.residence.name) || collator.compare(a.offer.label, b.offer.label);
 }
 
+function affinitySummary(result) {
+  if (!preferences.active()) return '';
+  const lines = [];
+  if (result.total) lines.push('Afinidad ' + result.score + '/' + result.total);
+  if (result.matched.length) lines.push('Cumple ' + result.matched.join(', '));
+  if (!result.score && !result.matched.length && !result.pendingRequired.length) lines.push('Sin criterios confirmados a favor');
+  if (result.pendingPreferred.length) lines.push('Preferencias sin verificar: ' + result.pendingPreferred.join(', '));
+  const pending = result.pendingRequired.length ? '<span class="status">Requisitos pendientes de verificación</span>' +
+    '<p class="secondary">' + safe(result.pendingRequired.join(', ')) + '</p>' : '';
+  return '<div class="affinity">' + pending + '<p class="secondary">' + safe(lines.join(' · ')) + '</p></div>';
+}
+
 function renderTable() {
   const opened = new Set([...table.querySelectorAll('details[open]')].map(node => node.closest('tbody').id));
   for (const body of [...table.tBodies]) body.remove();
-  for (const { residence: r, offer: o } of displayed) {
+  for (const { residence: r, offer: o, affinity } of displayed) {
     const group = table.createTBody();
     group.id = 'offer-' + o.id;
     const walk = [
@@ -88,7 +108,7 @@ function renderTable() {
     const shortWalk = r.route.minutes != null && r.route.minutes <= 15;
     group.innerHTML = `
       <tr>
-        <th scope="rowgroup"><strong class="res-name">${safe(r.name)}</strong><p class="secondary">${safe(r.address)}</p><span class="room">${safe(o.label)}</span></th>
+        <th scope="rowgroup"><strong class="res-name">${safe(r.name)}</strong><p class="secondary">${safe(r.address)}</p><span class="room">${safe(o.label)}</span>${affinitySummary(affinity)}</th>
         <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span><p class="secondary">${safe(r.period)}</p></td>
         <td data-label="A pie"><p class="walk-value">${safe(walk || 'Pendiente')}</p>${shortWalk ? '<span class="status confirmed">≤15 min</span><br>' : ''}${link(r.route.url, 'Ver ruta ↗')}</td>
         <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>
@@ -110,7 +130,7 @@ function renderActive() {
     button.setAttribute('aria-pressed', String(val(button.dataset.filter) === button.dataset.value));
   }
   for (const control of form.querySelectorAll('input,select')) {
-    if (!control.value.trim()) continue;
+    if (!control.value.trim() || preferences.rule(control.name)) continue;
     const button = document.createElement('button');
     button.type = 'button';
     const label = control.labels[0].firstChild.textContent.trim();
@@ -119,10 +139,19 @@ function renderActive() {
     button.setAttribute('aria-label', 'Quitar filtro ' + label);
     button.addEventListener('click', () => {
       control.value = '';
+      preferences.sync(control.name);
       render();
       if (control.closest('details')) $('#more-filters').open = true;
       control.focus();
     });
+    $('#active').append(button);
+  }
+  for (const {key, text, mode} of preferences.descriptions()) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = text + ' · ' + mode;
+    button.setAttribute('aria-label', 'Editar criterio ' + text + ', ' + mode);
+    button.onclick = () => preferences.open(key);
     $('#active').append(button);
   }
 }
@@ -205,10 +234,16 @@ function renderSaved() {
 }
 
 function render() {
-  displayed = items.filter(passes).sort(compare);
+  const sort = $('#sort');
+  sort.querySelector('[value=affinity]').disabled = !preferences.active();
+  if (!preferences.active() && sort.value === 'affinity') sort.value = 'distance';
+  displayed = items.filter(passes).map(item => ({ ...item, affinity: preferences.evaluate(item) }))
+    .filter(item => !item.affinity.rejected).sort(compare);
   const count = new Set(displayed.map(({ residence }) => residence.id)).size;
+  const pendingCount = displayed.filter(({ affinity }) => affinity.pendingRequired.length > 0).length;
   $('#result-count').textContent = displayed.length + (displayed.length === 1 ? ' opción' : ' opciones') +
-    ' · ' + count + (count === 1 ? ' residencia' : ' residencias');
+    ' · ' + count + (count === 1 ? ' residencia' : ' residencias') +
+    (pendingCount ? ' · ' + pendingCount + (pendingCount === 1 ? ' opción por verificar' : ' opciones por verificar') : '');
   renderActive();
   renderTable();
   updateMap();
@@ -239,12 +274,26 @@ async function start() {
     const ids = new Set(items.map(({ offer }) => offer.id));
     saved = new Set([...saved].filter(id => ids.has(id)));
     for (const zone of [...new Set(data.residences.map(r => r.zone))].sort()) form.elements.zone.add(new Option(zone, zone));
-    form.addEventListener('input', render);
+    const affinityOption = $('#sort').querySelector('[value=affinity]');
+    const useAffinity = () => {
+      affinityOption.disabled = !preferences.active();
+      $('#sort').value = preferences.active() ? 'affinity' : 'distance';
+    };
+    preferences = createPreferences({ form, residences: data.residences, inPeriod, onApply() {
+      useAffinity();
+      render();
+    }});
+    useAffinity();
+    form.addEventListener('input', event => {
+      preferences.sync(event.target.name);
+      render();
+    });
     form.addEventListener('click', event => {
       const shortcut = event.target.closest('button[data-filter]');
       if (!shortcut) return;
       const control = form.elements[shortcut.dataset.filter];
       control.value = control.value === shortcut.dataset.value ? '' : shortcut.dataset.value;
+      preferences.sync(control.name);
       render();
     });
     form.addEventListener('submit', event => event.preventDefault());
@@ -252,6 +301,7 @@ async function start() {
       event.preventDefault();
       const fromEmpty = document.activeElement?.closest('#empty');
       for (const control of form.querySelectorAll('input,select')) control.value = '';
+      preferences.reset();
       $('#sort').value = 'distance';
       render();
       if (fromEmpty) form.elements.query.focus();

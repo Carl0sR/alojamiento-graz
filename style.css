@@ -174,3 +174,33 @@ footer {background:#e3ecea;color:#354f58;padding:.7rem 0;font-size:.83rem}
   .reference-list {columns:2}
   .jump-results {margin-left:0;padding:.28rem .3rem}
 }
+
+.presets .preference-launch {background:var(--accent);border-color:var(--accent);color:white;border-radius:6px}
+.presets .preference-launch:hover {background:#093e38}
+#preference-panel {
+  inset:0 0 0 auto;margin:0;width:min(100%,28rem);max-width:100%;height:100%;
+  max-height:100%;padding:0;border:0;border-left:1px solid var(--line);color:var(--ink);background:var(--white)
+}
+#preference-panel::backdrop {background:#122f3966}
+#preference-panel form {margin:0;border:0;border-radius:0;height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.preference-header,.preference-footer {display:flex;align-items:center;gap:.55rem;padding:.8rem 1rem}
+.preference-header {justify-content:space-between;border-bottom:1px solid var(--line)}
+.preference-header h2 {margin-top:.25rem}
+.preference-footer {justify-content:flex-end;border-top:1px solid var(--line);flex-wrap:wrap}
+.preference-footer button[type=submit] {background:var(--accent);color:white}
+.preference-footer button[type=submit]:hover {background:#093e38}
+#preference-step {overflow:auto;padding:1rem;display:grid;grid-auto-rows:max-content;align-content:start;gap:.85rem}
+#preference-step > p {color:var(--muted)}
+.preference-review {list-style:none;padding:0;margin:0}
+.preference-review li {display:flex;justify-content:space-between;align-items:start;gap:.65rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
+.preference-review li p {font-size:.87rem;color:var(--muted);overflow-wrap:anywhere}
+.preference-residences {border:1px solid var(--line);border-radius:8px;margin:0;padding:.3rem .6rem;min-height:4.15rem;max-height:40dvh;overflow:auto}
+.preference-residences label {display:flex;align-items:center;gap:.48rem;min-height:44px}
+.preference-residences input {width:1.15rem;min-height:1.15rem;flex:none}
+.affinity {margin-top:.32rem;font-size:.8rem;font-weight:450;overflow-wrap:anywhere}
+.affinity .status {white-space:normal}
+@media (max-width:515px) {
+  #preference-panel {width:100%;border:0}
+  .preference-header,.preference-footer {padding-inline:.7rem}
+  #preference-step {padding:.7rem}
+}
