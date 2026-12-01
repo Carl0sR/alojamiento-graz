@@ -116,20 +116,33 @@ function routeDetails(route) {
   return origin + ' · ' + route.service + ' · ' + checked;
 }
 
+function residenceHeading(residence) {
+  const {route, centerRoute} = residence;
+  const shortWalk = route.minutes != null && route.minutes <= 15;
+  return `<tr class="residence-heading"><th scope="rowgroup" colspan="3">
+    <div class="residence-overview">
+      <div class="residence-address"><h3 class="res-name">${safe(residence.name)}</h3><p class="secondary">${safe(residence.address)}</p><p class="secondary">Rentas mensuales · ${safe(residence.period)}</p></div>
+      <div class="residence-meta">
+        <div class="walk-group">${link(route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${safe(walkText(route) || 'Pendiente')}</p></div>
+        <div class="walk-group">${link(centerRoute.url, 'Centro ↗')}<p class="walk-value">${safe(walkText(centerRoute) || 'Pendiente')}</p></div>
+        <div class="residence-availability"><span class="secondary">Plaza feb.–jul.</span><span class="status ${residence.availability === 'confirmada' ? 'confirmed' : ''}">${availability[residence.availability]}</span></div>
+      </div>
+    </div>
+  </th></tr>`;
+}
+
 function renderTable() {
   const opened = new Set([...table.querySelectorAll('details[open]')].map(node =>
     node.closest('tr').dataset.offer + ':' + node.className));
   for (const body of [...table.tBodies]) body.remove();
   let group;
   for (const { residence: r, offer: o, affinity } of displayed) {
-    const first = group?.id !== 'residence-' + r.id;
-    if (first) {
+    if (group?.id !== 'residence-' + r.id) {
       group = table.createTBody();
       group.id = 'residence-' + r.id;
       group.className = 'residence-result';
+      group.insertAdjacentHTML('beforeend', residenceHeading(r));
     }
-    const walk = walkText(r.route);
-    const centerWalk = walkText(r.centerRoute);
     const fields = [
       ['Uso del alojamiento', o.configuration], ['Gastos incluidos', r.included],
       ['Cargos obligatorios publicados', r.fees], ['Fianza', r.deposit],
@@ -140,26 +153,18 @@ function renderTable() {
       ['Trayecto al centro', routeDetails(r.centerRoute)]
     ];
     const savedHere = saved.has(o.id);
-    const shortWalk = r.route.minutes != null && r.route.minutes <= 15;
     group.insertAdjacentHTML('beforeend', `
       <tr class="offer-row" id="offer-${safe(o.id)}" data-offer="${safe(o.id)}">
-        <th scope="row">${first ? '<strong class="res-name">' + safe(r.name) + '</strong><p class="secondary">' + safe(r.address) + '</p>' :
-          '<span class="sr-only">' + safe(r.name) + ' · </span>'}<span class="room">${safe(o.label)}</span>${affinitySummary(affinity, r.name, opened.has(o.id + ':affinity'))}</th>
-        <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span>${first ? '<p class="secondary">' + safe(r.period) + '</p>' : ''}</td>
-        ${first ? `<td data-label="A pie">
-          <div class="walk-group">${link(r.route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${safe(walk || 'Pendiente')}</p></div>
-          <div class="walk-group">${link(r.centerRoute.url, 'Centro ↗')}<p class="walk-value">${safe(centerWalk || 'Pendiente')}</p></div>
-        </td>
-        <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>` : ''}
-        <td class="actions${first ? '' : ' continuation-actions'}" ${first ? '' : 'colspan="3"'}>
-          ${first ? '' : '<span class="sr-only">Mismos trayectos y disponibilidad que la primera modalidad de la residencia.</span>'}
+        <th scope="row"><span class="room">${safe(o.label)}</span>${affinitySummary(affinity, r.name, opened.has(o.id + ':affinity'))}</th>
+        <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span></td>
+        <td class="actions">
           <div class="action-buttons">
           <button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}"><span class="action-icon bookmark" aria-hidden="true"></span><span class="action-label">${savedHere ? 'Guardada' : 'Guardar'}</span></button>
           <button type="button" data-map="${safe(r.id)}"><span class="action-icon map-icon" aria-hidden="true"></span>Ver mapa</button>
           <button type="button" data-photos="${safe(o.id)}" aria-haspopup="dialog"><span class="action-icon photo" aria-hidden="true"></span>Ver fotos</button>
         </div></td>
       </tr>
-      <tr class="offer-details" data-offer="${safe(o.id)}"><td class="detail-cell" colspan="5"><details class="details" ${opened.has(o.id + ':details') ? 'open' : ''}>
+      <tr class="offer-details" data-offer="${safe(o.id)}"><td class="detail-cell" colspan="3"><details class="details" ${opened.has(o.id + ':details') ? 'open' : ''}>
         <summary>Costes y condiciones <span class="sr-only">de ${safe(r.name)}</span></summary>
         <dl class="detail-grid">${fields.map(args => field(...args)).join('')}</dl>
         <div class="links">${link(r.apply, 'Reserva o contacto ↗')}${link(r.source, 'Fuente oficial ↗')}${r.policy ? link(r.policy, 'Condiciones o tarifas complementarias ↗') : ''}${r.summer ? link(r.summer, 'Plazas de verano ↗') : ''}${r.route.entrance ? link(r.route.entrance, 'Entrada registrada en OpenStreetMap ↗') : ''}</div>

@@ -71,3 +71,5 @@ La tarifa incluye mobiliario, calefacción, electricidad, agua caliente, interne
 El contrato ordinario de Neutorgasse va del 1 de septiembre al 30 de junio. Julio se tramita como [plaza de verano](https://www.home4students.at/sommerheimplatze/), con plaza y tarifa por confirmar. El catálogo no calcula un total cerrado para las dos sedes porque la limpieza se publica desde un mínimo y Neutorgasse requiere además confirmar julio.
 
 El listado muestra una sola agrupación por residencia. Cada modalidad conserva su precio, afinidad, condiciones, fotos y guardado. Para el orden elegido, la mejor modalidad visible determina la posición de la residencia. Si se filtra una modalidad, los trayectos y la disponibilidad se muestran junto a la primera modalidad restante.
+
+La cabecera de la residencia muestra sus datos compartidos. Cada modalidad tiene la misma distribución de precio, afinidad, condiciones y acciones.

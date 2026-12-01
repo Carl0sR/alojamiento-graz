@@ -26,3 +26,5 @@ La afinidad usa iconos Tabler de contorno para los tres niveles y para datos pen
 Guardar, Ver mapa y Ver fotos combinan texto con iconos Tabler. El marcador cambia a relleno en el estado Guardada. El visor lateral conserva contexto de residencia y modalidad, agrupa las fotos por procedencia y ocupa el ancho disponible en móvil. El foco vuelve a Ver fotos al cerrar.
 
 Las modalidades que pasan los filtros se agrupan bajo una sola cabecera por residencia. Dirección, trayectos y disponibilidad aparecen una vez. Cada modalidad conserva precio, puntuación y acciones. En escritorio se alinean las columnas y en móvil se ocultan las celdas compartidas de las modalidades siguientes.
+
+Una cabecera de color suave delimita cada residencia y reúne dirección, trayectos y disponibilidad. Todas las modalidades, incluida la primera, comparten el mismo patrón visual y la misma disposición de acciones. La cabecera distribuye los datos en varias líneas cuando falta ancho.
