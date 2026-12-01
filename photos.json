@@ -7,21 +7,41 @@
         "0-0": [
           {
             "url": "https://www.home4students.at/wp-content/uploads/2025/01/home4students_Leechgasse_Einzelzimmer_WG-1.jpg",
-            "label": "Habitación individual en piso compartido"
+            "label": "Individual en piso compartido · ejemplo oficial"
           },
           {
-            "url": "https://www.home4students.at/wp-content/uploads/2025/01/home4students_Leechgasse_Einzelzimmer_WG-2.jpg",
-            "label": "Habitación individual en piso compartido"
+            "url": "https://www.home4students.at/wp-content/uploads/2025/04/home4students-Leechgasse-EZ-2er-3er-WG-mit-u-ohne-Minikueche-4-scaled.jpg",
+            "label": "Individual en piso compartido · ejemplo oficial"
           }
         ],
         "0-1": [
           {
-            "url": "https://www.home4students.at/wp-content/uploads/2026/11/Einzelzimmer-mit-Minikueche-2.png",
-            "label": "Habitación individual con cocina propia"
+            "url": "https://www.home4students.at/wp-content/uploads/2026/11/Leechgasse-EZ-2.png",
+            "label": "Individual · ejemplo oficial"
           },
           {
-            "url": "https://www.home4students.at/wp-content/uploads/2025/03/Leechgasse_Graz_home4students_Einzelzimmer_mit_Kueche-scaled.jpg",
-            "label": "Habitación individual con cocina propia"
+            "url": "https://www.home4students.at/wp-content/uploads/2026/11/Einzelzimmer-mit-Minikueche-2.png",
+            "label": "Individual · ejemplo oficial"
+          }
+        ],
+        "0-2": [
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/01/home4students_Leechgasse_Eckzimmer_EZ_WG-1.jpg",
+            "label": "Individual en piso compartido · variante · ejemplo oficial"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2026/11/Leechgasse-Zimmer-mit-Hochebene-in-WG-1.png",
+            "label": "Individual en piso compartido · variante · ejemplo oficial"
+          }
+        ],
+        "0-3": [
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2019/02/home4students_Leechgasse_grosses_Einzelzimmer_kueche.jpg",
+            "label": "Individual grande · ejemplo oficial"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/03/Leechgasse_Graz_home4students_Einzelzimmer.jpg",
+            "label": "Individual grande · ejemplo oficial"
           }
         ]
       },
@@ -305,20 +325,28 @@
       "rooms": {
         "12-0": [
           {
-            "url": "https://www.home4students.at/wp-content/uploads/2025/04/h4s-NEUT-EZ-in-WG-3-scaled.jpg",
-            "label": "Habitación individual en piso compartido"
+            "url": "https://www.home4students.at/wp-content/uploads/2025/03/DWP_9657-scaled.jpg",
+            "label": "Individual en piso compartido · ejemplo oficial"
           },
           {
-            "url": "https://www.home4students.at/wp-content/uploads/2025/04/h4s-NEUT-EZ-in-WG-4-scaled.jpg",
-            "label": "Habitación individual en piso compartido"
-          },
-          {
-            "url": "https://www.home4students.at/wp-content/uploads/2025/04/h4s-NEUT-EZ-in-WG-1-scaled.jpg",
-            "label": "Habitación individual en piso compartido"
-          },
+            "url": "https://www.home4students.at/wp-content/uploads/2025/03/DWP_9744-scaled.jpg",
+            "label": "Individual en piso compartido · ejemplo oficial"
+          }
+        ],
+        "12-1": [
           {
             "url": "https://www.home4students.at/wp-content/uploads/2026/11/Einzelzimmer-in-WG.png",
-            "label": "Habitación individual en piso compartido"
+            "label": "Individual en piso compartido · variante · ejemplo oficial"
+          },
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2026/11/Neutorgasse-EZ-in-WG-mit-Bewohnerin.png",
+            "label": "Individual en piso compartido · variante · ejemplo oficial"
+          }
+        ],
+        "12-2": [
+          {
+            "url": "https://www.home4students.at/wp-content/uploads/2025/03/DWP_9496-scaled.jpg",
+            "label": "Individual grande · ejemplo oficial"
           }
         ]
       },

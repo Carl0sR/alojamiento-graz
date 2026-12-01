@@ -109,14 +109,25 @@ function walkText(route) {
   ].filter(Boolean).join(' · ');
 }
 
+function routeDetails(route) {
+  const checked = checkpoint(route.checked);
+  if (!walkText(route)) return 'Sin cifra verificable · ' + checked;
+  const origin = route.originKind === 'address' ? 'Desde la dirección: ' + route.originAddress : 'Desde una entrada identificada';
+  return origin + ' · ' + route.service + ' · ' + checked;
+}
+
 function renderTable() {
   const opened = new Set([...table.querySelectorAll('details[open]')].map(node =>
-    node.closest('tbody').id + ':' + node.className));
+    node.closest('tr').dataset.offer + ':' + node.className));
   for (const body of [...table.tBodies]) body.remove();
+  let group;
   for (const { residence: r, offer: o, affinity } of displayed) {
-    const group = table.createTBody();
-    group.id = 'offer-' + o.id;
-    group.className = 'residence-result';
+    const first = group?.id !== 'residence-' + r.id;
+    if (first) {
+      group = table.createTBody();
+      group.id = 'residence-' + r.id;
+      group.className = 'residence-result';
+    }
     const walk = walkText(r.route);
     const centerWalk = walkText(r.centerRoute);
     const fields = [
@@ -125,31 +136,34 @@ function renderTable() {
       ['Coste total de seis meses', o.total == null ? null : euros.format(o.total)],
       ['Vigencia de la tarifa', r.period], ['Fechas de contrato', duration[r.duration]],
       ['Condiciones de reserva', r.conditions], ['Consulta de la tarifa', checkpoint(r.checked)],
-      ['Trayecto al campus', walk ? r.route.service + ' · ' + checkpoint(r.route.checked) : 'Sin cifra verificable · ' + checkpoint(r.route.checked)],
-      ['Trayecto al centro', centerWalk ? r.centerRoute.service + ' · ' + checkpoint(r.centerRoute.checked) : 'Sin cifra verificable · ' + checkpoint(r.centerRoute.checked)]
+      ['Trayecto al campus', routeDetails(r.route)],
+      ['Trayecto al centro', routeDetails(r.centerRoute)]
     ];
     const savedHere = saved.has(o.id);
     const shortWalk = r.route.minutes != null && r.route.minutes <= 15;
-    group.innerHTML = `
-      <tr>
-        <th scope="rowgroup"><strong class="res-name">${safe(r.name)}</strong><p class="secondary">${safe(r.address)}</p><span class="room">${safe(o.label)}</span>${affinitySummary(affinity, r.name, opened.has(group.id + ':affinity'))}</th>
-        <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span><p class="secondary">${safe(r.period)}</p></td>
-        <td data-label="A pie">
+    group.insertAdjacentHTML('beforeend', `
+      <tr class="offer-row" id="offer-${safe(o.id)}" data-offer="${safe(o.id)}">
+        <th scope="row">${first ? '<strong class="res-name">' + safe(r.name) + '</strong><p class="secondary">' + safe(r.address) + '</p>' :
+          '<span class="sr-only">' + safe(r.name) + ' · </span>'}<span class="room">${safe(o.label)}</span>${affinitySummary(affinity, r.name, opened.has(o.id + ':affinity'))}</th>
+        <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span>${first ? '<p class="secondary">' + safe(r.period) + '</p>' : ''}</td>
+        ${first ? `<td data-label="A pie">
           <div class="walk-group">${link(r.route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${safe(walk || 'Pendiente')}</p></div>
           <div class="walk-group">${link(r.centerRoute.url, 'Centro ↗')}<p class="walk-value">${safe(centerWalk || 'Pendiente')}</p></div>
         </td>
-        <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>
-        <td class="actions"><div class="action-buttons">
+        <td data-label="Plaza feb.–jul."><span class="status ${r.availability === 'confirmada' ? 'confirmed' : ''}">${availability[r.availability]}</span></td>` : ''}
+        <td class="actions${first ? '' : ' continuation-actions'}" ${first ? '' : 'colspan="3"'}>
+          ${first ? '' : '<span class="sr-only">Mismos trayectos y disponibilidad que la primera modalidad de la residencia.</span>'}
+          <div class="action-buttons">
           <button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}"><span class="action-icon bookmark" aria-hidden="true"></span><span class="action-label">${savedHere ? 'Guardada' : 'Guardar'}</span></button>
           <button type="button" data-map="${safe(r.id)}"><span class="action-icon map-icon" aria-hidden="true"></span>Ver mapa</button>
           <button type="button" data-photos="${safe(o.id)}" aria-haspopup="dialog"><span class="action-icon photo" aria-hidden="true"></span>Ver fotos</button>
         </div></td>
       </tr>
-      <tr><td class="detail-cell" colspan="5"><details class="details" ${opened.has(group.id + ':details') ? 'open' : ''}>
+      <tr class="offer-details" data-offer="${safe(o.id)}"><td class="detail-cell" colspan="5"><details class="details" ${opened.has(o.id + ':details') ? 'open' : ''}>
         <summary>Costes y condiciones <span class="sr-only">de ${safe(r.name)}</span></summary>
         <dl class="detail-grid">${fields.map(args => field(...args)).join('')}</dl>
-        <div class="links">${link(r.apply, 'Reserva o contacto ↗')}${link(r.source, 'Fuente oficial ↗')}${r.policy ? link(r.policy, 'Condiciones o tarifas complementarias ↗') : ''}${r.route.entrance ? link(r.route.entrance, 'Entrada registrada en OpenStreetMap ↗') : ''}</div>
-      </details></td></tr>`;
+        <div class="links">${link(r.apply, 'Reserva o contacto ↗')}${link(r.source, 'Fuente oficial ↗')}${r.policy ? link(r.policy, 'Condiciones o tarifas complementarias ↗') : ''}${r.summer ? link(r.summer, 'Plazas de verano ↗') : ''}${r.route.entrance ? link(r.route.entrance, 'Entrada registrada en OpenStreetMap ↗') : ''}</div>
+      </details></td></tr>`);
   }
   table.hidden = displayed.length === 0;
   $('#empty').hidden = displayed.length > 0;
@@ -227,7 +241,8 @@ function showMap(refit = false) {
   $('#map-address').textContent = address;
   $('#open-map').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(address);
   $('#map-status').textContent = !map ? 'Mapa no disponible. Abre la dirección en Google Maps.' :
-    (location ? (residence && !selectedRoute?.shape ? 'Trayecto pendiente de medición.' : '') : 'Ubicación sin marcador comprobado. Consulta la dirección en Google Maps.');
+        (location ? (residence && !selectedRoute?.shape ? 'Trayecto pendiente de medición.' : selectedRoute?.originKind === 'address' ?
+      'Inicio de la ruta: ' + selectedRoute.originAddress + '.' : '') : 'Ubicación sin marcador comprobado. Consulta la dirección en Google Maps.');
   if (!map) return;
   const L = window.L;
   markerLayer.clearLayers();
@@ -289,7 +304,14 @@ function render() {
   if (!preferences.active() && sort.value === 'affinity') sort.value = 'distance';
   displayed = items.filter(passes).map(item => ({ ...item, affinity: preferences.evaluate(item) }))
     .filter(item => !item.affinity.rejected).sort(compare);
-  const count = new Set(displayed.map(({ residence }) => residence.id)).size;
+  const residences = new Map();
+  for (const item of displayed) {
+    const id = item.residence.id;
+    if (!residences.has(id)) residences.set(id, []);
+    residences.get(id).push(item);
+  }
+  displayed = [...residences.values()].flat();
+  const count = residences.size;
   const pendingCount = displayed.filter(({ affinity }) => affinity.pendingRequired.length > 0).length;
   $('#result-count').textContent = displayed.length + (displayed.length === 1 ? ' opción' : ' opciones') +
     ' · ' + count + (count === 1 ? ' residencia' : ' residencias') +

@@ -11,7 +11,7 @@ La orientación se abre junto al comparador y mantiene visibles los controles pr
 La cabecera reúne título, estancia, campus y navegación en una barra. En móvil puede distribuirlos en varias líneas y conserva áreas táctiles de 44 px. La fecha de consulta está en Fuentes y criterios.
 La búsqueda y los campos principales preceden a los atajos en el orden de lectura y de teclado.
 
-En escritorio, el mapa ocupa el 46 % del área de comparación y sigue visible al recorrer las filas. Su altura se adapta a la ventana. Hasta 1100 px pasa sobre la tabla para dar ancho al plano y conservar legibles las columnas. La tabla reduce el relleno vertical y mantiene las acciones en una sola línea.
+En escritorio, el mapa ocupa el 46 % del área de comparación y sigue visible al recorrer las filas. Su altura se adapta a la ventana. Hasta 1180 px pasa sobre la tabla para dar ancho al plano y conservar legibles las columnas. La tabla reduce el relleno vertical y mantiene las acciones en una sola línea.
 
 El asistente se abre como panel lateral con un paso a la vez. A pantalla estrecha ocupa todo el ancho, con el contenido desplazable y las acciones accesibles al final. Al aplicar, el resumen de cada criterio queda disponible junto a los filtros y las razones de afinidad aparecen en la fila de cada opción.
 
@@ -24,3 +24,5 @@ Cada opción conserva las columnas comparables, con un borde suave, separación 
 La afinidad usa iconos Tabler de contorno para los tres niveles y para datos pendientes. La leyenda y cada insignia incluyen texto visible, y las formas conservan contraste en el modo de colores forzados.
 
 Guardar, Ver mapa y Ver fotos combinan texto con iconos Tabler. El marcador cambia a relleno en el estado Guardada. El visor lateral conserva contexto de residencia y modalidad, agrupa las fotos por procedencia y ocupa el ancho disponible en móvil. El foco vuelve a Ver fotos al cerrar.
+
+Las modalidades que pasan los filtros se agrupan bajo una sola cabecera por residencia. Dirección, trayectos y disponibilidad aparecen una vez. Cada modalidad conserva precio, puntuación y acciones. En escritorio se alinean las columnas y en móvil se ocultan las celdas compartidas de las modalidades siguientes.

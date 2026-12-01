@@ -8,7 +8,7 @@ Desde la raíz del repositorio, ejecuta `python3 -m http.server 8765` y abre [la
 
 - **Operativo.** Búsqueda sin distinción de mayúsculas ni tildes, filtros combinables, contador de resultados, fichas desplegables, ordenación, mapa y selección guardada en el navegador. El estado sin resultados permite restablecer los filtros.
 - **Datos publicados.** El catálogo recoge residencias de la [guía de intercambio](https://orientation.uni-graz.at/de/planning-the-arrival/housing/) y del [directorio universitario](https://www.uni-graz.at/en/study/studying-at-the-university-of-graz/accommodation/), además de sedes adicionales publicadas por los operadores consultados. Cada ficha incluye la fuente, fecha, vigencia y acceso a reserva o contacto. La tabla distingue disponibilidad y duración contractual. Los filtros numéricos excluyen los valores pendientes. El límite de precio se aplica al mínimo indicado en rangos y precios «desde».
-- **Trayectos.** Las rutas con medida proceden de Valhalla en modo peatonal y enlazan con OpenStreetMap. Se consultaron desde una entrada identificada del inmueble hasta una entrada registrada del edificio principal. La ficha de datos conserva las referencias a ambos nodos, la consulta del motor, los segundos y la geometría. La interfaz muestra minutos redondeados y destaca rutas de hasta 15 minutos. Si la entrada es ambigua, la distancia y el tiempo quedan en `null` y el enlace abre una búsqueda de ruta por dirección. Los valores desconocidos se ordenan al final. Los marcadores de edificios a los que no se pudo asignar una entrada peatonal indican únicamente la ubicación. Si la ubicación también es ambigua, la opción sigue disponible en la tabla y en el selector por dirección.
+- **Trayectos.** Las rutas con medida proceden de Valhalla en modo peatonal y enlazan con OpenStreetMap. Se parte de una entrada identificada cuando se conoce. En los demás casos se mide desde el punto transitable asociado a la dirección en OpenStreetMap. Si una residencia ocupa varios portales, se identifica cuál se ha usado. La ficha y el visor indican el origen y ambos tipos de ruta cuentan igual en los filtros, el orden y la afinidad. Solo se conserva `null` si la dirección no se puede localizar o el motor no devuelve una ruta utilizable.
 - **Pendiente de confirmación.** Las plazas, fechas contractuales y coste final de los seis meses requieren oferta del operador. Se conserva `null` para el total cuando no puede acreditarse el importe completo. Las recomendaciones son candidatas para solicitar oferta. Los datos no se actualizan automáticamente y la web no tramita reservas.
 - **Demostrativo.** El sitio usa datos de la investigación y no incluye fichas de muestra.
 - **Alojamiento público.** [GitHub Pages](https://carl0sr.github.io/alojamiento-graz/) publica desde la raíz de la rama `main`.
@@ -17,7 +17,7 @@ El mapa usa Leaflet 1.9.4 y teselas de OpenStreetMap. La tabla, los filtros y la
 
 ## Mantener el catálogo
 
-Edita `data.json`. Usa un identificador estable para cada residencia y modalidad, conserva las referencias a las fuentes y actualiza la fecha de consulta. Si el operador confirma una plaza, registra las fechas exactas únicamente tras comprobar febrero y julio. Anota si el cargo es fijo, mensual o condicional. Separa la fianza reembolsable del coste y deja `null` ante un importe sin respaldo. Si incorporas una medición peatonal, registra el punto de entrada, el destino, el motor, la fecha, la distancia y la duración del servicio.
+Edita `data.json`. Usa un identificador estable para cada residencia y modalidad, conserva las referencias a las fuentes y actualiza la fecha de consulta. Si el operador confirma una plaza, registra las fechas exactas únicamente tras comprobar febrero y julio. Anota si el cargo es fijo, mensual o condicional. Separa la fianza reembolsable del coste y deja `null` ante un importe sin respaldo. Si incorporas una medición peatonal, registra el punto de partida, el destino, el motor, la fecha, la distancia y la duración del servicio. Para un origen por dirección, conserva el elemento de OpenStreetMap y el desplazamiento del inicio transitable respecto a la coordenada consultada.
 
 ## Publicación
 
@@ -43,7 +43,7 @@ Un requisito incompatible excluye la opción. Un requisito sin datos suficientes
 
 ## Campus y centro histórico
 
-La tabla y el mapa distinguen el trayecto al campus del trayecto a Hauptplatz, la plaza principal del casco histórico. La cercanía a cualquiera de los dos destinos se puede usar por separado como requisito o preferencia. El selector de destino del mapa alterna el trazado para la residencia elegida. Los trayectos medidos hacia Hauptplatz usan el entorno de la fuente del archiduque Johann como punto de llegada, con los mismos criterios de entrada y trazado peatonal que para el campus. Las opciones con medición pendiente conservan enlace por dirección y valores en `null`.
+La tabla y el mapa distinguen el trayecto al campus del trayecto a Hauptplatz, la plaza principal del casco histórico. La cercanía a cualquiera de los dos destinos se puede usar por separado como requisito o preferencia. El selector de destino del mapa alterna el trazado para la residencia elegida. Los trayectos medidos hacia Hauptplatz usan el entorno de la fuente del archiduque Johann como punto de llegada, con el mismo criterio de partida por entrada o dirección que para el campus. Las opciones con medición pendiente conservan enlace por dirección y valores en `null`.
 
 Al aplicar preferencias, el resumen común muestra sus pesos y permite volver a editarlos. Cada fila indica el nivel y los puntos obtenidos. La leyenda usa alta a partir del 75 %, media desde el 40 % hasta menos del 75 %, y baja por debajo del 40 %. Los datos pendientes se señalan por separado. Abre la puntuación de una fila para consultar las aportaciones y el estado de cada requisito.
 
@@ -56,3 +56,18 @@ Los iconos de afinidad y de su leyenda proceden del catálogo local Tabler Icons
 «Ver fotos» abre el visor lateral. Cuando una foto se puede asociar a la modalidad elegida, se muestra antes de la galería general. Cada grupo enlaza a su ficha oficial. Si solo se han verificado fotos generales, se indica en el visor. Si faltan imágenes verificadas, se ofrece el enlace oficial. Las flechas del teclado y los botones Anterior y Siguiente recorren la galería. Escape o Cerrar devuelven el foco al resultado y conservan la posición del listado.
 
 El archivo `photos.json` registra las URLs originales, sus fuentes y la fecha de consulta. Los grupos de modalidad se asignan por el identificador de la opción. Las imágenes se cargan desde el operador al abrir el visor. Los botones del listado usan cuatro SVG de Tabler servidos localmente, incluido el marcador relleno para las opciones guardadas.
+
+## Home4students en Graz · curso 2026/27
+
+El [tarifario oficial, edición de enero de 2026](https://www.home4students.at/wp-content/uploads/2026/03/Home4students-Prices-2026_2027-EN_einseitig.pdf), publica importes mensuales con IVA. Las fichas por sede identifican las modalidades dentro de cada rango.
+
+| Sede | Individuales (€/mes) | Doble (€/persona y mes) |
+| --- | --- | --- |
+| [Leechgasse 1](https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-leechgasse/) | En piso compartido 456; variante, algunas con cama elevada, 468–481; individual 498; individual grande 505 | Sin tarifa publicada |
+| [Neutorgasse 46](https://www.home4students.at/en/our-dormitories/dormitories-graz/dormitory-neutorgasse/) | En piso compartido 434 o 450; individual grande 475 | 303 en piso compartido; 314 en habitación doble |
+
+La tarifa incluye mobiliario, calefacción, electricidad, agua caliente, internet, conexión de TV, limpieza, soporte técnico y zonas comunes. La inscripción es gratuita. Se publican 100 € de gestión, limpieza final desde 55 € y una fianza de dos mensualidades. Las tarifas dobles de Neutorgasse son por plaza y se documentan aquí como referencia. El comparador mantiene su alcance de uso exclusivo.
+
+El contrato ordinario de Neutorgasse va del 1 de septiembre al 30 de junio. Julio se tramita como [plaza de verano](https://www.home4students.at/sommerheimplatze/), con plaza y tarifa por confirmar. El catálogo no calcula un total cerrado para las dos sedes porque la limpieza se publica desde un mínimo y Neutorgasse requiere además confirmar julio.
+
+El listado muestra una sola agrupación por residencia. Cada modalidad conserva su precio, afinidad, condiciones, fotos y guardado. Para el orden elegido, la mejor modalidad visible determina la posición de la residencia. Si se filtra una modalidad, los trayectos y la disponibilidad se muestran junto a la primera modalidad restante.
