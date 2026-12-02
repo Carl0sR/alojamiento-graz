@@ -109,6 +109,13 @@ function walkText(route) {
   ].filter(Boolean).join(' · ');
 }
 
+function walkSummary(route) {
+  const minutes = route.minutes == null ? '' : '<strong>' + safe(route.minutes) + ' min</strong>';
+  const meters = route.meters == null ? '' :
+    '<span class="walk-distance">' + new Intl.NumberFormat('es-ES').format(route.meters) + ' m</span>';
+  return [minutes, meters].filter(Boolean).join(' ') || '<span class="secondary">Pendiente</span>';
+}
+
 function routeDetails(route) {
   const checked = checkpoint(route.checked);
   if (!walkText(route)) return 'Sin cifra verificable · ' + checked;
@@ -123,9 +130,10 @@ function residenceHeading(residence) {
     <div class="residence-overview">
       <div class="residence-address"><h3 class="res-name">${safe(residence.name)}</h3><p class="secondary">${safe(residence.address)}</p><p class="secondary">Rentas mensuales · ${safe(residence.period)}</p></div>
       <div class="residence-meta">
-        <div class="walk-group">${link(route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${safe(walkText(route) || 'Pendiente')}</p></div>
-        <div class="walk-group">${link(centerRoute.url, 'Centro ↗')}<p class="walk-value">${safe(walkText(centerRoute) || 'Pendiente')}</p></div>
+        <div class="walk-group">${link(route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${walkSummary(route)}</p></div>
+        <div class="walk-group">${link(centerRoute.url, 'Centro ↗')}<p class="walk-value">${walkSummary(centerRoute)}</p></div>
         <div class="residence-availability"><span class="secondary">Plaza feb.–jul.</span><span class="status ${residence.availability === 'confirmada' ? 'confirmed' : ''}">${availability[residence.availability]}</span></div>
+        <button type="button" class="residence-map" data-map="${safe(residence.id)}"><span class="action-icon map-icon" aria-hidden="true"></span>Ver mapa<span class="sr-only"> de ${safe(residence.name)}</span></button>
       </div>
     </div>
   </th></tr>`;
@@ -160,7 +168,6 @@ function renderTable() {
         <td class="actions">
           <div class="action-buttons">
           <button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}"><span class="action-icon bookmark" aria-hidden="true"></span><span class="action-label">${savedHere ? 'Guardada' : 'Guardar'}</span></button>
-          <button type="button" data-map="${safe(r.id)}"><span class="action-icon map-icon" aria-hidden="true"></span>Ver mapa</button>
           <button type="button" data-photos="${safe(o.id)}" aria-haspopup="dialog"><span class="action-icon photo" aria-hidden="true"></span>Ver fotos</button>
         </div></td>
       </tr>
@@ -248,7 +255,7 @@ function showMap(refit = false) {
   $('#map-status').textContent = !map ? 'Mapa no disponible. Abre la dirección en Google Maps.' :
         (location ? (residence && !selectedRoute?.shape ? 'Trayecto pendiente de medición.' : selectedRoute?.originKind === 'address' ?
       'Inicio de la ruta: ' + selectedRoute.originAddress + '.' : '') : 'Ubicación sin marcador comprobado. Consulta la dirección en Google Maps.');
-  if (!map) return;
+  if (!map || !$('#map-panel').open) return;
   const L = window.L;
   markerLayer.clearLayers();
   walkLayer.clearLayers();
@@ -384,14 +391,31 @@ async function start() {
       if (fromEmpty) form.elements.query.focus();
     });
     $('#sort').addEventListener('change', render);
+    const mapPanel = $('#map-panel');
+    const compactMap = window.matchMedia('(max-width: 1180px)');
+    const results = $('#resultados');
+    function syncMapLayout() {
+      if (compactMap.matches) results.before(mapPanel);
+      else results.after(mapPanel);
+      mapPanel.open = !compactMap.matches;
+    }
+    compactMap.addEventListener('change', syncMapLayout);
+    mapPanel.addEventListener('toggle', () => {
+      if (!mapPanel.open) return;
+      if (!map) buildMap();
+      map?.invalidateSize({ animate: false, pan: false });
+      showMap(true);
+    });
     $('#map-select').addEventListener('change', () => showMap());
     $('#map-destination').addEventListener('change', () => showMap());
     document.addEventListener('click', event => {
       const button = event.target.closest('button');
       if (button?.dataset.map) {
         $('#map-select').value = button.dataset.map;
-        showMap();
+        if (mapPanel.open) showMap();
+        else mapPanel.open = true;
         $('#map-select').focus();
+        return;
       }
       if (button?.dataset.photos) {
         const {residence, offer} = items.find(item => item.offer.id === button.dataset.photos);
@@ -416,8 +440,13 @@ async function start() {
     renderSaved();
     $('#load-status').hidden = true;
     $('#explorer').hidden = false;
-    buildMap();
+    syncMapLayout();
+    if (mapPanel.open) buildMap();
     render();
+    if (location.hash === '#resultados') {
+      results.focus({ preventScroll: true });
+      results.scrollIntoView();
+    }
   } catch (error) {
     console.error(error);
     $('#load-status').textContent = 'No se pudo cargar el catálogo. Recarga la página para volver a intentarlo.';

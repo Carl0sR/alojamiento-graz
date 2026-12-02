@@ -33,7 +33,7 @@ La guía desplegable del comparador relaciona estancia, llegada, presupuesto, fi
 
 En móvil, la cabecera prioriza el periodo y la dirección del campus para acercar la búsqueda a la primera pantalla. La fecha de consulta del catálogo está en Fuentes y criterios.
 
-La vista de escritorio da más espacio al mapa y lo mantiene visible al recorrer la tabla. En pantallas estrechas, el mapa aparece encima de los resultados.
+La vista de escritorio mantiene el mapa visible junto al listado. En pantallas estrechas, queda plegado sobre las fichas y se abre con «Mapa de ubicaciones» o «Ver mapa» en la cabecera de una residencia. «Ir a los resultados» lleva directamente al listado. El aviso sobre el importe mínimo publicado sigue a la vista y «Cómo se comparan las opciones» amplía los criterios de comparación.
 
 ## Asistente de preferencias
 
