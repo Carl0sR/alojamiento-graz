@@ -3,7 +3,7 @@ import { createPreferences, includesService } from './preferences.js';
 
 const $ = selector => document.querySelector(selector);
 const form = $('#filters');
-const table = $('#table');
+const residenceList = $('#residence-list');
 const openGallery = createPhotoGallery($('#photo-gallery'));
 const collator = new Intl.Collator('es', { sensitivity: 'base' });
 const euros = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
@@ -27,7 +27,8 @@ let items;
 let map;
 let markerLayer;
 let walkLayer;
-let visibleResidences = [];
+let visibleResidences = new Map();
+let priceMarkers = [];
 let displayed = [];
 let saved = new Set();
 
@@ -126,9 +127,9 @@ function routeDetails(route) {
 function residenceHeading(residence) {
   const {route, centerRoute} = residence;
   const shortWalk = route.minutes != null && route.minutes <= 15;
-  return `<tr class="residence-heading"><th scope="rowgroup" colspan="3">
+  return `<header class="residence-heading">
     <div class="residence-overview">
-      <div class="residence-address"><h3 class="res-name">${safe(residence.name)}</h3><p class="secondary">${safe(residence.address)}</p><p class="secondary">Rentas mensuales · ${safe(residence.period)}</p></div>
+      <div class="residence-address"><h3 class="res-name" tabindex="-1" id="heading-${safe(residence.id)}">${safe(residence.name)}</h3><p class="secondary">${safe(residence.address)}</p><p class="secondary">Rentas mensuales · ${safe(residence.period)}</p></div>
       <div class="residence-meta">
         <div class="walk-group">${link(route.url, 'Campus ↗')}<p class="walk-value${shortWalk ? ' short-walk' : ''}">${walkSummary(route)}</p></div>
         <div class="walk-group">${link(centerRoute.url, 'Centro ↗')}<p class="walk-value">${walkSummary(centerRoute)}</p></div>
@@ -136,19 +137,21 @@ function residenceHeading(residence) {
         <button type="button" class="residence-map" data-map="${safe(residence.id)}"><span class="action-icon map-icon" aria-hidden="true"></span>Ver mapa<span class="sr-only"> de ${safe(residence.name)}</span></button>
       </div>
     </div>
-  </th></tr>`;
+  </header>`;
 }
 
-function renderTable() {
-  const opened = new Set([...table.querySelectorAll('details[open]')].map(node =>
-    node.closest('tr').dataset.offer + ':' + node.className));
-  for (const body of [...table.tBodies]) body.remove();
+function renderResidences() {
+  const opened = new Set([...residenceList.querySelectorAll('details[open]')].map(node =>
+    node.closest('[data-offer]').dataset.offer + ':' + node.className));
+  const cards = document.createDocumentFragment();
   let group;
   for (const { residence: r, offer: o, affinity } of displayed) {
     if (group?.id !== 'residence-' + r.id) {
-      group = table.createTBody();
+      group = document.createElement('article');
+      cards.append(group);
       group.id = 'residence-' + r.id;
       group.className = 'residence-result';
+      group.setAttribute('aria-labelledby', 'heading-' + r.id);
       group.insertAdjacentHTML('beforeend', residenceHeading(r));
     }
     const fields = [
@@ -162,22 +165,21 @@ function renderTable() {
     ];
     const savedHere = saved.has(o.id);
     group.insertAdjacentHTML('beforeend', `
-      <tr class="offer-row" id="offer-${safe(o.id)}" data-offer="${safe(o.id)}">
-        <th scope="row"><span class="room">${safe(o.label)}</span>${affinitySummary(affinity, r.name, opened.has(o.id + ':affinity'))}</th>
-        <td data-label="Renta mensual"><span class="money">${safe(priceText(o))}</span></td>
-        <td class="actions">
-          <div class="action-buttons">
-          <button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}"><span class="action-icon bookmark" aria-hidden="true"></span><span class="action-label">${savedHere ? 'Guardada' : 'Guardar'}</span></button>
-          <button type="button" data-photos="${safe(o.id)}" aria-haspopup="dialog"><span class="action-icon photo" aria-hidden="true"></span>Ver fotos</button>
-        </div></td>
-      </tr>
-      <tr class="offer-details" data-offer="${safe(o.id)}"><td class="detail-cell" colspan="3"><details class="details" ${opened.has(o.id + ':details') ? 'open' : ''}>
-        <summary>Costes y condiciones <span class="sr-only">de ${safe(r.name)}</span></summary>
+      <section class="offer-row" data-offer="${safe(o.id)}" aria-labelledby="offer-${safe(o.id)}">
+        <div class="offer-identity"><h4 class="room" id="offer-${safe(o.id)}">${safe(o.label)}</h4>${affinitySummary(affinity, r.name + ' · ' + o.label, opened.has(o.id + ':affinity'))}</div>
+        <p class="money"><span class="sr-only">Renta mensual </span>${safe(priceText(o))}</p>
+        <div class="action-buttons">
+          <button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}"><span class="action-icon bookmark" aria-hidden="true"></span><span class="action-label">${savedHere ? 'Guardada' : 'Guardar'}</span><span class="sr-only"> · ${safe(o.label)}</span></button>
+          <button type="button" data-photos="${safe(o.id)}" aria-haspopup="dialog"><span class="action-icon photo" aria-hidden="true"></span>Ver fotos<span class="sr-only"> · ${safe(o.label)}</span></button>
+        </div>
+        <details class="details" ${opened.has(o.id + ':details') ? 'open' : ''}>
+        <summary>Costes y condiciones <span class="sr-only">· ${safe(o.label)}</span></summary>
         <dl class="detail-grid">${fields.map(args => field(...args)).join('')}</dl>
         <div class="links">${link(r.apply, 'Reserva o contacto ↗')}${link(r.source, 'Fuente oficial ↗')}${r.policy ? link(r.policy, 'Condiciones o tarifas complementarias ↗') : ''}${r.summer ? link(r.summer, 'Plazas de verano ↗') : ''}${r.route.entrance ? link(r.route.entrance, 'Entrada registrada en OpenStreetMap ↗') : ''}</div>
-      </details></td></tr>`);
+      </details></section>`);
   }
-  table.hidden = displayed.length === 0;
+  residenceList.replaceChildren(cards);
+  residenceList.hidden = displayed.length === 0;
   $('#empty').hidden = displayed.length > 0;
 }
 
@@ -238,13 +240,41 @@ function buildMap() {
     $('#map-status').textContent = 'Algunas calles del mapa no se pudieron cargar.';
   });
   markerLayer = L.layerGroup().addTo(map);
+  map.on('moveend resize', showPriceLabels);
   walkLayer = L.layerGroup().addTo(map);
+  const frame = $('#map-frame');
+  new ResizeObserver(() => {
+    if (!$('#map-panel').open) return;
+    const size = map.getSize();
+    if (size.x !== frame.clientWidth || size.y !== frame.clientHeight) showMap(true);
+  }).observe(frame);
+}
+
+function showPriceLabels() {
+  const size = map.getSize();
+  const reserved = [];
+  for (const { marker, label, selected } of priceMarkers) {
+    const { x, y } = map.latLngToContainerPoint(marker.getLatLng());
+    const halfWidth = label.offsetWidth / 2 + 4;
+    const left = x - halfWidth;
+    const right = x + halfWidth;
+    const top = y - label.offsetHeight - 10;
+    const bottom = y - 4;
+    const fits = left >= 0 && right <= size.x && top >= 0 && bottom <= size.y &&
+      !reserved.some(box => left < box.right && right > box.left && top < box.bottom && bottom > box.top);
+    const visible = selected || fits;
+    label.style.visibility = visible ? '' : 'hidden';
+    if (visible) reserved.push({ left, right, top, bottom });
+  }
 }
 
 function showMap(refit = false) {
   const id = $('#map-select').value;
   const residence = data.residences.find(record => record.id === id);
   const isCenter = id === 'center';
+  const cardLink = $('#map-card-link');
+  cardLink.hidden = !residence;
+  if (residence) cardLink.href = '#heading-' + residence.id;
   const address = residence?.address ?? (isCenter ? data.center : data.campus);
   const location = residence ? residence.location : (isCenter ? data.centerLocation : data.campusLocation);
   const toCenter = $('#map-destination').value === 'center';
@@ -256,48 +286,76 @@ function showMap(refit = false) {
         (location ? (residence && !selectedRoute?.shape ? 'Trayecto pendiente de medición.' : selectedRoute?.originKind === 'address' ?
       'Inicio de la ruta: ' + selectedRoute.originAddress + '.' : '') : 'Ubicación sin marcador comprobado. Consulta la dirección en Google Maps.');
   if (!map || !$('#map-panel').open) return;
+  map.invalidateSize({ animate: false, pan: false });
   const L = window.L;
   markerLayer.clearLayers();
+  priceMarkers = [];
+  $('#map-price-key').hidden = !visibleResidences.size;
   walkLayer.clearLayers();
   const points = [
     { id: 'campus', name: 'Universidad de Graz', location: data.campusLocation },
     { id: 'center', name: 'Centro · Hauptplatz', location: data.centerLocation },
-    ...visibleResidences.filter(item => item.location)
+    ...[...visibleResidences.values()].filter(item => item.location)
   ];
   for (const point of points) {
     const isCampus = point.id === 'campus';
     const isCenterPoint = point.id === 'center';
     const isSelected = point.id === id && !isCampus && !isCenterPoint;
-    const size = isSelected || isCampus || isCenterPoint ? 15 : 11;
-    const icon = L.divIcon({ className: 'map-dot' + (isCampus ? ' campus' : isCenterPoint ? ' center' : '') +
-      (isSelected ? ' selected' : ''), iconSize: [size, size] });
+    const isLandmark = isCampus || isCenterPoint;
+    const price = point.mapOffer;
+    const label = price ? (price.from || price.max > price.monthly ? 'Desde ' : '') + euros.format(price.monthly) : '';
+    const description = isLandmark ? point.name : point.name + ' · ' + (label ? label + ' al mes' : 'Precio pendiente');
+    const icon = L.divIcon({
+      className: 'map-pin' + (isCampus ? ' campus' : isCenterPoint ? ' center' : '') + (isSelected ? ' selected' : ''),
+      html: label ? '<span class="map-price" aria-hidden="true">' + safe(label) + '</span>' : '',
+      iconSize: [24, 24]
+    });
     const text = document.createElement('span');
-    text.textContent = point.name;
-    L.marker(point.location.coordinates, { icon, title: point.name, alt: point.name, zIndexOffset: isSelected ? 800 : 0 })
+    text.textContent = description;
+    const marker = L.marker(point.location.coordinates, { icon, title: description, zIndexOffset: isSelected ? 800 : 0 })
       .bindTooltip(text).on('click', () => {
         $('#map-select').value = point.id;
         showMap();
         $('#map-select').focus({ preventScroll: true });
       }).addTo(markerLayer);
+    const element = marker.getElement();
+    element.setAttribute('aria-label', description);
+    element.addEventListener('keydown', event => {
+      if (event.key === ' ') {
+        event.preventDefault();
+        event.stopPropagation();
+        marker.fire('click');
+      }
+    });
+    if (label) priceMarkers.push({ marker, label: element.querySelector('.map-price'), selected: isSelected });
   }
+  priceMarkers.sort((a, b) => Number(b.selected) - Number(a.selected));
   if (selectedRoute?.shape) {
     const route = L.polyline(selectedRoute.shape, { color: toCenter ? '#825522' : '#075e56', weight: 4 }).addTo(walkLayer);
-    map.fitBounds(route.getBounds(), { padding: [25, 25], maxZoom: 16, animate: false });
+    map.fitBounds(route.getBounds(), { padding: [46, 32], maxZoom: 16, animate: false });
   } else if ((residence || isCenter) && location) {
     map.setView(location.coordinates, 16, { animate: false });
   } else if (refit || id === 'campus') {
-    map.fitBounds(points.map(point => point.location.coordinates), { padding: [25, 25], maxZoom: 15, animate: false });
+    map.fitBounds(points.map(point => point.location.coordinates), { padding: [46, 32], maxZoom: 15, animate: false });
   }
+  showPriceLabels();
 }
 
 function updateMap() {
   const select = $('#map-select');
   const previous = select.value;
   select.replaceChildren(new Option('Universidad de Graz', 'campus'), new Option('Centro · Hauptplatz', 'center'));
-  const residences = new Map(displayed.map(({ residence }) => [residence.id, residence]));
-  visibleResidences = [...residences.values()];
-  for (const { id, name } of visibleResidences) select.add(new Option(name, id));
-  select.value = residences.has(previous) || previous === 'center' ? previous : 'campus';
+  visibleResidences = new Map();
+  for (const { residence, offer } of displayed) {
+    if (!visibleResidences.has(residence.id)) visibleResidences.set(residence.id, { ...residence, mapOffer: null });
+    const point = visibleResidences.get(residence.id);
+    const current = point.mapOffer;
+    const exact = !offer.from && !(offer.max > offer.monthly);
+    if (offer.monthly != null && (!current || offer.monthly < current.monthly ||
+      (offer.monthly === current.monthly && exact))) point.mapOffer = offer;
+  }
+  for (const { id, name } of visibleResidences.values()) select.add(new Option(name, id));
+  select.value = visibleResidences.has(previous) || previous === 'center' ? previous : 'campus';
   showMap(true);
 }
 
@@ -329,7 +387,7 @@ function render() {
     ' · ' + count + (count === 1 ? ' residencia' : ' residencias') +
     (pendingCount ? ' · ' + pendingCount + (pendingCount === 1 ? ' opción por verificar' : ' opciones por verificar') : '');
   renderActive();
-  renderTable();
+  renderResidences();
   updateMap();
 }
 
@@ -403,8 +461,14 @@ async function start() {
     mapPanel.addEventListener('toggle', () => {
       if (!mapPanel.open) return;
       if (!map) buildMap();
-      map?.invalidateSize({ animate: false, pan: false });
       showMap(true);
+    });
+    $('#map-card-link').addEventListener('click', event => {
+      const heading = document.getElementById('heading-' + $('#map-select').value);
+      if (!heading) return;
+      event.preventDefault();
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ block: 'start' });
     });
     $('#map-select').addEventListener('change', () => showMap());
     $('#map-destination').addEventListener('change', () => showMap());
@@ -427,7 +491,7 @@ async function start() {
       if (saved.has(id)) saved.delete(id);
       else saved.add(id);
       try { localStorage.setItem('graz-selection', JSON.stringify([...saved])); } catch {}
-      const row = table.querySelector('[data-save="' + id + '"]');
+      const row = residenceList.querySelector('[data-save="' + id + '"]');
       if (row) {
         row.querySelector('.action-label').textContent = saved.has(id) ? 'Guardada' : 'Guardar';
         row.setAttribute('aria-pressed', String(saved.has(id)));

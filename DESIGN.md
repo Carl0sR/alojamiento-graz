@@ -2,9 +2,9 @@
 
 La tarea principal es reducir una lista de residencias a opciones que el estudiante pueda consultar. El encabezado reúne destino, estancia y fecha de revisión. La búsqueda, el precio y el tipo de alojamiento se muestran primero. Los filtros menos frecuentes caben en un desplegable y cada filtro activo se puede quitar de forma individual.
 
-La superficie de trabajo usa blanco y verde muy claro. El encabezado azul petróleo delimita el contexto. El verde marca acciones y los estados pendientes llevan texto y fondo ámbar. Los importes se alinean visualmente con cifras tabulares. Cada opción tiene su propia ficha desplegable para mantener la tabla legible.
+La superficie de trabajo usa blanco y verde muy claro. El encabezado azul petróleo delimita el contexto. El verde marca acciones y los estados pendientes llevan texto y fondo ámbar. Los importes se alinean visualmente con cifras tabulares. Cada modalidad tiene su propio detalle desplegable.
 
-En móvil, la misma tabla se presenta como filas apiladas con etiquetas. El precio máximo y el tipo de habitación comparten línea. «Ir a los resultados» lleva el foco al listado. La referencia al importe mínimo publicado sigue visible y la metodología se consulta en «Cómo se comparan las opciones». Los campos de introducción de texto usan al menos 16 px en pantallas estrechas.
+En móvil, las fichas mantienen juntas las modalidades de la misma residencia. El precio máximo y el tipo de habitación comparten línea. «Ir a los resultados» lleva el foco al listado. La referencia al importe mínimo publicado sigue visible y la metodología se consulta en «Cómo se comparan las opciones». Los campos de introducción de texto usan al menos 16 px en pantallas estrechas.
 
 La orientación se abre junto al comparador y mantiene visibles los controles principales. Los tres filtros rápidos se pueden combinar o desactivar y comparten estado con los campos avanzados. La sección de fuentes usa desplegables para el directorio universitario y los recursos de alquiler.
 
@@ -19,12 +19,12 @@ Campus y centro aparecen juntos en la cabecera de cada residencia. Los minutos d
 
 En escritorio ancho, el listado, el mapa y el resumen de preferencias comparten una fila. En pantallas estrechas el resumen aparece antes del mapa y el listado. La fila presenta la puntuación en un control desplegable con texto y formas para distinguir niveles y datos pendientes.
 
-Cada opción conserva las columnas comparables, con un borde suave, separación corta y fondos alternos que agrupan la fila con sus condiciones. La afinidad usa una insignia con forma, nivel y puntuación, un aviso separado para datos pendientes y un desglose que se abre desde la propia insignia.
+Cada ficha reúne una cabecera verde suave y modalidades en blanco, separadas por líneas finas. Las rentas se alinean a la derecha y cada modalidad repite la posición de la afinidad y las acciones. La afinidad usa una insignia con forma, nivel y puntuación, un aviso separado para datos pendientes y un desglose que se abre desde la propia insignia.
 
 La afinidad usa iconos Tabler de contorno para los tres niveles y para datos pendientes. La leyenda y cada insignia incluyen texto visible, y las formas conservan contraste en el modo de colores forzados.
 
 Guardar y Ver fotos son acciones de cada modalidad. Ver mapa aparece una vez por residencia, junto a los trayectos. Las tres acciones combinan texto con iconos Tabler. El marcador cambia a relleno en el estado Guardada. El visor lateral conserva contexto de residencia y modalidad, agrupa las fotos por procedencia y ocupa el ancho disponible en móvil. El foco vuelve a Ver fotos al cerrar.
 
-Las modalidades que pasan los filtros se agrupan bajo una sola cabecera por residencia. Dirección, trayectos y disponibilidad aparecen una vez. Cada modalidad conserva precio, puntuación y acciones. En escritorio se alinean las columnas y en móvil se ocultan las celdas compartidas de las modalidades siguientes.
+La cabecera muestra la dirección, los trayectos, la disponibilidad y el acceso al mapa. En móvil, el precio permanece al lado de la modalidad y las dos acciones pasan a una fila táctil y sus controles alcanzan 44 px.
 
-Una cabecera de color suave delimita cada residencia y reúne dirección, trayectos y disponibilidad. Todas las modalidades, incluida la primera, comparten el mismo patrón visual y la misma disposición de acciones. La cabecera distribuye los datos en varias líneas cuando falta ancho.
+El mapa Leaflet conserva los trayectos y los dos destinos. Las etiquetas muestran la menor tarifa visible y se ocultan cuando se solapan. La etiqueta seleccionada tiene prioridad. Todos los marcadores conservan su nombre y su precio accesibles mediante teclado. El enlace «Ir a la ficha» mueve el foco al nombre de la residencia.

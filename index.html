@@ -94,10 +94,7 @@
           </div>
         </aside>
         <section class="results" id="resultados" tabindex="-1" aria-label="Resultados de alojamiento">
-          <table id="table">
-            <caption class="sr-only">Opciones de alojamiento y datos de reserva</caption>
-            <thead class="sr-only"><tr><th scope="col">Modalidad</th><th scope="col">Renta mensual</th><th scope="col">Acciones</th></tr></thead>
-          </table>
+          <div id="residence-list"></div>
           <div id="empty" class="empty" hidden><h3>No hay coincidencias</h3><p>Quita un filtro, amplía el límite o revisa los requisitos del asistente.</p><button type="reset" form="filters">Restablecer filtros</button></div>
         </section>
         <details class="map" id="map-panel" open>
@@ -106,8 +103,9 @@
             <label>Ver en el mapa<select id="map-select"></select></label>
             <label id="map-destination-field" hidden>Destino de la ruta<select id="map-destination"><option value="campus">Campus</option><option value="center">Centro · Hauptplatz</option></select></label>
           </div></div>
+          <p class="map-price-key secondary" id="map-price-key" hidden>Renta mensual mínima entre las opciones visibles. Acerca el mapa para ver más precios.</p>
           <div id="map-frame" role="region" aria-label="Mapa interactivo de las residencias, el campus y el centro"></div>
-          <div class="map-foot"><p id="map-address"></p><p id="map-status"></p><a id="open-map" target="_blank" rel="noopener">Abrir en Google Maps ↗</a></div>
+          <div class="map-foot"><p id="map-address"></p><p id="map-status"></p><div class="map-links"><a id="map-card-link" hidden>Ir a la ficha</a><a id="open-map" target="_blank" rel="noopener">Abrir en Google Maps ↗</a></div></div>
         </details>
       </div>
       </div>
