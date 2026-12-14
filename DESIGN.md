@@ -1,19 +1,19 @@
 # Diseño del comparador
 
-La tarea principal es reducir una lista de residencias a opciones que el estudiante pueda consultar. El encabezado reúne destino, estancia y fecha de revisión. La búsqueda, el precio y el tipo de alojamiento se muestran primero. Los filtros menos frecuentes caben en un desplegable y cada filtro activo se puede quitar de forma individual.
+La tarea principal es reducir una lista de residencias a opciones que el estudiante pueda consultar. La búsqueda y el precio máximo abren el comparador. El tipo de alojamiento también se muestra en esa primera fila en escritorio. Los filtros menos frecuentes caben en un desplegable y cada filtro activo se puede quitar de forma individual.
 
-La superficie de trabajo usa blanco y verde muy claro. El encabezado azul petróleo delimita el contexto. El verde marca acciones y los estados pendientes llevan texto y fondo ámbar. Los importes se alinean visualmente con cifras tabulares. Cada modalidad tiene su propio detalle desplegable.
+La superficie de trabajo usa blanco y verde muy claro. La cabecera verde bosque reúne título, estancia, campus y navegación con iconos Tabler acompañados de texto. El verde marca acciones y los estados pendientes llevan texto y fondo ámbar. Los importes se alinean visualmente con cifras tabulares. Cada modalidad tiene su propio detalle desplegable.
 
-En móvil, las fichas mantienen juntas las modalidades de la misma residencia. El precio máximo y el tipo de habitación comparten línea. «Ir a los resultados» lleva el foco al listado. La referencia al importe mínimo publicado sigue visible y la metodología se consulta en «Cómo se comparan las opciones». Los campos de introducción de texto usan al menos 16 px en pantallas estrechas.
+En móvil, las fichas mantienen juntas las modalidades de la misma residencia. La búsqueda y el precio máximo comparten línea. El tipo y los atajos se consultan en «Más filtros» en móvil y quedan visibles en escritorio. «Ir a los resultados» lleva el foco al listado. La referencia al importe mínimo publicado sigue visible y la metodología se consulta en «Cómo se comparan las opciones». Los campos de introducción de texto usan al menos 16 px en pantallas estrechas.
 
-La orientación se abre junto al comparador y mantiene visibles los controles principales. Los tres filtros rápidos se pueden combinar o desactivar y comparten estado con los campos avanzados. La sección de fuentes usa desplegables para el directorio universitario y los recursos de alquiler.
+La orientación se abre junto al comparador y mantiene visibles los controles principales. Los tres filtros rápidos se pueden combinar o desactivar y comparten estado con los campos avanzados. La guía se despliega junto al recuento y la metodología. La sección de fuentes usa desplegables para el directorio universitario y los recursos de alquiler.
 
 La cabecera reúne título, estancia, campus y navegación en una barra. En móvil puede distribuirlos en varias líneas y conserva áreas táctiles de 44 px. La fecha de consulta está en Fuentes y criterios.
 La búsqueda y los campos principales preceden a los atajos en el orden de lectura y de teclado.
 
 En escritorio, el mapa ocupa el 46 % del área de comparación y sigue visible al recorrer las filas. Su altura se adapta a la ventana. Hasta 1180 px queda plegado encima del listado y se abre desde «Mapa de ubicaciones» o desde la cabecera de una residencia. Así se llega antes a las opciones y el mapa puede usar todo el ancho cuando hace falta.
 
-El asistente se abre como panel lateral con un paso a la vez. A pantalla estrecha ocupa todo el ancho, con el contenido desplazable y las acciones accesibles al final. Al aplicar, el resumen de cada criterio queda disponible junto a los filtros y las razones de afinidad aparecen en la fila de cada opción.
+El asistente lateral presenta cuatro preguntas iniciales, una por paso. Los requisitos, pesos y criterios adicionales se consultan al revisar o editar las respuestas. A pantalla estrecha ocupa todo el ancho, con el contenido desplazable y las acciones accesibles al final. Al aplicar, el resumen de cada criterio queda disponible junto a los filtros y las razones de afinidad aparecen en la fila de cada opción.
 
 Campus y centro aparecen juntos en la cabecera de cada residencia. Los minutos destacan en cifras tabulares y los metros quedan como referencia secundaria. El visor identifica Hauptplatz y permite alternar ambos destinos al seleccionar una residencia. La densidad y el énfasis en las cifras comparables toman como referencia la [guía Data Dashboard](https://github.com/TrustOtc/awesome-mobile-design-md/blob/main/design-md/data-dashboard.md).
 

@@ -1,12 +1,17 @@
 const types = { individual: 'Habitación individual', estudio: 'Estudio o apartamento privado', twin: 'Twin de uso exclusivo' };
-const defaultSteps = [
-  { key: 'type', title: 'Tipo de habitación', help: 'Una habitación individual puede tener cocina o baño compartidos.' },
-  { key: 'price', title: 'Presupuesto mensual', help: 'Introduce el máximo para la renta mensual en euros. La fianza y los cargos se consultan en cada ficha.' },
-  { key: 'included', title: '¿Qué quieres que incluya la renta?', help: 'Elige el gasto o servicio que más te importa. Si el operador no indica si está incluido, lo verás como pendiente.' },
-  { key: 'time', title: '¿A cuánto del campus?', help: 'Indica cuántos minutos como máximo caminarías hasta Universitätsplatz 3.' },
-  { key: 'centerTime', title: '¿A cuánto del centro?', help: 'Indica cuántos minutos como máximo caminarías hasta Hauptplatz, la plaza principal del casco histórico.' },
-  { key: 'residences', title: 'Residencias que te interesan', help: 'Si ya tienes alguna residencia en mente, puedes marcarla aquí. Si es tu primera búsqueda en Graz, puedes saltar este paso.' }
+const coreSteps = [
+  { key: 'price', title: 'Presupuesto mensual', help: '¿Cuánto quieres pagar al mes de alquiler? Consulta la fianza y los cargos en cada ficha.' },
+  { key: 'type', title: 'Privacidad', help: 'Un dormitorio individual puede tener cocina o baño compartidos. Elige un estudio si buscas una unidad privada.' },
+  { key: 'time', title: 'A pie al campus', help: '¿Cuánto caminarías hasta Universitätsplatz 3, el campus de referencia?' },
+  { key: 'centerTime', title: 'A pie al centro', help: '¿Cuánto caminarías hasta Hauptplatz, la plaza principal del casco histórico?' }
 ];
+
+const extraSteps = [
+  { key: 'included', title: 'Gastos incluidos', help: 'Elige el gasto o servicio que más te importa. Si el operador no indica si está incluido, lo verás como pendiente.' },
+  { key: 'residences', title: 'Residencias concretas', help: 'Selecciona las residencias que te interesan.' }
+];
+
+const defaultSteps = [...coreSteps, ...extraSteps];
 
 const legacyZone = {key:'zone', title:'Zona postal guardada', help:'Este criterio viene de una consulta anterior. Puedes quitarlo o ajustarlo en Más filtros.'};
 
@@ -87,28 +92,38 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
     const step = steps[index];
     const heading = panel.querySelector('#preference-title');
     body.replaceChildren();
-    wizard.querySelector('[data-step-back]').hidden = index === 0;
+    wizard.querySelector('[data-step-back]').hidden = !step || (index === 0 && !editing);
     wizard.querySelector('[data-step-next]').textContent = step ? (editing ? 'Guardar respuesta' : 'Siguiente') : 'Aplicar al comparador';
-    wizard.querySelector('[data-step-skip]').hidden = !step;
-    panel.querySelector('#preference-progress').textContent = step ? 'Paso ' + (index + 1) + ' de ' + steps.length : 'Revisa tus respuestas';
+    const skip = wizard.querySelector('[data-step-skip]');
+    skip.hidden = !step;
+    skip.textContent = editing ? 'Quitar respuesta' : 'Saltar';
+    panel.querySelector('#preference-progress').textContent = !step ? 'Revisa tus respuestas' :
+      (editing ? 'Editar criterio' : 'Paso ' + (index + 1) + ' de ' + coreSteps.length);
     heading.textContent = step?.title ?? 'Tus criterios';
     if (!step) {
-      body.append(element('p', 'Los requisitos descartan las opciones incompatibles. Las preferencias ordenan las demás por afinidad.'));
-      const list = element('ul', '', {className: 'preference-review'});
-      for (const [position, {key, title}] of steps.entries()) {
-        const rule = draft[key];
-        const description = rule ? titleFor(key, rule.value) + ' · ' +
-          (rule.mode === 'required' ? 'Requisito' : 'Preferencia ' + rule.weight + '/3') : 'Sin respuesta';
-        const item = element('li');
-        const text = element('div');
-        text.append(element('strong', title), element('p', description));
-        const edit = element('button', 'Editar', {type:'button'});
-        edit.setAttribute('aria-label', 'Editar ' + title);
-        edit.onclick = () => { index = position; editing = true; show(); };
-        item.append(text, edit);
-        list.append(item);
-      }
-      body.append(list);
+      body.append(element('p', 'Puedes editar una respuesta para convertirla en requisito o ajustar su peso.'));
+      const listFor = entries => {
+        const list = element('ul', '', {className: 'preference-review'});
+        for (const entry of entries) {
+          const { key, title } = entry;
+          const rule = draft[key];
+          const description = rule ? titleFor(key, rule.value) + ' · ' +
+            (rule.mode === 'required' ? 'Requisito' : 'Preferencia ' + rule.weight + '/3') : 'Sin respuesta';
+          const item = element('li');
+          const text = element('div');
+          text.append(element('strong', title), element('p', description));
+          const edit = element('button', rule ? 'Editar' : 'Añadir', {type:'button'});
+          edit.setAttribute('aria-label', (rule ? 'Editar ' : 'Añadir ') + title);
+          edit.onclick = () => { index = steps.indexOf(entry); editing = true; show(); };
+          item.append(text, edit);
+          list.append(item);
+        }
+        return list;
+      };
+      const extras = steps.slice(coreSteps.length);
+      const optional = element('details', '', {className: 'preference-extras', open:extras.some(({key}) => draft[key])});
+      optional.append(element('summary', 'Otros criterios'), listFor(extras));
+      body.append(listFor(coreSteps), optional);
     } else {
       const {key} = step;
       const previous = draft[key];
@@ -140,16 +155,20 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
           body.append(selectField(key === 'included' ? 'Gasto o servicio' : step.title, 'answer', choices, previous?.value ?? ''));
         } else {
           const label = element('label', key === 'price' ? 'Máximo mensual (€)' : 'Máximo a pie (min)');
-          label.append(element('input', '', {name:'answer', type:'number', min:'0', step:'1', value:previous?.value ?? ''}));
+          label.append(element('input', '', {name:'answer', type:'number', min:'0', step:'1', inputMode:'numeric', placeholder:key === 'price' ? 'P. ej. 500' : 'P. ej. 20', value:previous?.value ?? ''}));
           body.append(label);
         }
       }
-      const mode = selectField('Cómo usar este criterio', 'mode', [['required','Requisito obligatorio'],['preferred','Preferencia']], previous?.mode ?? 'preferred');
-      const importance = selectField('Importancia', 'weight', [[1,'1 · Baja'],[2,'2 · Media'],[3,'3 · Alta']], previous?.weight ?? 2);
-      const syncWeight = () => { importance.hidden = mode.querySelector('select').value === 'required'; };
-      mode.addEventListener('change', syncWeight);
-      syncWeight();
-      body.append(mode, importance);
+      if (editing) {
+        const priority = element('details', '', {className: 'preference-priority'});
+        const mode = selectField('Cómo usar este criterio', 'mode', [['required','Requisito obligatorio'],['preferred','Preferencia']], previous?.mode ?? 'preferred');
+        const importance = selectField('Importancia', 'weight', [[1,'1 · Baja'],[2,'2 · Media'],[3,'3 · Alta']], previous?.weight ?? 2);
+        const syncWeight = () => { importance.hidden = mode.querySelector('select').value === 'required'; };
+        mode.addEventListener('change', syncWeight);
+        syncWeight();
+        priority.append(element('summary', 'Requisito e importancia'), mode, importance);
+        body.append(priority);
+      }
     }
     body.scrollTop = 0;
     heading.focus();
@@ -159,7 +178,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
     const {key} = steps[index];
     const values = new FormData(wizard);
     const value = key === 'residences' ? values.getAll('residence') : values.get('answer');
-    const rule = !skip && clean(key, { value, mode: values.get('mode'), weight: Number(values.get('weight')) });
+    const rule = !skip && clean(key, { value, mode: values.get('mode') ?? draft[key]?.mode ?? 'preferred', weight: Number(values.get('weight') ?? draft[key]?.weight ?? 2) });
     if (rule) draft[key] = rule;
     else delete draft[key];
   }
@@ -189,19 +208,21 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
     editing = false;
     show();
   };
-  wizard.querySelector('[data-step-skip]').onclick = () => {
-    saveStep(true);
-    index = editing ? steps.length : index + 1;
+  function nextStep() {
+    index = editing || index + 1 === coreSteps.length ? steps.length : index + 1;
     editing = false;
     show();
+  }
+
+  wizard.querySelector('[data-step-skip]').onclick = () => {
+    saveStep(true);
+    nextStep();
   };
   wizard.onsubmit = event => {
     event.preventDefault();
     if (steps[index]) {
       saveStep();
-      index = editing ? steps.length : index + 1;
-      editing = false;
-      show();
+      nextStep();
       return;
     }
     const hadZone = Boolean(current.zone);

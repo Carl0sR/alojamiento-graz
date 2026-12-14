@@ -14,45 +14,39 @@
 <a href="#comparador" class="skip">Saltar al comparador</a>
 <header class="masthead" id="inicio">
   <div class="shell mast-inner">
-    <h1>Alojamiento en Graz</h1>
+    <h1><span class="brand-icon ui-icon building-icon" aria-hidden="true"></span>Alojamiento en Graz</h1>
     <dl class="trip">
       <div><dt class="sr-only">Estancia</dt><dd>Febrero–julio de 2027</dd></div>
       <div><dt class="sr-only">Campus de referencia</dt><dd>Universitätsplatz 3, 8010 Graz</dd></div>
     </dl>
-    <nav aria-label="Secciones"><a href="#comparador">Comparador</a><a href="#seleccion">Mi selección <span id="saved-count">0</span></a><a href="#fuentes">Fuentes</a></nav>
+    <nav aria-label="Secciones"><a href="#comparador"><span class="ui-icon list-icon" aria-hidden="true"></span>Comparador</a><a href="#seleccion" class="selected-nav"><span class="ui-icon save-icon" aria-hidden="true"></span>Mi selección <span id="saved-count">0</span></a><a href="#fuentes"><span class="ui-icon book-icon" aria-hidden="true"></span>Fuentes</a></nav>
   </div>
 </header>
 <main class="shell content">
     <section id="comparador" aria-labelledby="compare-heading">
       <h2 id="compare-heading" class="sr-only">Comparador de residencias</h2>
-      <details class="guide" id="guia">
-        <summary>Cómo elegir residencia</summary>
-        <dl class="guide-grid">
-          <div><dt>Estancia y llegada</dt><dd>El mínimo suele ser un semestre. Consulta <strong>Duración contractual</strong> y confirma con el operador la entrada el 1 de febrero y la salida el 31 de julio de 2027. Si llegas antes, consulta <a href="https://www.graztourismus.at/en/accommodation-packages">hoteles y albergues de Graz</a>.</dd></div>
-          <div><dt>Presupuesto y fianza</dt><dd>Los 250 € al mes de la guía universitaria son una referencia general. El presupuesto para estas fechas depende de la modalidad y los servicios. Abre <strong>Costes y condiciones</strong> para ver los cargos publicados y la fianza, que suele ser de dos mensualidades y se devuelve según las condiciones del contrato.</dd></div>
-          <div><dt>Dormitorio y zonas comunes</dt><dd>Una habitación individual es de uso exclusivo. La cocina y el baño pueden compartirse, a menudo en unidades mixtas. Si quieres una unidad completa, filtra por <strong>Estudio o apartamento privado</strong> y comprueba la ficha.</dd></div>
-          <div><dt>Trayecto y solicitud</dt><dd>Compara el trayecto al campus con el trayecto a Hauptplatz, en el centro histórico. Cada operador fija sus fechas y trámite de solicitud. Abre <strong>Reserva o contacto</strong> para confirmar plazo, plaza y condiciones.</dd></div>
-        </dl>
-        <div class="guide-links"><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio</a><a href="https://www.oeadstudenthousing.at/en/accommodation/Graz/">Residencias OeAD en Graz</a></div>
-      </details>
       <p id="load-status" role="status">Cargando residencias…</p>
       <div id="explorer" hidden>
       <form id="filters">
         <div class="quick">
-          <label>Residencia o dirección <input type="search" name="query" placeholder="P. ej. Leechgasse"></label>
-          <label>Precio mensual máximo (€) <input name="price" type="number" min="0" step="1" placeholder="Sin límite"></label>
-          <label>Tipo de habitación <select name="type"><option value="">Todos</option><option value="individual">Habitación individual</option><option value="estudio">Estudio o apartamento privado</option><option value="twin">Twin de uso exclusivo</option></select></label>
-          <button type="reset" class="quiet">Restablecer</button>
+          <label class="residence-search">Residencia o dirección <span class="search-field"><span class="ui-icon search-icon" aria-hidden="true"></span><input type="search" name="query" placeholder="P. ej. Leechgasse"></span></label>
+          <label>Máx. mensual (€) <input name="price" type="number" min="0" step="1" placeholder="Sin límite"></label>
+          <label id="type-filter">Tipo de habitación <select name="type"><option value="">Todos</option><option value="individual">Habitación individual</option><option value="estudio">Estudio o apartamento privado</option><option value="twin">Twin de uso exclusivo</option></select></label>
         </div>
-        <div class="presets" role="group" aria-label="Filtros rápidos">
-          <button type="button" class="preference-launch" id="open-preferences" aria-haspopup="dialog">Asistente de preferencias</button>
-          <button type="button" data-filter="type" data-value="individual" aria-pressed="false">Habitación individual</button>
-          <button type="button" data-filter="time" data-value="15" aria-pressed="false">Hasta 15 min a pie</button>
-          <button type="button" data-filter="duration" data-value="flexible" aria-pressed="false">Estancia flexible o Erasmus</button>
-          <a class="jump-results" href="#resultados">Ir a los resultados</a>
+        <div class="filter-actions">
+          <button type="button" class="preference-launch" id="open-preferences" aria-haspopup="dialog" aria-label="Asistente de preferencias"><span class="ui-icon sparkle-icon" aria-hidden="true"></span><span>Asistente<span class="preference-launch-long"> de preferencias</span></span></button>
+          <div id="desktop-presets">
+            <div class="presets" role="group" aria-label="Filtros rápidos">
+              <button type="button" data-filter="type" data-value="individual" aria-pressed="false">Habitación individual</button>
+              <button type="button" data-filter="time" data-value="15" aria-pressed="false">Hasta 15 min al campus</button>
+              <button type="button" data-filter="duration" data-value="flexible" aria-pressed="false">Estancia flexible o Erasmus</button>
+            </div>
+          </div>
+          <button type="reset" class="quiet">Restablecer</button>
         </div>
         <details id="more-filters">
           <summary>Más filtros</summary>
+          <div id="mobile-presets"></div>
           <div class="advanced">
             <label>Zona postal <select name="zone"><option value="">Todas</option></select></label>
             <label>Distancia máxima al campus (km) <input name="distance" type="number" min="0" step="0.1" placeholder="Sin límite"></label>
@@ -73,9 +67,20 @@
       <div id="active" class="active" aria-label="Filtros activos"></div>
       <div class="comparison-notes">
         <p>El filtro de precio usa la renta mínima publicada.</p>
+        <a class="jump-results" href="#resultados">Ir a los resultados</a>
         <details>
           <summary>Cómo se comparan las opciones</summary>
           <p>Valhalla calcula los trayectos al campus y a Hauptplatz desde la entrada conocida o desde la dirección. La ficha indica el punto de partida. Cada residencia se ordena según su mejor modalidad para el criterio elegido. El asistente marca el presupuesto como pendiente de verificar si la tarifa es orientativa o el rango supera el límite.</p>
+        </details>
+        <details class="guide" id="guia">
+          <summary>Cómo elegir residencia</summary>
+          <dl class="guide-grid">
+            <div><dt>Estancia y llegada</dt><dd>El mínimo suele ser un semestre. Consulta <strong>Duración contractual</strong> y confirma con el operador la entrada el 1 de febrero y la salida el 31 de julio de 2027. Si llegas antes, consulta <a href="https://www.graztourismus.at/en/accommodation-packages">hoteles y albergues de Graz</a>.</dd></div>
+            <div><dt>Presupuesto y fianza</dt><dd>Los 250 € al mes de la guía universitaria son una referencia general. El presupuesto para estas fechas depende de la modalidad y los servicios. Abre <strong>Costes y condiciones</strong> para ver los cargos publicados y la fianza, que suele ser de dos mensualidades y se devuelve según las condiciones del contrato.</dd></div>
+            <div><dt>Dormitorio y zonas comunes</dt><dd>Una habitación individual es de uso exclusivo. La cocina y el baño pueden compartirse, a menudo en unidades mixtas. Si quieres una unidad completa, filtra por <strong>Estudio o apartamento privado</strong> y comprueba la ficha.</dd></div>
+            <div><dt>Trayecto y solicitud</dt><dd>Compara el trayecto al campus con el trayecto a Hauptplatz, en el centro histórico. Cada operador fija sus fechas y trámite de solicitud. Abre <strong>Reserva o contacto</strong> para confirmar plazo, plaza y condiciones.</dd></div>
+          </dl>
+          <div class="guide-links"><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio</a><a href="https://www.oeadstudenthousing.at/en/accommodation/Graz/">Residencias OeAD en Graz</a></div>
         </details>
       </div>
       <div class="workspace">

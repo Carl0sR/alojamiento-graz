@@ -449,6 +449,27 @@ async function start() {
       if (fromEmpty) form.elements.query.focus();
     });
     $('#sort').addEventListener('change', render);
+    const compactFilters = window.matchMedia('(max-width: 640px)');
+    const quickFields = form.querySelector('.quick');
+    const advancedFields = form.querySelector('.advanced');
+    const typeFilter = $('#type-filter');
+    const presets = form.querySelector('.presets');
+    function syncFiltersLayout() {
+      const focus = document.activeElement;
+      const movedFocus = typeFilter.contains(focus) || presets.contains(focus);
+      if (compactFilters.matches) {
+        if (movedFocus) $('#more-filters').open = true;
+        advancedFields.prepend(typeFilter);
+        $('#mobile-presets').append(presets);
+      } else {
+        quickFields.append(typeFilter);
+        $('#desktop-presets').append(presets);
+      }
+      if (movedFocus) focus.focus({ preventScroll: true });
+    }
+    compactFilters.addEventListener('change', syncFiltersLayout);
+    syncFiltersLayout();
+    $('.jump-results').addEventListener('click', () => $('#resultados').focus({ preventScroll: true }));
     const mapPanel = $('#map-panel');
     const compactMap = window.matchMedia('(max-width: 1180px)');
     const results = $('#resultados');
