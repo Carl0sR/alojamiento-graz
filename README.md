@@ -83,3 +83,5 @@ El pin muestra la renta mensual con el importe inferior más bajo entre las moda
 - `guia-erasmus/agenda/index.html` reúne actividades, reservas y Buddy Programme.
 
 Cuando el alojamiento esté confirmado, mueve el comparador a `alojamiento.html` en la raíz y convierte `index.html` en una entrada a `guia-erasmus/`. Actualiza los enlaces de alojamiento y el orden de la navegación en las tres vistas. Al mantener el comparador en la raíz del repositorio, sus rutas relativas de recursos y datos siguen funcionando. La agenda conserva su URL directa.
+
+En cada modalidad, el listado indica el uso del baño y la cocina. «Por confirmar» significa que la fuente consultada no permite atribuirlo con seguridad a esa modalidad. Las residencias pueden ofrecer dormitorios individuales en unidades compartidas y apartamentos completos de uso exclusivo dentro del mismo edificio.

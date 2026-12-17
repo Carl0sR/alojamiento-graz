@@ -166,7 +166,7 @@ function renderResidences() {
     const savedHere = saved.has(o.id);
     group.insertAdjacentHTML('beforeend', `
       <section class="offer-row" data-offer="${safe(o.id)}" aria-labelledby="offer-${safe(o.id)}">
-        <div class="offer-identity"><h4 class="room" id="offer-${safe(o.id)}">${safe(o.label)}</h4>${affinitySummary(affinity, r.name + ' · ' + o.label, opened.has(o.id + ':affinity'))}</div>
+        <div class="offer-identity"><h4 class="room" id="offer-${safe(o.id)}">${safe(o.label)}</h4><div class="space-summary"><span><span class="space-icon bath-icon" aria-hidden="true"></span>Baño ${safe(o.bathroom ?? 'por confirmar')}</span><span><span class="space-icon kitchen-icon" aria-hidden="true"></span>Cocina ${safe(o.kitchen ?? 'por confirmar')}</span></div>${affinitySummary(affinity, r.name + ' · ' + o.label, opened.has(o.id + ':affinity'))}</div>
         <p class="money"><span class="sr-only">Renta mensual </span>${safe(priceText(o))}</p>
         <div class="action-buttons">
           <button type="button" aria-pressed="${savedHere}" data-save="${safe(o.id)}"><span class="action-icon bookmark" aria-hidden="true"></span><span class="action-label">${savedHere ? 'Guardada' : 'Guardar'}</span><span class="sr-only"> · ${safe(o.label)}</span></button>
