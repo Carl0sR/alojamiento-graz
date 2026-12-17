@@ -38,3 +38,5 @@ Mientras se busca alojamiento, la página de entrada muestra el comparador. Su l
 Cada modalidad presenta baño y cocina en una línea compacta con iconos Tabler del catálogo local de DIKAIO y texto visible. Los datos sin confirmación se identifican en la propia ficha.
 
 Los filtros se abren desde una barra plegable. El listado y el mapa comparten una fila alineada en escritorio y pasan a una columna en pantallas estrechas.
+
+En escritorio el mapa recibe aproximadamente el 60 % del espacio de comparación. Su altura se adapta a la ventana para mostrar el visor y sus controles sin reducir el zoom del navegador.

@@ -392,3 +392,14 @@ button[aria-pressed=true] .action-icon.bookmark {--action-icon:url("vendor/table
 .workspace {align-items:start}
 .workspace > .results,.workspace > .map {min-width:0}
 @media (min-width:1181px) {.workspace {grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}}
+
+@media (min-width:1181px) {
+  .workspace {grid-template-columns:minmax(24rem, 40%) minmax(0, 1fr)}
+  .map-head,.map-foot {padding:.45rem .65rem}
+  .map-head label {margin-top:.25rem}
+  .map-price-key {margin-bottom:.3rem}
+  #map-frame {height:clamp(240px, 42vh, 500px)}
+}
+@media (min-width:1360px) {
+  .workspace.has-affinity {grid-template-columns:minmax(24rem, 38%) minmax(0,1fr) minmax(185px, 14%)}
+}
