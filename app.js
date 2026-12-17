@@ -200,7 +200,8 @@ function renderActive() {
       control.value = '';
       preferences.sync(control.name);
       render();
-      if (control.closest('details')) $('#more-filters').open = true;
+      if (control.closest('#more-filters')) $('#more-filters').open = true;
+      $('#filter-panel').open = true;
       control.focus();
     });
     $('#active').append(button);

@@ -29,6 +29,8 @@
       <h2 id="compare-heading" class="sr-only">Comparador de residencias</h2>
       <p id="load-status" role="status">Cargando residencias…</p>
       <div id="explorer" hidden>
+      <details class="filter-panel" id="filter-panel">
+        <summary>Filtros de búsqueda <span>Mostrar u ocultar criterios</span></summary>
       <form id="filters">
         <div class="quick">
           <label class="residence-search">Residencia o dirección <span class="search-field"><span class="ui-icon search-icon" aria-hidden="true"></span><input type="search" name="query" placeholder="P. ej. Leechgasse"></span></label>
@@ -62,6 +64,7 @@
           </div>
         </details>
       </form>
+      </details>
       <div class="result-bar">
         <div id="result-count" role="status" aria-live="polite"></div>
         <label class="sort">Orden <select id="sort"><option value="distance">Distancia al campus</option><option value="time">Tiempo al campus</option><option value="centerDistance">Distancia al centro</option><option value="centerTime">Tiempo al centro</option><option value="price">Precio publicado</option><option value="name">Residencia</option><option value="affinity" disabled>Afinidad</option></select></label>

@@ -36,3 +36,5 @@ Alojamiento, Guía práctica y Agenda son páginas independientes enlazadas medi
 Mientras se busca alojamiento, la página de entrada muestra el comparador. Su lista y su mapa usan el ancho disponible en escritorio. La guía usa dos columnas para consultas independientes y limita la longitud de los párrafos a 76 caracteres aproximados para mantener la lectura cómoda. La agenda distribuye los organizadores en columnas según el espacio. En móvil, los contenidos mantienen el orden de lectura y los enlaces principales tienen una altura mínima de 44 px. La [referencia móvil Data Dashboard](https://github.com/TrustOtc/awesome-mobile-design-md/blob/main/design-md/data-dashboard.md) orienta la densidad y el tamaño de los controles.
 
 Cada modalidad presenta baño y cocina en una línea compacta con iconos Tabler del catálogo local de DIKAIO y texto visible. Los datos sin confirmación se identifican en la propia ficha.
+
+Los filtros se abren desde una barra plegable. El listado y el mapa comparten una fila alineada en escritorio y pasan a una columna en pantallas estrechas.
