@@ -5,72 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Graz Erasmus · Guía de llegada y estancia</title>
 <meta name="description" content="Transporte, trámites, comida y actividades para un Erasmus en Graz, de febrero a julio de 2027.">
-<style>
-:root {color-scheme:light; font: 100%/1.55 system-ui,sans-serif; color:#18332f; background:#f6faf8}
-* {box-sizing:border-box}
-body {margin:0}
-.wrap {width:min(100% - 2rem, 68rem); margin-inline:auto}
-header {background:#0f3d34; color:#fff; padding:1rem 0}
-h1,h2,h3,p {margin:0 0 .55rem}
-h1 {font-size:clamp(1.6rem, 4vw, 2.45rem); line-height:1.13}
-h2 {font-size:1.45rem; line-height:1.25}
-h3 {font-size:1.08rem; line-height:1.35}
-header p {color:#daf2e6}
-a {color:#075e50; text-underline-offset:.2em}
-header a {color:#d4f7e5}
-a:focus-visible {outline:3px solid #916018; outline-offset:3px}
-header a:focus-visible {outline-color:#fff}
-nav {display:flex; flex-wrap:wrap; gap:.1rem 1rem}
-nav a,.back {display:inline-flex; align-items:center; min-height:44px}
-main {padding-block:1.1rem 2rem}
-section {padding-block:1rem; border-bottom:1px solid #c9ddd5}
-section:first-child {padding-top:0}
-section:last-child {border-bottom:0}
-p,li,dd {max-width:76ch}
-dl,ul {margin:.55rem 0}
-dt {font-weight:700}
-dd {margin:0 0 .65rem}
-li + li {margin-top:.45rem}
-.grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr)); gap:.65rem 1.5rem}
-.note {border-inline-start:3px solid #347261; padding:.45rem .7rem; background:#e9f4ef}
-.meta {color:#395a53; font-size:.9rem}
-.deadlines {background:#e8f4ee; border:1px solid #b5cfc4; border-radius:.6rem; padding:.75rem}
-.deadlines h3 span {display:block; color:#075e50; margin-top:.15rem; font-variant-numeric:tabular-nums}
-.deadlines a, #agenda a {display:inline-flex; align-items:center; min-height:44px}
-.choices dt {border-top:1px solid #c9ddd5; padding-top:.35rem}
-section, h3[id] {scroll-margin-top:.6rem}
-@media (max-width:35rem) {
-header {padding-block:.65rem}
-nav {gap:0 .9rem}
-.deadlines > div + div {border-top:1px solid #b5cfc4; padding-top:.65rem}
-}
-
-main {padding-block:.8rem 2rem}
-header {padding-block:.75rem}
-header p {margin-bottom:0}
-section {padding-block:.85rem}
-.deadlines {background:transparent; border:0; border-radius:0; padding:0; gap:.6rem}
-.deadlines article {background:white; border:1px solid #b5cfc4; border-radius:.65rem; padding:.7rem .8rem}
-.deadlines article + article {padding:.7rem .8rem}
-.deadline {font-weight:750; color:#075e50; margin-bottom:.2rem}
-.deadline span {font-weight:550; margin-inline-start:.55rem; font-variant-numeric:tabular-nums}
-a.button {background:#0f523f; color:white; border-radius:.4rem; padding:.35rem .65rem; text-decoration:none; font-weight:650}
-summary {cursor:pointer; color:#075e50; font-weight:650}
-.deadlines summary {padding-block:.45rem; min-height:44px}
-main nav {display:grid; grid-template-columns:repeat(auto-fit,minmax(6rem,1fr)); gap:.4rem; padding-block:.7rem}
-main nav a {justify-content:center; text-decoration:none; background:#e5f1eb; border-radius:.4rem; font-weight:700}
-.choices {display:grid; grid-template-columns:1fr; gap:.15rem}
-.choices dt {font-size:1.04rem; padding-top:.45rem}
-.choices dd {padding-bottom:.25rem}
-#agenda dl {display:grid; gap:.35rem}
-#agenda dt {padding-top:.4rem; border-top:1px solid #c9ddd5}
-#agenda a {font-weight:650; margin-right:.25rem}
-.secondary-topic > summary {min-height:44px; padding-block:.45rem; font-size:1.1rem}
-.topic-body {padding-top:.35rem}
-@media (min-width:50rem) {
-#billetes,.choices,#agenda dl {max-width:76ch}
-}
-</style>
+<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="../stay-nav.css">
 </head>
 <body>
 <header><div class="wrap">
@@ -78,8 +14,13 @@ main nav a {justify-content:center; text-decoration:none; background:#e5f1eb; bo
 <p>Febrero–julio de 2027 · Campus principal, Universitätsplatz 3</p>
 
 </div></header>
+<nav class="stay-nav" aria-label="Estancia en Graz"><div class="stay-nav-inner"><a href="../">Alojamiento</a><a href="../guia-erasmus/" aria-current="page">Guía práctica</a><a href="../guia-erasmus/agenda/">Agenda</a></div></nav>
 <main class="wrap">
-<section id="tramites" aria-labelledby="tramites-titulo">
+<nav class="topic-index" aria-label="Temas de la guía">
+<a href="#tramites">Trámites</a><a href="#billetes">Billetes</a><a href="#descuentos">Descuentos</a><a href="#comer">Comer</a><a href="#viajes">Viajes</a>
+</nav>
+<div class="guide-grid">
+<section class="wide" id="tramites" aria-labelledby="tramites-titulo">
 <h2 id="tramites-titulo">Trámites obligatorios al llegar</h2>
 <div class="grid deadlines">
 <article>
@@ -98,9 +39,7 @@ main nav a {justify-content:center; text-decoration:none; background:#e5f1eb; bo
 </article>
 </div>
 </section>
-<nav aria-label="Consultas rápidas">
-<a href="#billetes">Billetes</a><a href="#descuentos">Descuentos</a><a href="#agenda">Reservas</a><a href="#buddy">Buddy</a><a href="#comer">Comer</a><a href="#viajes">Viajes</a>
-</nav>
+
 <section id="billetes">
 <h2>Qué billete comprar</h2>
 <dl class="choices">
@@ -155,7 +94,7 @@ main nav a {justify-content:center; text-decoration:none; background:#e5f1eb; bo
 </dl>
 </div></details>
 </section>
-<section id="comer">
+<section class="wide" id="comer">
 <h2>Comer cerca del campus principal</h2>
 <p class="note"><strong>La antigua Mensa de Sonnenfelsplatz 1 ahora es Mensa Space.</strong> Uni Graz la presenta como zona de estudio con un espacio para comer comida traída de fuera. Para un menú caliente consulta el portal semanal del campus. <a href="https://www.uni-graz.at/de/campus/mensa-space/">Mensa Space</a> · <a href="https://menue.uni-graz.at/de/">Menús y precios de esta semana</a></p>
 <div class="grid">
@@ -173,23 +112,10 @@ main nav a {justify-content:center; text-decoration:none; background:#e5f1eb; bo
 </div>
 </div>
 </section>
-<section id="buddy">
-<h2>Buddy Programme de ESN Graz</h2>
-<p class="note"><strong>El formulario está cerrado para invierno 2026/27.</strong> ESN Graz aún no publica en esa página una fecha de apertura para verano de 2027.</p>
-<p>Un estudiante local voluntario acompaña a un pequeño grupo de estudiantes de intercambio. Puedes pedirle orientación para la llegada y para moverte por Graz. Cuando abra el formulario, usa el correo oficial de tu universidad. Si ESN aprueba tu solicitud, te enviará acceso a la galería para elegir entre los buddies disponibles. ESN recomienda solicitarlo antes de llegar y también permite participar después de la llegada cuando el programa esté abierto.</p>
-<p><a href="https://graz.esnaustria.org/buddy-programme/">Consultar la apertura y solicitar un buddy</a></p>
-</section>
-<section id="agenda">
-<h2>Dónde reservar actividades</h2>
-<dl>
-<dt>ESN Graz · Encuentros y excursiones</dt>
-<dd>Consulta fecha, punto de encuentro y precio de cada actividad. Reserva por el canal que indique el evento y comprueba la tarifa ESNcard antes de pagar. <a href="https://graz.esnaustria.org/events/">Ver calendario ESN</a> · <a href="https://graz.esnaustria.org/events/event-registration/">Reservar actividad ESN</a></dd>
-<dt>Universidad de Graz · Eventos y visitas</dt>
-<dd>Busca cine universitario, charlas y eventos de facultad en UNIGRAZonline. Para recorridos guiados, la página de los museos universitarios indica horarios y cuándo reservar. El Jardín Botánico publica sus visitas por separado. <a href="https://online.uni-graz.at/kfu_online/vag.veranstaltungen?corg=1">Agenda Uni Graz</a> · <a href="https://universitaetsmuseen.uni-graz.at/de/fuehrungs-und-workshop-programm/fuehrungen/">Visitas de los museos</a> · <a href="https://garten.uni-graz.at/de/veranstaltungen/">Agenda del Jardín Botánico</a></dd>
-<dt>USI Graz · Deporte</dt>
-<dd>Busca curso, horarios, plazas y precio en m:USI Graz. Crea tu cuenta y matricúlate en el periodo de inscripción. La oficina está en Universitätsplatz 3, planta baja. <a href="https://musi.uni-graz.at/">Cursos e inscripción en m:USI</a> · <a href="https://sportinstitut.uni-graz.at/de/anmeldung/">Calendario y condiciones</a></dd>
-</dl>
-</section>
+
+
+</div>
+<p id="agenda"><a href="agenda/">Consultar la agenda y reservar actividades</a></p>
 <p class="meta">Consulta del 17 de diciembre de 2026. Los precios indicados son publicados salvo los ejemplos de cálculo. Los platos se refieren a la semana consultada y cambian con el menú. Punto de partida <a href="https://graz.esnaustria.org/graz-survival-guide/">guía de ESN Graz</a>.</p>
 <p><a class="back" href="../">Volver al comparador de alojamiento</a></p>
 </main>

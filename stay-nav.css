@@ -1,0 +1,16 @@
+.stay-nav {background:#fff; border-bottom:1px solid #b5cfc4}
+.stay-nav-inner {display:flex; gap:.3rem; width:calc(100% - 2rem); margin-inline:auto}
+.stay-nav .stay-nav-inner a {
+  display:inline-flex; align-items:center; justify-content:center; min-height:44px;
+  padding:.25rem .65rem; color:#075e50; font-size:.9rem; font-weight:700;
+  text-decoration:none; border-bottom:3px solid transparent
+}
+.stay-nav a:hover,.stay-nav a[aria-current="page"] {background:#e5f1eb}
+.stay-nav .stay-nav-inner a[aria-current="page"] {border-bottom-color:#0f523f}
+.stay-nav a:focus-visible {outline-offset:-4px}
+@media (min-width:64rem) {
+  .stay-nav-inner {width:calc(100% - 3.5rem)}
+}
+@media (max-width:35rem) {
+  .stay-nav .stay-nav-inner a {flex:1; padding-inline:.2rem; text-align:center}
+}

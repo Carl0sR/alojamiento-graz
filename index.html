@@ -7,6 +7,7 @@
 <title>Alojamiento estudiantil en Graz</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="stay-nav.css">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script type="module" src="app.js"></script>
 </head>
@@ -22,9 +23,9 @@
     <nav aria-label="Secciones"><a href="#comparador"><span class="ui-icon list-icon" aria-hidden="true"></span>Comparador</a><a href="#seleccion" class="selected-nav"><span class="ui-icon save-icon" aria-hidden="true"></span>Mi selección <span id="saved-count">0</span></a><a href="#fuentes"><span class="ui-icon book-icon" aria-hidden="true"></span>Fuentes</a></nav>
   </div>
 </header>
+<nav class="stay-nav" aria-label="Estancia en Graz"><div class="stay-nav-inner"><a href="./" aria-current="page">Alojamiento</a><a href="guia-erasmus/">Guía práctica</a><a href="guia-erasmus/agenda/">Agenda</a></div></nav>
 <main class="shell content">
     <section id="comparador" aria-labelledby="compare-heading">
-      <p class="hint"><a href="guia-erasmus/"><strong>Guía Erasmus de llegada y estancia en Graz</strong></a></p>
       <h2 id="compare-heading" class="sr-only">Comparador de residencias</h2>
       <p id="load-status" role="status">Cargando residencias…</p>
       <div id="explorer" hidden>

@@ -75,3 +75,11 @@ El contrato ordinario de Neutorgasse va del 1 de septiembre al 30 de junio. Juli
 Cada residencia ocupa una ficha con su dirección, disponibilidad, trayectos y acceso al mapa. Cada modalidad tiene su propio precio, afinidad, condiciones, fotos y guardado. Para el orden elegido, la mejor modalidad visible determina la posición de la residencia.
 
 El pin muestra la renta mensual con el importe inferior más bajo entre las modalidades visibles. «Desde» identifica el mínimo de un rango o de una tarifa publicada desde un importe. Al filtrar, se actualizan los pines y los precios. Acerca el mapa para ver las etiquetas que se solapan. Selecciona un pin para consultar el trayecto y usa «Ir a la ficha» para volver a esa residencia.
+
+## Entrada y vistas de la estancia
+
+- `index.html` abre el comparador de alojamiento.
+- `guia-erasmus/index.html` reúne trámites, transporte, descuentos, comida y viajes.
+- `guia-erasmus/agenda/index.html` reúne actividades, reservas y Buddy Programme.
+
+Cuando el alojamiento esté confirmado, mueve el comparador a `alojamiento.html` en la raíz y convierte `index.html` en una entrada a `guia-erasmus/`. Actualiza los enlaces de alojamiento y el orden de la navegación en las tres vistas. Al mantener el comparador en la raíz del repositorio, sus rutas relativas de recursos y datos siguen funcionando. La agenda conserva su URL directa.

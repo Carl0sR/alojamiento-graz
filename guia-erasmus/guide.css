@@ -1,0 +1,70 @@
+:root {color-scheme:light; font: 100%/1.55 system-ui,sans-serif; color:#18332f; background:#f6faf8}
+* {box-sizing:border-box}
+body {margin:0}
+.wrap {width:calc(100% - 2rem); margin-inline:auto}
+header {background:#0f3d34; color:#fff; padding:1rem 0}
+h1,h2,h3,p {margin:0 0 .55rem}
+h1 {font-size:clamp(1.6rem, 4vw, 2.45rem); line-height:1.13}
+h2 {font-size:1.45rem; line-height:1.25}
+h3 {font-size:1.08rem; line-height:1.35}
+header p {color:#daf2e6}
+a {color:#075e50; text-underline-offset:.2em}
+header a {color:#d4f7e5}
+a:focus-visible {outline:3px solid #916018; outline-offset:3px}
+header a:focus-visible {outline-color:#fff}
+main {padding-block:1.1rem 2rem}
+section {padding-block:1rem; border-bottom:1px solid #c9ddd5}
+section:first-child {padding-top:0}
+section:last-child {border-bottom:0}
+p,li,dd {max-width:76ch}
+dl,ul {margin:.55rem 0}
+dt {font-weight:700}
+dd {margin:0 0 .65rem}
+li + li {margin-top:.45rem}
+.grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr)); gap:.65rem 1.5rem}
+.note {border-inline-start:3px solid #347261; padding:.45rem .7rem; background:#e9f4ef}
+.meta {color:#395a53; font-size:.9rem}
+.deadlines {background:#e8f4ee; border:1px solid #b5cfc4; border-radius:.6rem; padding:.75rem}
+.deadlines h3 span {display:block; color:#075e50; margin-top:.15rem; font-variant-numeric:tabular-nums}
+.deadlines a, #agenda a {display:inline-flex; align-items:center; min-height:44px}
+.choices dt {border-top:1px solid #c9ddd5; padding-top:.35rem}
+section, h3[id] {scroll-margin-top:.6rem}
+@media (max-width:35rem) {
+header {padding-block:.65rem}
+.deadlines > div + div {border-top:1px solid #b5cfc4; padding-top:.65rem}
+}
+
+main {padding-block:.8rem 2rem}
+header {padding-block:.75rem}
+header p {margin-bottom:0}
+section {padding-block:.85rem}
+.deadlines {background:transparent; border:0; border-radius:0; padding:0; gap:.6rem}
+.deadlines article {background:white; border:1px solid #b5cfc4; border-radius:.65rem; padding:.7rem .8rem}
+.deadlines article + article {padding:.7rem .8rem}
+.deadline {font-weight:750; color:#075e50; margin-bottom:.2rem}
+.deadline span {font-weight:550; margin-inline-start:.55rem; font-variant-numeric:tabular-nums}
+a.button {background:#0f523f; color:white; border-radius:.4rem; padding:.35rem .65rem; text-decoration:none; font-weight:650}
+summary {cursor:pointer; color:#075e50; font-weight:650}
+.deadlines summary {padding-block:.45rem; min-height:44px}
+.choices {display:grid; grid-template-columns:1fr; gap:.15rem}
+.choices dt {font-size:1.04rem; padding-top:.45rem}
+.choices dd {padding-bottom:.25rem}
+.secondary-topic > summary {min-height:44px; padding-block:.45rem; font-size:1.1rem}
+.topic-body {padding-top:.35rem}
+@media (min-width:50rem) {
+.choices {max-width:76ch}
+}
+
+.guide-grid {display:grid; grid-template-columns:minmax(0,1fr); gap:0 1.5rem}
+.guide-grid > section {min-width:0}
+.topic-index {display:flex; flex-wrap:wrap; gap:0 .9rem; border-bottom:1px solid #c9ddd5}
+.topic-index a {display:inline-flex; align-items:center; min-height:44px}
+.agenda-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr)); gap:1rem}
+.agenda-item {background:white; border:1px solid #b5cfc4; border-radius:.65rem; padding:.8rem}
+.agenda-item a {display:inline-flex; align-items:center; min-height:44px; margin-right:.6rem; font-weight:650}
+@media (min-width:64rem) {
+  .wrap {width:calc(100% - 3.5rem)}
+  .guide-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guide-grid > .wide {grid-column:1 / -1}
+  .deadlines {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
