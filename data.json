@@ -122,31 +122,31 @@
       "offers": [
         {
           "id": "1-0",
-          "label": "Single room A",
+          "label": "Dormitorio individual · A",
           "monthly": 630,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio privado en unidad compartida.",
+          "configuration": "Single Room (categoría A). Dormitorio de uso exclusivo, con baño compartido y cocina compartida.",
           "from": true,
           "total": null
         },
         {
           "id": "1-1",
-          "label": "Single room A+3",
+          "label": "Dormitorio individual · A+3",
           "monthly": 641,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio privado en unidad compartida.",
+          "configuration": "Single Room (categoría A+3). Dormitorio de uso exclusivo, con baño compartido y cocina compartida. La modalidad incluye balcón.",
           "from": true,
           "total": null
         },
         {
           "id": "1-2",
-          "label": "Category D",
+          "label": "Apartamento de uso exclusivo · D",
           "monthly": 756,
           "max": null,
           "type": "estudio",
-          "configuration": "Unidad de uso exclusivo.",
+          "configuration": "Single Apartment (categoría D). Apartamento de uso exclusivo para una persona, con baño privado y cocina privada.",
           "from": true,
           "total": null
         }
@@ -799,21 +799,21 @@
       "offers": [
         {
           "id": "10-0",
-          "label": "Single room A",
+          "label": "Dormitorio individual · A",
           "monthly": 515,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "configuration": "Single Room (categoría A). Dormitorio de uso exclusivo, con baño compartido y cocina compartida.",
           "from": true,
           "total": null
         },
         {
           "id": "10-1",
-          "label": "Category D",
+          "label": "Apartamento de uso exclusivo · D",
           "monthly": 662,
           "max": null,
           "type": "estudio",
-          "configuration": "Unidad de uso exclusivo.",
+          "configuration": "Single Apartment (categoría D). Apartamento de uso exclusivo para una persona, con baño privado y cocina privada.",
           "from": true,
           "total": null
         }
@@ -1116,11 +1116,11 @@
       "offers": [
         {
           "id": "14-0",
-          "label": "Single room A",
+          "label": "Dormitorio individual · A",
           "monthly": 520,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio privado en apartamento compartido.",
+          "configuration": "Single Room (categoría A). Dormitorio de uso exclusivo, con baño compartido y cocina compartida.",
           "from": true,
           "total": null
         }
@@ -1372,21 +1372,21 @@
       "offers": [
         {
           "id": "18-0",
-          "label": "Single room A",
+          "label": "Dormitorio individual · A",
           "monthly": 540,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio de uso exclusivo. Comprueba qué espacios se comparten.",
+          "configuration": "Single Room (categoría A). Dormitorio de uso exclusivo, con baño compartido y cocina compartida.",
           "from": true,
           "total": null
         },
         {
           "id": "18-1",
-          "label": "Category D",
+          "label": "Apartamento de uso exclusivo · D",
           "monthly": 683,
           "max": null,
           "type": "estudio",
-          "configuration": "Unidad de uso exclusivo.",
+          "configuration": "Single Apartment (categoría D). Apartamento de uso exclusivo para una persona, con baño privado y cocina privada.",
           "from": true,
           "total": null
         }
