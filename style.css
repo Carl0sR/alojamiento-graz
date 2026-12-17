@@ -382,24 +382,58 @@ button[aria-pressed=true] .action-icon.bookmark {--action-icon:url("vendor/table
 .bath-icon {--icon:url("vendor/tabler/bath.svg")}
 .kitchen-icon {--icon:url("vendor/tabler/tools-kitchen.svg")}
 
-.filter-panel {background:var(--white);border:1px solid var(--line);border-radius:8px}
-.filter-panel > summary {display:flex;align-items:center;gap:.65rem;min-height:44px;padding:.4rem .7rem;list-style:none}
-.filter-panel > summary::-webkit-details-marker {display:none}
-.filter-panel > summary::before {content:"▸";font-size:.9rem}
-.filter-panel[open] > summary::before {content:"▾"}
-.filter-panel > summary span {font-size:.78rem;color:var(--muted);font-weight:400}
-.filter-panel #filters {border:0;border-top:1px solid var(--line);border-radius:0;margin:0}
-.workspace {align-items:start}
-.workspace > .results,.workspace > .map {min-width:0}
-@media (min-width:1181px) {.workspace {grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}}
 
-@media (min-width:1181px) {
-  .workspace {grid-template-columns:minmax(24rem, 40%) minmax(0, 1fr)}
-  .map-head,.map-foot {padding:.45rem .65rem}
-  .map-head label {margin-top:.25rem}
-  .map-price-key {margin-bottom:.3rem}
-  #map-frame {height:clamp(240px, 42vh, 500px)}
+.tools,.tools button,#filter-panel header,#filters footer,.active > span {display:flex;align-items:center;gap:.45rem}
+.tools button {background:#19493e;color:white;border-color:#629489;font-size:.86rem}
+.tools #open-filters {background:white;color:var(--accent)}
+#filter-panel {width:min(42rem,100%);max-width:100%;height:100dvh;max-height:100%;margin:0 0 0 auto;padding:0;border:0;color:var(--ink)}
+#filter-panel::backdrop {background:#122f3966}
+#filter-panel header,#filters footer {position:sticky;z-index:2;justify-content:space-between;padding:.75rem;background:white}
+#filter-panel header {top:0;border-bottom:1px solid var(--line)}
+#filter-panel h2 {font-size:1.18rem}
+#filters {border:0;display:flex;flex-direction:column;min-height:calc(100% - 70px)}
+#filters footer {bottom:0;border-top:1px solid var(--line);margin-top:auto}
+#filters footer button {color:white;background:var(--accent)}
+#filters .advanced,#filters .quick {grid-template-columns:repeat(2,minmax(0,1fr))}
+#filters .residence-search {grid-column:1/-1}
+#filters .comparison-notes {display:block;padding:.6rem}
+#filters .comparison-notes summary {padding:.6rem 0}
+#filters .comparison-notes details {margin-top:.4rem}
+.active > span {gap:0;max-width:100%;align-items:stretch}
+.active button:first-child {text-align:left;overflow-wrap:anywhere;border-radius:7px 0 0 7px}
+.active button:last-child {align-self:stretch;border-left:0;border-radius:0 7px 7px 0;min-width:2rem;font-size:1rem}
+.active button {padding-block:.23rem}
+.result-bar {margin:0;flex-wrap:wrap}
+.sort {margin-left:auto}
+#legend {position:relative}
+#legend .affinity-key {background:white;padding:.65rem;position:absolute;z-index:1001;width:13rem;border:1px solid var(--line);border-radius:8px}
+.workspace {margin-top:.5rem;grid-template-columns:minmax(0,1fr) minmax(0,44%)}
+#back-list {display:none}
+@media(min-width:1181px){
+  .map[open]::details-content {display:flex;flex-direction:column;height:max(320px,calc(100dvh - var(--map-top,190px) - 14px))}
+  #map-frame {height:calc(100dvh - var(--map-top,190px) - 190px);flex:1;min-height:0}
+  .map-head,.map-foot {padding:.4rem .65rem}
+  .map-head h3 {display:none}
+  .map-head label {margin:0}
+  .map-price-key {max-width:none;margin-bottom:.3rem}
+  .map-foot {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.2rem}
 }
-@media (min-width:1360px) {
-  .workspace.has-affinity {grid-template-columns:minmax(24rem, 38%) minmax(0,1fr) minmax(185px, 14%)}
+@media(max-width:1180px){
+  .workspace {grid-template-columns:minmax(0,1fr)}
+  .map[open] > summary {display:none}
+  #back-list {display:block;margin:.4rem .7rem}
+  #map-frame {height:clamp(200px,calc(100dvh - 360px),580px)}
+}
+@media(max-width:640px){
+  .mast-inner {display:flex;gap:.25rem .55rem}
+  .tools {order:1}
+  .tools button {padding-inline:.4rem}
+  .trip {order:2}
+  .masthead nav {order:3}
+  .active {flex-wrap:nowrap;overflow-x:auto;padding:.22rem}
+  .active > span {flex:none;max-width:87%}
+  #legend .affinity-key {position:static}
+  #filters .quick,#filters .advanced {grid-template-columns:minmax(0,1fr)}
+  #filters .advanced label {grid-column:1}
+  #filters .quick label {grid-column:1}
 }

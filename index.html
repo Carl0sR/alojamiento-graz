@@ -16,6 +16,7 @@
 <header class="masthead" id="inicio">
   <div class="shell mast-inner">
     <h1><span class="brand-icon ui-icon building-icon" aria-hidden="true"></span>Alojamiento en Graz</h1>
+    <div class="tools"><button id="open-filters" aria-haspopup="dialog"><span class="ui-icon search-icon" aria-hidden="true"></span>Filtros</button><button type="button" class="preference-launch" id="open-preferences" aria-haspopup="dialog" aria-label="Asistente de preferencias"><span class="ui-icon sparkle-icon" aria-hidden="true"></span><span>Asistente</span></button></div>
     <dl class="trip">
       <div><dt class="sr-only">Estancia</dt><dd>Febrero–julio de 2027</dd></div>
       <div><dt class="sr-only">Campus de referencia</dt><dd>Universitätsplatz 3, 8010 Graz</dd></div>
@@ -29,8 +30,8 @@
       <h2 id="compare-heading" class="sr-only">Comparador de residencias</h2>
       <p id="load-status" role="status">Cargando residencias…</p>
       <div id="explorer" hidden>
-      <details class="filter-panel" id="filter-panel">
-        <summary>Filtros de búsqueda <span>Mostrar u ocultar criterios</span></summary>
+      <dialog id="filter-panel" aria-labelledby="filter-title">
+        <header><h2 id="filter-title">Filtros de búsqueda</h2><button id="close-filters">Cerrar</button></header>
       <form id="filters">
         <div class="quick">
           <label class="residence-search">Residencia o dirección <span class="search-field"><span class="ui-icon search-icon" aria-hidden="true"></span><input type="search" name="query" placeholder="P. ej. Leechgasse"></span></label>
@@ -38,7 +39,7 @@
           <label id="type-filter">Tipo de habitación <select name="type"><option value="">Todos</option><option value="individual">Habitación individual</option><option value="estudio">Estudio o apartamento privado</option><option value="twin">Twin de uso exclusivo</option></select></label>
         </div>
         <div class="filter-actions">
-          <button type="button" class="preference-launch" id="open-preferences" aria-haspopup="dialog" aria-label="Asistente de preferencias"><span class="ui-icon sparkle-icon" aria-hidden="true"></span><span>Asistente<span class="preference-launch-long"> de preferencias</span></span></button>
+
           <div id="desktop-presets">
             <div class="presets" role="group" aria-label="Filtros rápidos">
               <button type="button" data-filter="type" data-value="individual" aria-pressed="false">Habitación individual</button>
@@ -63,16 +64,9 @@
             <label>Vigencia de la tarifa <select name="period"><option value="">Cualquiera</option><option value="target">En el periodo solicitado</option><option value="pending">Otra vigencia o pendiente</option></select></label>
           </div>
         </details>
-      </form>
-      </details>
-      <div class="result-bar">
-        <div id="result-count" role="status" aria-live="polite"></div>
-        <label class="sort">Orden <select id="sort"><option value="distance">Distancia al campus</option><option value="time">Tiempo al campus</option><option value="centerDistance">Distancia al centro</option><option value="centerTime">Tiempo al centro</option><option value="price">Precio publicado</option><option value="name">Residencia</option><option value="affinity" disabled>Afinidad</option></select></label>
-      </div>
-      <div id="active" class="active" aria-label="Filtros activos"></div>
       <div class="comparison-notes">
         <p>El filtro de precio usa la renta mínima publicada.</p>
-        <a class="jump-results" href="#resultados">Ir a los resultados</a>
+
         <details>
           <summary>Cómo se comparan las opciones</summary>
           <p>Valhalla calcula los trayectos al campus y a Hauptplatz desde la entrada conocida o desde la dirección. La ficha indica el punto de partida. Cada residencia se ordena según su mejor modalidad para el criterio elegido. El asistente marca el presupuesto como pendiente de verificar si la tarifa es orientativa o el rango supera el límite.</p>
@@ -88,11 +82,12 @@
           <div class="guide-links"><a href="https://orientation.uni-graz.at/de/planning-the-arrival/housing/">Guía para estudiantes de intercambio</a><a href="https://www.oeadstudenthousing.at/en/accommodation/Graz/">Residencias OeAD en Graz</a></div>
         </details>
       </div>
-      <div class="workspace">
-        <aside class="affinity-panel" id="affinity-panel" aria-labelledby="affinity-heading" hidden>
-          <div class="affinity-panel-heading"><h3 id="affinity-heading">Preferencias y pesos</h3></div>
-          <ul id="affinity-criteria" class="affinity-criteria"></ul>
-          <div class="affinity-key">
+        <footer><span id="filter-count" role="status"></span><button type="submit">Ver resultados</button></footer>
+      </form>
+      </dialog>
+      <div class="result-bar">
+        <div id="result-count" role="status" aria-live="polite"></div>
+        <details id="legend" hidden><summary>Afinidad</summary>          <div class="affinity-key">
             <h4>Leyenda de afinidad</h4>
             <ul>
               <li><span class="affinity-icon high" aria-hidden="true"></span>Alta <span>75–100 %</span></li>
@@ -102,13 +97,17 @@
             </ul>
             <p class="secondary">Los requisitos no suman puntos.</p>
           </div>
-        </aside>
+</details>
+        <label class="sort">Orden <select id="sort"><option value="distance">Distancia al campus</option><option value="time">Tiempo al campus</option><option value="centerDistance">Distancia al centro</option><option value="centerTime">Tiempo al centro</option><option value="price">Precio publicado</option><option value="name">Residencia</option><option value="affinity" disabled>Afinidad</option></select></label>
+      </div>
+      <div id="active" class="active" aria-label="Filtros activos"></div>
+      <div class="workspace">
         <section class="results" id="resultados" tabindex="-1" aria-label="Resultados de alojamiento">
           <div id="residence-list"></div>
           <div id="empty" class="empty" hidden><h3>No hay coincidencias</h3><p>Quita un filtro, amplía el límite o revisa los requisitos del asistente.</p><button type="reset" form="filters">Restablecer filtros</button></div>
         </section>
         <details class="map" id="map-panel" open>
-          <summary>Mapa de ubicaciones</summary>
+          <summary>Mapa de ubicaciones</summary><button id="back-list">Volver a la lista</button>
           <div class="map-head"><h3>Mapa de ubicaciones</h3><div class="map-controls">
             <label>Ver en el mapa<select id="map-select"></select></label>
             <label id="map-destination-field" hidden>Destino de la ruta<select id="map-destination"><option value="campus">Campus</option><option value="center">Centro · Hauptplatz</option></select></label>

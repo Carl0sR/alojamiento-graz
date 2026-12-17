@@ -232,7 +232,7 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
     persist();
     panel.close();
     onApply();
-    openButton.focus();
+
   };
 
   function resultFor(key, { residence, offer }, value) {
@@ -265,6 +265,11 @@ export function createPreferences({ form, residences, inPeriod, onApply }) {
       const rule = clean(key, { ...current[key], value:form.elements[key].value });
       if (rule) current[key] = rule;
       else delete current[key];
+      persist();
+    },
+    remove(key) {
+      delete current[key];
+      if (form.elements[key]) form.elements[key].value = '';
       persist();
     },
     reset() {

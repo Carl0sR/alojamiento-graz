@@ -33,9 +33,7 @@ La guía desplegable del comparador relaciona estancia, llegada, presupuesto, fi
 
 En móvil, la cabecera prioriza el periodo y la dirección del campus para acercar la búsqueda a la primera pantalla. La fecha de consulta del catálogo está en Fuentes y criterios.
 
-La vista de escritorio mantiene el mapa visible junto al listado. En pantallas estrechas, queda plegado sobre las fichas y se abre con «Mapa de ubicaciones» o «Ver mapa» en la cabecera de una residencia. «Ir a los resultados» lleva directamente al listado. El aviso sobre el importe mínimo publicado sigue a la vista y «Cómo se comparan las opciones» amplía los criterios de comparación.
 
-En móvil, la búsqueda por residencia o dirección y el importe mensual exacto aparecen primero. «Más filtros» contiene la tipología, los atajos y los criterios avanzados. En escritorio, la tipología y los atajos quedan a la vista.
 
 ## Asistente de preferencias
 
@@ -86,4 +84,6 @@ Cuando el alojamiento esté confirmado, mueve el comparador a `alojamiento.html`
 
 En cada modalidad, el listado indica el uso del baño y la cocina. «Por confirmar» significa que la fuente consultada no permite atribuirlo con seguridad a esa modalidad. Las residencias pueden ofrecer dormitorios individuales en unidades compartidas y apartamentos completos de uso exclusivo dentro del mismo edificio.
 
-«Filtros de búsqueda» abre y cierra los criterios. Los filtros activos y el orden permanecen visibles con el panel plegado.
+«Filtros» y «Asistente» se abren desde la cabecera. Los filtros se actualizan al editar y «Ver resultados» cierra el panel lateral y lleva el foco al listado. Cada criterio activo se puede editar pulsando su texto o eliminar con la cruz. La leyenda se consulta en «Afinidad».
+
+En escritorio, el listado dispone del 56 % del ancho y el mapa del 44 % restante. El mapa ajusta su altura al espacio disponible. Hasta 1180 px, «Ver mapa» abre el visor encima del listado y «Volver a la lista» recupera la ficha de origen. «Ir a la ficha» lleva a la residencia seleccionada en el mapa.

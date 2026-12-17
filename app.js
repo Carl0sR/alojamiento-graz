@@ -183,49 +183,56 @@ function renderResidences() {
   $('#empty').hidden = displayed.length > 0;
 }
 
+const filtersPanel = $('#filter-panel');
+
+function editFilters(control = form.elements.query) {
+  if (control.closest('#more-filters')) $('#more-filters').open = true;
+  filtersPanel.showModal();
+  control.focus();
+}
+
+function seeResults() {
+  filtersPanel.close();
+  $('#resultados').focus({ preventScroll: true });
+  $('#comparador').scrollIntoView({ block: 'nearest' });
+  if ($('#active').getBoundingClientRect().top < 0) $('#active').scrollIntoView();
+}
+
 function renderActive() {
-  $('#active').replaceChildren();
+  const active = $('#active');
+  active.replaceChildren();
+  $('#filter-count').textContent = displayed.length + (displayed.length === 1 ? ' opción' : ' opciones');
+  $('#legend').hidden = !preferences.active();
   for (const button of form.querySelectorAll('[data-filter]')) {
     button.setAttribute('aria-pressed', String(val(button.dataset.filter) === button.dataset.value));
   }
+
+  function addCriterion(text, edit, remove) {
+    const group = document.createElement('span');
+    const change = document.createElement('button');
+    change.textContent = text;
+    change.setAttribute('aria-label', 'Editar ' + text);
+    change.onclick = edit;
+    const clear = document.createElement('button');
+    clear.textContent = '×';
+    clear.setAttribute('aria-label', 'Quitar ' + text);
+    clear.onclick = () => {
+      remove();
+      render();
+      (active.querySelector('button') ?? $('#open-filters')).focus({ preventScroll:true });
+    };
+    group.append(change, clear);
+    active.append(group);
+  }
+
   for (const control of form.querySelectorAll('input,select')) {
     if (!control.value.trim() || preferences.rule(control.name)) continue;
-    const button = document.createElement('button');
-    button.type = 'button';
     const label = control.labels[0].firstChild.textContent.trim();
     const shown = control.selectedOptions?.[0]?.text ?? control.value;
-    button.textContent = label + ' · ' + shown + ' ×';
-    button.setAttribute('aria-label', 'Quitar filtro ' + label);
-    button.addEventListener('click', () => {
-      control.value = '';
-      preferences.sync(control.name);
-      render();
-      if (control.closest('#more-filters')) $('#more-filters').open = true;
-      $('#filter-panel').open = true;
-      control.focus();
-    });
-    $('#active').append(button);
+    addCriterion(label + ' · ' + shown, () => editFilters(control), () => { control.value = ''; });
   }
-  const preferenceList = $('#affinity-criteria');
-  const workspace = $('.workspace');
-  const hasPreferences = preferences.active();
-  $('#affinity-panel').hidden = !hasPreferences;
-  workspace.classList.toggle('has-affinity', hasPreferences);
-  preferenceList.replaceChildren();
   for (const {key, text, mode} of preferences.descriptions()) {
-    const button = document.createElement('button');
-    button.type = 'button';
-    const criterion = document.createElement('span');
-    const weight = document.createElement('span');
-    criterion.textContent = text;
-    weight.textContent = mode;
-    weight.className = 'secondary';
-    button.append(criterion, weight);
-    button.setAttribute('aria-label', 'Editar criterio ' + text + ', ' + mode);
-    button.onclick = () => preferences.open(key);
-    const item = document.createElement('li');
-    item.append(button);
-    preferenceList.append(item);
+    addCriterion(text + ' · ' + mode, () => preferences.open(key), () => preferences.remove(key));
   }
 }
 
@@ -425,6 +432,7 @@ async function start() {
     preferences = createPreferences({ form, residences: data.residences, inPeriod, onApply() {
       useAffinity();
       render();
+      seeResults();
     }});
     useAffinity();
     form.addEventListener('input', event => {
@@ -439,7 +447,12 @@ async function start() {
       preferences.sync(control.name);
       render();
     });
-    form.addEventListener('submit', event => event.preventDefault());
+    $('#open-filters').onclick = () => editFilters();
+    $('#close-filters').onclick = () => filtersPanel.close();
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      seeResults();
+    });
     form.addEventListener('reset', event => {
       event.preventDefault();
       const fromEmpty = document.activeElement?.closest('#empty');
@@ -447,7 +460,7 @@ async function start() {
       preferences.reset();
       $('#sort').value = 'distance';
       render();
-      if (fromEmpty) form.elements.query.focus();
+      if (fromEmpty) seeResults();
     });
     $('#sort').addEventListener('change', render);
     const compactFilters = window.matchMedia('(max-width: 640px)');
@@ -470,10 +483,32 @@ async function start() {
     }
     compactFilters.addEventListener('change', syncFiltersLayout);
     syncFiltersLayout();
-    $('.jump-results').addEventListener('click', () => $('#resultados').focus({ preventScroll: true }));
+
     const mapPanel = $('#map-panel');
     const compactMap = window.matchMedia('(max-width: 1180px)');
     const results = $('#resultados');
+    const workspace = $('.workspace');
+    function sizeMap() {
+      if (compactMap.matches) return;
+      const top = Math.max(10, workspace.getBoundingClientRect().top);
+      mapPanel.style.setProperty('--map-top', top + 'px');
+    }
+    new ResizeObserver(sizeMap).observe($('.masthead'));
+    new ResizeObserver(sizeMap).observe($('.result-bar'));
+    new ResizeObserver(sizeMap).observe($('#active'));
+    window.addEventListener('resize', sizeMap);
+    window.addEventListener('scroll', sizeMap, {passive:true});
+    sizeMap();
+    let mapTrigger;
+    function returnToList() {
+      mapPanel.open = false;
+      const target = mapTrigger?.isConnected ? mapTrigger : results;
+      target.focus({preventScroll:true});
+      if (target !== results) target.scrollIntoView({block:'center'});
+      else results.scrollIntoView();
+      mapTrigger = null;
+    }
+    $('#back-list').onclick = returnToList;
     function syncMapLayout() {
       if (compactMap.matches) results.before(mapPanel);
       else results.after(mapPanel);
@@ -489,6 +524,10 @@ async function start() {
       const heading = document.getElementById('heading-' + $('#map-select').value);
       if (!heading) return;
       event.preventDefault();
+      if (compactMap.matches) {
+        mapPanel.open = false;
+        mapTrigger = null;
+      }
       heading.focus({ preventScroll: true });
       heading.scrollIntoView({ block: 'start' });
     });
@@ -497,10 +536,12 @@ async function start() {
     document.addEventListener('click', event => {
       const button = event.target.closest('button');
       if (button?.dataset.map) {
+        mapTrigger = button;
         $('#map-select').value = button.dataset.map;
         if (mapPanel.open) showMap();
         else mapPanel.open = true;
-        $('#map-select').focus();
+        $('#map-select').focus({preventScroll:true});
+        if (compactMap.matches) mapPanel.scrollIntoView();
         return;
       }
       if (button?.dataset.photos) {
