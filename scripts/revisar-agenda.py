@@ -2,6 +2,7 @@
 import datetime, hashlib, json, pathlib, urllib.request
 
 sources = {
+    'Zinzengrinsen': 'https://www.zinzengrinsen.at/',
     'ESN Graz': 'https://graz.esnaustria.org/events/',
     'Calendario ESN': 'https://codeberg.org/generino/kidecal/raw/branch/main/e8645460-a652-45a7-9a1f-586d9cc13634/events.ics',
     'USI Graz': 'https://musi.uni-graz.at/',
