@@ -1,0 +1,25 @@
+# Guía y agenda de Graz
+
+## Objetivo y alcance
+
+Herramienta cotidiana para un estudiante español de grado, admitido para febrero–agosto de 2027. La residencia de Liebiggasse 4 es provisional. El comparador conserva su entrada y sus datos propios. Guía y agenda tienen rutas independientes y navegación compartida.
+
+## Diseño aprobado en la reconstrucción
+
+La entrada de la guía está organizada por tareas de la etapa y accesos a consultas frecuentes. La ilustración del reloj de Graz, el verde oscuro, los fondos claros, el ámbar para fechas y los iconos Lucide componen la identidad. Los textos de lectura tienen ancho limitado, mientras que en escritorio las consultas relacionadas ocupan la columna lateral. En móvil se apilan y los controles conservan tamaño táctil. Los enlaces contienen texto y las fechas y estados no dependen exclusivamente del color. Penpot conserva las tres alternativas exploradas en el proyecto Graz · Erasmus 2027. No cambiar estos criterios de forma accidental al ampliar contenido.
+
+## Funcionamiento
+
+Las etapas se seleccionan según la fecha de Graz y pueden cambiarse manualmente. Las tareas y los favoritos se guardan en localStorage del navegador, clave graz27. Cambiar de navegador o borrar sus datos pierde esa selección. La búsqueda reúne fichas de la guía y planes de agenda. La agenda filtra por periodo, tipo y favoritos. Las convocatorias sin fecha fija se separan de los eventos fechados. Guardar no reserva plaza. Las rutas abren Google Maps con los puntos de referencia, sin tiempos inventados.
+
+Los datos editables están en topics.js para consultas y restaurantes, plans.js para etapas, lugares y planes, y organizers.js para fuentes y reservas. app.js representa ambas vistas y guide.css define los estilos. El HTML editorial debe proceder de fuentes fiables. Las URL y fechas del periodo deben comprobarse antes de publicar. Mantén identificadores estables para que funcionen enlaces y favoritos existentes. No conviertas una fecha de festival en una sesión confirmada ni infieras precio, disponibilidad o requisitos.
+
+## Actualización de la agenda
+
+La agenda actual es editorial y no se actualiza automáticamente. ESN muestra un calendario y remite las reservas a Kide. La agenda universitaria contiene varias páginas y también actividades internas ajenas al estudiante. USI requiere revisar su catálogo de cursos. Estos formatos no garantizan que un lector genérico pueda distinguir título, fechas, cancelaciones, plazas y condiciones.
+
+Una automatización viable debería consultar periódicamente fuentes o calendarios oficiales identificados, almacenar cada dato con su URL y fecha de consulta, filtrar febrero–agosto de 2027, detectar altas, modificaciones y cancelaciones, y generar propuestas para revisión. Debe señalar errores por fuente y conservar los datos anteriores si una consulta falla. Publicar automáticamente exige probar antes un adaptador específico para cada fuente y comprobar que el evento, su enlace y sus fechas se extraen correctamente. Las plazas y los precios deben quedar pendientes cuando el organizador no los publique. No interpretar una lista vacía o inaccesible como cancelación general.
+
+## Comprobaciones al ampliar
+
+Probar las dos vistas en móvil y escritorio, incluida navegación por teclado, búsqueda, filtros combinados, fichas abiertas, enlaces oficiales, rutas y persistencia de tareas y favoritos. Revisar textos largos, contraste y desbordamientos. Comprobar la publicación en GitHub Pages después del push. El comparador no debe modificarse al editar estas vistas.
