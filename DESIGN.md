@@ -28,9 +28,16 @@ El mapa Leaflet conserva los trayectos y los dos destinos. Las etiquetas muestra
 
 ## Navegación de la estancia
 
-Alojamiento, Guía práctica y Agenda son páginas independientes enlazadas mediante navegación común. La página actual se identifica con `aria-current="page"`. Dentro de la guía, el índice da acceso a sus temas. La agenda reúne las reservas de actividades y el Buddy Programme.
+Guía y agenda mantienen URL propias y navegación con la página activa subrayada. El verde del Schlossberg y la ilustración del reloj identifican la etapa. Las fechas en ámbar y los iconos verdes distinguen eventos y convocatorias también mediante texto. Las fichas de lectura limitan el párrafo a 70 caracteres aproximados, con otras consultas al lado en escritorio. El móvil conserva acciones de 44 px y apila los grupos.
 
-Mientras se busca alojamiento, la página de entrada muestra el comparador. Su lista y su mapa usan el ancho disponible en escritorio. La guía usa dos columnas para consultas independientes y limita la longitud de los párrafos a 76 caracteres aproximados para mantener la lectura cómoda. La agenda distribuye los organizadores en columnas según el espacio. En móvil, los contenidos mantienen el orden de lectura y los enlaces principales tienen una altura mínima de 44 px. La [referencia móvil Data Dashboard](https://github.com/TrustOtc/awesome-mobile-design-md/blob/main/design-md/data-dashboard.md) orienta la densidad y el tamaño de los controles.
+La comparación de bocetos a 375 y 1280 px y las seis mesas de Penpot dieron prioridad a la entrada por tarea. La cronología servía para la orientación, pero obligaba a situar consultas recurrentes en un mes. Las rutas por origen servían para llegar a clase, pero exigían conocer un destino. La entrada por tareas deja el billete y el horario a una pulsación y admite más contenido mediante búsqueda. Evaluación heurística, sin pruebas con estudiantes.
+
+Referencias de interacción consultadas el 19/12/2026
+
+- [Content First](https://github.com/TrustOtc/awesome-mobile-design-md/blob/main/design-md/content-first.md) e Impeccable para títulos breves, contraste y detalle progresivo. [NomadKit](https://designmd.ai/chef/nomadkit) y [99](https://designmd.app/en/brands/99) para contrastar paletas y acentos. Sin importar kits. Iconos de Lucide con licencia en guia-erasmus/LICENSE-lucide.
+- [Todoist](https://www.todoist.com/features) para tareas por momento, [Eventbrite](https://www.eventbrite.com/) para el filtro de fin de semana y [Citymapper](https://citymapper.com/) y [Visit A City](https://www.visitacity.com/) para rutas por lugares. El acceso a horarios retoma la consulta de asignaturas de Studo, sin acceso a cuentas universitarias.
+
+Mientras se busca alojamiento, la página de entrada muestra el comparador. Su lista y su mapa usan el ancho disponible en escritorio.
 
 Cada modalidad presenta baño y cocina en una línea compacta con iconos Tabler del catálogo local de DIKAIO y texto visible. Los datos sin confirmación se identifican en la propia ficha.
 

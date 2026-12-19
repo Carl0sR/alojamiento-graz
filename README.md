@@ -87,3 +87,11 @@ En cada modalidad, el listado indica el uso del baño y la cocina. «Por confirm
 «Filtros» y «Asistente» se abren desde la cabecera. Los filtros se actualizan al editar y «Ver resultados» cierra el panel lateral y lleva el foco al listado. Cada criterio activo se puede editar pulsando su texto o eliminar con la cruz. La leyenda se consulta en «Afinidad».
 
 En escritorio, el listado dispone del 56 % del ancho y el mapa del 44 % restante. El mapa ajusta su altura al espacio disponible. Hasta 1180 px, «Ver mapa» abre el visor encima del listado y «Volver a la lista» recupera la ficha de origen. «Ir a la ficha» lleva a la residencia seleccionada en el mapa.
+
+### Consultar Graz durante el intercambio
+
+La guía adapta las tareas a la fecha local de Graz. Puedes elegir otra etapa y marcar tareas. Cuando cambia el periodo natural, la guía vuelve a elegir la etapa según la fecha. La búsqueda incluye las convocatorias de la agenda. Los horarios de grado, las cartas y los trayectos abren sus fuentes externas.
+
+En Agenda, combina tipo y mes o el fin de semana de la semana actual en Graz. Los intervalos de festival pueden incluir días sin sesión. Las convocatorias sin fecha fija se separan de los resultados fechados. La marca guarda el plan en este navegador, sin reservar plaza. Abre la ficha para consultar al organizador. El catálogo es editorial, sin sincronización en tiempo real.
+
+Para actualizar contenido en `guia-erasmus/`, edita las fichas y los establecimientos en `topics.js`, las etapas, lugares y planes en `plans.js` y los enlaces de inscripción en `organizers.js`. Los planes llevan identificador estable, nombre, categoría, organizador, descripción y fuente (índice de organizador, URL o null para el calendario académico). Usa fechas MM-DD de 2027 o déjalas sin indicar si no hay convocatoria fechada. Revisa las fuentes antes de cambiar precios o fechas. Las fichas admiten HTML editorial de confianza. Las dos vistas necesitan JavaScript y comparten `app.js` y `guide.css`. Los datos personales de progreso usan localStorage, clave graz27.
