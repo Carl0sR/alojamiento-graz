@@ -23,3 +23,7 @@ Una automatización viable debería consultar periódicamente fuentes o calendar
 ## Comprobaciones al ampliar
 
 Probar las dos vistas en móvil y escritorio, incluida navegación por teclado, búsqueda, filtros combinados, fichas abiertas, enlaces oficiales, rutas y persistencia de tareas y favoritos. Revisar textos largos, contraste y desbordamientos. Comprobar la publicación en GitHub Pages después del push. El comparador no debe modificarse al editar estas vistas.
+
+Desde esta versión GitHub Actions consulta las páginas de ESN, USI y la universidad los lunes y jueves y registra el resultado en `seguimiento/fuentes.json`. El estado compara el contenido completo de cada fuente, por lo que un cambio puede ser ajeno a actividades. Los errores conservan el último hash conocido. El calendario de ESN debe responder como iCalendar válido. La revisión también puede lanzarse con `workflow_dispatch` o `python scripts/revisar-agenda.py`.
+
+Esta comprobación detecta cambios de página, no extrae actividades ni modifica la agenda pública. Quedan pendientes adaptadores y validación de datos para cada fuente. No interpretar «consultada» como ausencia de novedades para 2027.
