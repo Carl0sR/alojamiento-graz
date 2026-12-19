@@ -6033,7 +6033,7 @@
           "monthly": 556,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "configuration": "Dormitorio individual. Ducha y WC compartidos en la unidad residencial. Cocina comunitaria en la planta.",
           "from": false,
           "total": null,
           "bathroom": "compartido",
@@ -6045,7 +6045,7 @@
           "monthly": 582,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "configuration": "Dormitorio individual. Ducha, WC y cocina compartidos en la unidad residencial.",
           "from": false,
           "total": null,
           "bathroom": "compartido",
@@ -6057,10 +6057,10 @@
           "monthly": 568,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "configuration": "Dormitorio individual. Ducha y WC de uso privado en la unidad residencial. Cocina comunitaria en la planta.",
           "from": false,
           "total": null,
-          "bathroom": "compartido",
+          "bathroom": "privado",
           "kitchen": "compartida"
         },
         {
@@ -6069,10 +6069,10 @@
           "monthly": 594,
           "max": null,
           "type": "individual",
-          "configuration": "Dormitorio individual con ducha y WC. Consulta las condiciones de la cocina compartida.",
+          "configuration": "Dormitorio individual. Ducha y WC de uso privado en la unidad residencial. La ubicación de la cocina depende de la modalidad y debe confirmarse.",
           "from": false,
           "total": null,
-          "bathroom": "compartido",
+          "bathroom": "privado",
           "kitchen": "compartida"
         }
       ],
