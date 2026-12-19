@@ -699,3 +699,35 @@ button[aria-pressed="true"] svg {
   flex-wrap: wrap;
   margin-top: 18px;
 }
+
+/* Vista previa enlazada. La reproducción se abre en el proveedor. */
+.media-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+  max-width: 430px;
+  min-height: 76px;
+  padding: 6px;
+  color: #123d3b;
+  background: #e6f2ec;
+  border: 1px solid #c8ddd3;
+  border-radius: 12px;
+  text-decoration: none;
+}
+.media-preview img {
+  display: block;
+  width: 120px;
+  height: 68px;
+  object-fit: cover;
+  background: #cbded2;
+  border-radius: 7px;
+}
+.media-preview span { line-height: 1.3; }
+.media-preview b { color: #00675a; margin-right: 4px; }
+.media-preview small { margin-top: 3px; }
+@media (max-width: 370px) {
+  .media-preview img { width: 88px; height: 58px; }
+}
+
+.answer li .media-preview { display: flex; }
