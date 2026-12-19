@@ -68,3 +68,17 @@ summary {cursor:pointer; color:#075e50; font-weight:650}
   .guide-grid > .wide {grid-column:1 / -1}
   .deadlines {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+.food-reference {margin-bottom:1rem}
+.food-groups {display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
+.food-group {min-width:0}
+.food-group h3 {padding-bottom:.4rem; border-bottom:2px solid #aacabc}
+.food-card {display:grid; gap:.3rem; padding:.75rem; border:1px solid #b5cfc4; border-radius:.6rem; background:#fff}
+.food-card + .food-card {margin-top:.55rem}
+.food-card h4,.food-card p {margin:0}
+.food-address,.food-detail {color:#395a53; font-size:.875rem}
+.food-price {font-weight:750; font-variant-numeric:tabular-nums; color:#075e50}
+.food-links {display:flex; flex-wrap:wrap; gap:0 1rem}
+.food-links a,#mensastempel summary {display:inline-flex; align-items:center; min-height:44px}
+#mensastempel summary {display:list-item; padding-block:.6rem}
+.food-groups + .food-detail {margin-top:.6rem}
