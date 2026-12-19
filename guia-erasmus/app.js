@@ -69,8 +69,8 @@ const row = ([id, i, t, s]) =>
 function home() {
   main.innerHTML = `<div class="heading"><h1>Guía práctica</h1><label class="search">${icon("search")}<input type="search" aria-label="Buscar en guía y agenda" placeholder="Buscar en guía y agenda"></label></div><div id="status" role="status"></div><div id="found" class="tiles"></div>
 <div class="layout"><div><section id="tasks"></section><a class="next" href="agenda/">${icon("calendar-days")}<span>Agenda de Graz<small>Encuentros, deporte y excursiones</small></span>${icon("chevron-right")}</a></div>
-<div><h2>A mano</h2><div class="tiles">${join(searchIndex.slice(0, 8), row)}</div>
-<details id="more"><summary>Más consultas · carnés, contactos y fechas</summary><div class="tiles">${join(searchIndex.slice(8, Object.keys(topics).length), row)}</div></details></div></div>`;
+<div><h2>A mano</h2><div class="tiles">${join(searchIndex.slice(0, 9), row)}</div>
+<details id="more"><summary>Más consultas · carnés, contactos y fechas</summary><div class="tiles">${join(searchIndex.slice(9, Object.keys(topics).length), row)}</div></details></div></div>`;
   tasks(data.forPeriod === current ? data.phase : current);
   $(".search input").oninput = (e) => {
     const q = normalize(e.target.value.trim());
@@ -223,7 +223,6 @@ function showAgenda() {
       ([id, t, c, o, d, k, a, b]) =>
         (!kind.value || kind.value === c) &&
         (!only() || data[id]) &&
-        (id !== "zinzengrinsen" || !when.value || when.value === "5") &&
         (!a || ("2027-" + b >= start && "2027-" + a <= end)),
     );
     let dated = results.filter((p) => p[6]),
@@ -273,6 +272,6 @@ function eventCard([id, t, c, o, d, k, a, b]) {
       : typeof k === "number"
         ? organizers[k]
         : `<a href="${k}">Ver fuente oficial ↗</a>`;
-  return `<article class="event"><details id="${id}"><summary><span class="date">${a ? stamp(a) + (a !== b ? "<br>– " + stamp(b) : "") : icon({ usi: "bike", buddy: "users", esn: "compass", visitas: "map-pin", zinzengrinsen: "music" }[id])}</span><span><small>${c}</small><strong>${t}</strong><small>${id === "zinzengrinsen" ? "Mayo de 2027 (fecha pendiente de confirmación)" : o}</small></span></summary><p>${d}</p>${detail}${id === "styriarte" ? '<a href="https://shop.styriarte.com/">Entradas de Styriarte ↗</a>' : ""}${k !== null ? "<small>Confirma precio y plazas con la organización antes de reservar.</small>" : ""}</details><button class="mark" data-key="${id}" aria-label="Guardar ${t}" aria-pressed="${!!data[id]}">${icon("bookmark")}</button></article>`;
+  return `<article class="event"><details id="${id}"><summary><span class="date">${a ? stamp(a) + (a !== b ? "<br>– " + stamp(b) : "") : icon({ usi: "bike", buddy: "users", esn: "compass", visitas: "map-pin", zinzengrinsen: "music" }[id])}</span><span><small>${c}</small><strong>${t}</strong><small>${o}</small></span></summary><p>${d}</p>${detail}${id === "styriarte" ? '<a href="https://shop.styriarte.com/">Entradas de Styriarte ↗</a>' : ""}${k !== null ? "<small>Confirma precio y plazas con la organización antes de reservar.</small>" : ""}</details><button class="mark" data-key="${id}" aria-label="Guardar ${t}" aria-pressed="${!!data[id]}">${icon("bookmark")}</button></article>`;
 }
 render();

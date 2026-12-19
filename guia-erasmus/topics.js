@@ -1,4 +1,10 @@
 const topics = {
+  "ocio": [
+    "music",
+    "Ocio y cultura",
+    "Festivales, encuentros y deporte",
+    '<p>Descubre actividades para conocer gente y explorar Graz durante tu estancia.</p><h2>Festival en el barrio universitario</h2><p><strong>Zinzengrinsen Streetfestival · 22 de mayo de 2027.</strong> Música, gastronomía y actividades en Zinzendorfgasse. La fecha figura en el calendario de una integrante del equipo organizador. Consulta el programa y las condiciones antes de ir.</p><p><a href="agenda/#zinzengrinsen">Ver ficha en la agenda</a> · <a href="https://www.zinzengrinsen.at/">Web del festival</a> · <a href="https://schlossgreifenburg.at/index.php/kalender-2/">Calendario de Schloss Greifenburg</a></p><h2>Encuentra planes y personas</h2><p><a href="agenda/#esn">Encuentros y excursiones de ESN</a> · <a href="agenda/#buddy">Buddy Programme</a> · <a href="agenda/#usi">Deporte universitario</a> · <a href="agenda/#visitas">Visitas y actividades universitarias</a></p><p><a href="agenda/">Abrir la agenda y filtrar actividades</a></p>',
+  ],
   billetes: [
     "tram-front",
     "Billetes",

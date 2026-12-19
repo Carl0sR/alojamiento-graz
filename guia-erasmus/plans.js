@@ -129,8 +129,10 @@ const plans = [
     "Zinzengrinsen Streetfestival",
     "Cultura",
     "Zinzengrinsen",
-    "Festival callejero con música, gastronomía y actividades en Zinzendorfgasse, Graz. Mayo de 2027 (fecha pendiente de confirmación).",
+    'Festival callejero con música, gastronomía y actividades en Zinzendorfgasse, Graz. La fecha figura en el <a href="https://schlossgreifenburg.at/index.php/kalender-2/">calendario de Schloss Greifenburg</a>, vinculado a una integrante del equipo organizador. Consulta el programa en la web oficial.',
     "https://www.zinzengrinsen.at/",
+    "05-22",
+    "05-22",
   ],
   [
     "styriarte",
