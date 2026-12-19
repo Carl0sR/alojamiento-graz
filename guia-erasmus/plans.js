@@ -125,6 +125,14 @@ const plans = [
     "05-05",
   ],
   [
+    "zinzengrinsen",
+    "Zinzengrinsen Streetfestival",
+    "Cultura",
+    "Zinzengrinsen",
+    "Festival callejero con música, gastronomía y actividades en Zinzendorfgasse, Graz. Mayo de 2027 (fecha pendiente de confirmación).",
+    "https://www.zinzengrinsen.at/",
+  ],
+  [
     "styriarte",
     "Styriarte",
     "Cultura",
