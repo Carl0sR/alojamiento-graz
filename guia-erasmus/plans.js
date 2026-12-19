@@ -139,7 +139,7 @@ const plans = [
     "Zinzengrinsen Streetfestival",
     "Cultura",
     "Zinzengrinsen",
-    'Festival callejero con música, gastronomía y actividades en Zinzendorfgasse, Graz. La fecha figura en el <a href="https://schlossgreifenburg.at/index.php/kalender-2/">calendario de Schloss Greifenburg</a>, vinculado a una integrante del equipo organizador. Consulta el programa en la web oficial.',
+    'Festival callejero con música, gastronomía y actividades en Zinzendorfgasse, Graz. Fecha comunicada por el usuario y recogida por un calendario externo. Pendiente de publicación en la web del festival. Consulta el programa en la web oficial.',
     "https://www.zinzengrinsen.at/",
     "05-22",
     "05-22",

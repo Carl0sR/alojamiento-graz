@@ -29,3 +29,7 @@ Desde esta versión GitHub Actions consulta las páginas de Zinzengrinsen, ESN, 
 Esta comprobación detecta cambios de página, no extrae actividades ni modifica la agenda pública. Quedan pendientes adaptadores y validación de datos para cada fuente. No interpretar «consultada» como ausencia de novedades para 2027.
 
 Las fichas pueden incorporar una vista previa visual cuando ayude a reconocer un lugar o actividad. Las dos vistas de vídeo actuales enlazan a YouTube y usan miniaturas alojadas por YouTube. Al cargar la guía se solicitan esas miniaturas al proveedor, aunque el vídeo se abre solo al pulsar. El vídeo de Uni Vibes identifica expresamente la edición de 2025. Mantén visibles el origen y el año de cualquier material de referencia y comprueba su uso antes de incorporar fotografías al repositorio.
+
+## Catálogo de ocio
+
+La vista de ocio usa fichas filtrables y un panel de detalle. En las fichas se priorizan nombre, categoría y precio o fecha. El panel conserva las condiciones, rutas, fuentes y vídeos. `ocio.js` construye la vista a partir del contenido de ocio de `topics.js`, por lo que las nuevas entradas deben mantener el patrón de encabezado de sección, lista y título en `strong`. Las imágenes se asignan por nombre en `leisurePhotos`. Para reutilizar una fotografía, documenta autor, origen, licencia y modificaciones, y enlaza su ficha. Las fotografías CC BY-SA se cargan desde Wikimedia Commons y los fotogramas de vídeo desde YouTube. Al cerrar el panel se recupera el foco. El catálogo y el panel se adaptan a móvil.

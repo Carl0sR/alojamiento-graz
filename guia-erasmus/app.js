@@ -163,6 +163,7 @@ function guide() {
     return;
   }
   let [i, t, s, h] = topics[key];
+  if (key === "ocio") { leisureView(h); return; }
   main.innerHTML = `<a class="back" href="#">${icon("arrow-left")} Guía práctica</a><div class="layout read"><article class="answer"><h1>${icon(i)}${t}</h1>${key === "rutas" ? `<label>Ruta a pie desde <select id="origin">${join(Object.keys(places), (n) => `<option>${n}</option>`)}</select></label><div id="dest"></div><p>Elige destino para abrir Google Maps. La residencia ÖJAB de Liebiggasse 4 es provisional. Comprueba el aula en <a href="#marketing-en-ingles">Horarios</a>.</p>` : h}
 ${["billetes", "viajes", "descuentos", "esncard"].includes(key) ? "<small>Tarifas consultadas en diciembre de 2026. Comprueba el precio al comprar.</small>" : ""}</article><aside><h2>Otras consultas</h2>${join(searchIndex.filter(([k]) => k !== key).slice(0, 6), row)}<a class="back" href="#">Todas las consultas →</a></aside></div>`;
   if (key === "comer") restaurants();
