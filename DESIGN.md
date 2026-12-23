@@ -54,3 +54,5 @@ Reserva reúne los pasos y las condiciones en la misma sección. En escritorio, 
 Reserva usa el ancho disponible. Los pasos y los puntos pendientes comparten la primera fila, mientras las condiciones ocupan hasta tres columnas. En móvil se sigue el orden del documento y los controles permanecen ampliables.
 
 La página de reserva presenta las condiciones resumidas en fichas y abre el detalle en un diálogo lateral; en móvil aparece desde abajo. El cierre devuelve el foco al control de origen. Los documentos personales se conservan fuera de la web pública; cada detalle identifica su documento y apartado para consultarlo en la copia recibida.
+
+La reserva usa navegación lateral plegable que selecciona una sola sección y conserva el enlace directo por URL. En escritorio el detalle de condiciones aparece al lado de las fichas; en pantallas estrechas ocupa un panel superpuesto. Al cerrarlo se devuelve el foco y se conserva la posición.
