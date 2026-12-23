@@ -30,7 +30,7 @@ const tower = `<svg aria-hidden="true" viewBox="0 0 180 140" class="tower">
 <circle cx="102" cy="85" r="17" fill="#174440"/><path stroke="white" stroke-width="3" d="M102 73V85L111 89" fill="none"/>
 <path fill="#087366" d="M0 140Q72 88 180 120V140Z"/></svg>`;
 $("header").innerHTML =
-  `<div class="bar"><a class="brand" href="${base}">${tower}Graz</a><nav><a href="${base}" ${!agenda ? 'aria-current="page"' : ""}>Guía</a><a href="${base}agenda/" ${agenda ? 'aria-current="page"' : ""}>Agenda</a><a href="${base}../">Alojamiento</a></nav></div>`;
+  `<div class="bar"><a class="brand" href="${base}">${tower}Graz</a><nav><a href="${base}" ${!agenda ? 'aria-current="page"' : ""}>Guía</a><a href="${base}agenda/" ${agenda ? 'aria-current="page"' : ""}>Agenda</a><a href="${base}../">Alojamiento</a><a href="${base}../reserva/">Reserva</a></nav></div>`;
 const main = $("main");
 const normalize = (s) =>
   s

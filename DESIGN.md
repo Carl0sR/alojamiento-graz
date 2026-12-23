@@ -46,3 +46,5 @@ Cada modalidad presenta baño y cocina en una línea compacta con iconos Tabler 
 En escritorio, el listado dispone del 56 % del ancho y el mapa del 44 % restante. El mapa ajusta su altura al espacio disponible. Hasta 1180 px, «Ver mapa» abre el visor encima del listado y «Volver a la lista» recupera la ficha de origen. «Ir a la ficha» lleva a la residencia seleccionada en el mapa.
 
 En «Comer», las secciones agrupan comida rápida, menús con descuento y almuerzos de restaurante. Las fichas mantienen el orden de plato, precio, carta y mapa. En pantallas estrechas los grupos se apilan y los enlaces conservan un área táctil de 44 px. Los mapas parten de Liebiggasse 4, señalada como dirección provisional.
+
+Reserva presenta las acciones de aceptación y pago en orden, junto a un resumen económico y detalles desplegables. En móvil el resumen precede a los pasos.

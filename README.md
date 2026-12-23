@@ -97,3 +97,5 @@ En Agenda, combina tipo y mes o el fin de semana de la semana actual en Graz. Lo
 Para actualizar contenido en `guia-erasmus/`, edita las fichas y los establecimientos en `topics.js`, las etapas, lugares y planes en `plans.js` y los enlaces de inscripción en `organizers.js`. Los planes llevan identificador estable, nombre, categoría, organizador, descripción y fuente (índice de organizador, URL o null para el calendario académico). Usa fechas MM-DD de 2027 o déjalas sin indicar si no hay convocatoria fechada. Revisa las fuentes antes de cambiar precios o fechas. Las fichas admiten HTML editorial de confianza. Las dos vistas necesitan JavaScript y comparten `app.js` y `guide.css`. Los datos personales de progreso usan localStorage, clave graz27.
 
 El diseño aprobado, las funciones, las reglas de edición y el estado de la actualización de la agenda se documentan en [Guía de mantenimiento](guia-erasmus/GUIA-MANTENIMIENTO.md).
+
+La sección Reserva reúne los pasos para la oferta de ÖJAB-Haus Steiermark, las fechas, los importes estimados y las comprobaciones pendientes. Sus fuentes y fecha de consulta aparecen en la propia página.
