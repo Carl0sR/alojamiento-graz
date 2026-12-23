@@ -52,3 +52,5 @@ Reserva presenta las acciones de aceptación y pago en orden, junto a un resumen
 Reserva reúne los pasos y las condiciones en la misma sección. En escritorio, los bloques contractuales se distribuyen en dos columnas y los pagos quedan a la derecha. En móvil se apilan y los detalles se abren mediante controles táctiles. Los iconos son Tabler del catálogo local de DIKAIO.
 
 Reserva usa el ancho disponible. Los pasos y los puntos pendientes comparten la primera fila, mientras las condiciones ocupan hasta tres columnas. En móvil se sigue el orden del documento y los controles permanecen ampliables.
+
+La página de reserva presenta las condiciones resumidas en fichas y abre el detalle en un diálogo lateral; en móvil aparece desde abajo. El cierre devuelve el foco al control de origen. Los documentos personales se conservan fuera de la web pública; cada detalle identifica su documento y apartado para consultarlo en la copia recibida.
