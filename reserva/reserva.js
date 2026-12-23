@@ -1,7 +1,7 @@
 (() => {
   const grid = document.querySelector('.terms-grid');
   if (!grid || typeof HTMLDialogElement === 'undefined') return;
-  const sources = ['Contrato de muestra, apartados III y VIII, páginas 1–2; información específica, «Moving in», pág. 7.', 'Contrato de muestra, apartado VI, página 1.', 'Contrato de muestra, apartado VII, página 2.', 'Contrato de muestra, apartados VII y VIII, página 2.', 'Contrato de muestra, apartado V, página 1; FAQ oficial de reserva.', 'Reglamento general, apartado V; información específica de Steiermark, pág. 7.'];
+  const sources = ['Contrato de muestra, apartados III y VIII, páginas 1–2; información específica, «Moving in», pág. 7.', 'Contrato de muestra, apartado VI, página 1; reglamento general, VI «Payment methods», pág. 13.', 'Contrato de muestra, apartado VII, página 2.', 'Contrato de muestra, apartados VII y VIII, página 2.', 'Contrato de muestra, apartado V, página 1; FAQ oficial de reserva.', 'Reglamento general, V «Mandatory Residence Registration», pág. 13; información específica de Steiermark, pág. 7; categorías ÖJAB, «Single», «Comfort» y «XL».'];
   const dialog = document.createElement('dialog');
   dialog.className = 'terms-dialog';
   dialog.setAttribute('aria-labelledby', 'terms-dialog-title');
