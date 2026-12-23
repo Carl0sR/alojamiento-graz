@@ -98,4 +98,4 @@ Para actualizar contenido en `guia-erasmus/`, edita las fichas y los establecimi
 
 El diseño aprobado, las funciones, las reglas de edición y el estado de la actualización de la agenda se documentan en [Guía de mantenimiento](guia-erasmus/GUIA-MANTENIMIENTO.md).
 
-La sección Reserva reúne los pasos para la oferta de ÖJAB-Haus Steiermark, las fechas, los importes estimados y las comprobaciones pendientes. Sus fuentes y fecha de consulta aparecen en la propia página.
+La sección Reserva reúne los pasos para la oferta de ÖJAB-Haus Steiermark, las condiciones del contrato de muestra, los importes estimados y las comprobaciones pendientes. Sus fuentes y fecha de consulta aparecen en la propia página.

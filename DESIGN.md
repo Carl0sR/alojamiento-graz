@@ -48,3 +48,5 @@ En escritorio, el listado dispone del 56 % del ancho y el mapa del 44 % restante
 En «Comer», las secciones agrupan comida rápida, menús con descuento y almuerzos de restaurante. Las fichas mantienen el orden de plato, precio, carta y mapa. En pantallas estrechas los grupos se apilan y los enlaces conservan un área táctil de 44 px. Los mapas parten de Liebiggasse 4, señalada como dirección provisional.
 
 Reserva presenta las acciones de aceptación y pago en orden, junto a un resumen económico y detalles desplegables. En móvil el resumen precede a los pasos.
+
+Reserva reúne los pasos y las condiciones en la misma sección. En escritorio, los bloques contractuales se distribuyen en dos columnas y los pagos quedan a la derecha. En móvil se apilan y los detalles se abren mediante controles táctiles. Los iconos son Tabler del catálogo local de DIKAIO.
