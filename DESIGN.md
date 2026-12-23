@@ -50,3 +50,5 @@ En «Comer», las secciones agrupan comida rápida, menús con descuento y almue
 Reserva presenta las acciones de aceptación y pago en orden, junto a un resumen económico y detalles desplegables. En móvil el resumen precede a los pasos.
 
 Reserva reúne los pasos y las condiciones en la misma sección. En escritorio, los bloques contractuales se distribuyen en dos columnas y los pagos quedan a la derecha. En móvil se apilan y los detalles se abren mediante controles táctiles. Los iconos son Tabler del catálogo local de DIKAIO.
+
+Reserva usa el ancho disponible. Los pasos y los puntos pendientes comparten la primera fila, mientras las condiciones ocupan hasta tres columnas. En móvil se sigue el orden del documento y los controles permanecen ampliables.
